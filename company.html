@@ -135,27 +135,41 @@ footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 
 }
 
 /* ---------- 理念・ミッション・ビジョン・バリュー ---------- */
-.phil{background:var(--navy);color:#fff;margin-top:72px;padding:clamp(64px,7vw,100px) var(--pad-x)}
-.phil .in{max-width:var(--max-w);margin:0 auto;text-align:center}
-.phil .en{font-family:var(--font-en);font-weight:800;font-size:13px;letter-spacing:.18em;color:#fff;opacity:.75}
-.phil h2{font-weight:900;font-size:clamp(28px,4vw,52px);line-height:1.3;margin-top:12px;letter-spacing:-.01em}
-.phil .sub{max-width:880px;margin:32px auto 0;font-size:17px;line-height:2.1;font-weight:600;color:rgba(255,255,255,.95)}
-.phil-items{display:grid;grid-template-columns:repeat(3,1fr);margin-top:64px;border-top:2px solid rgba(255,255,255,.4);text-align:left}
-.phil-item{padding:32px 28px;border-right:1px solid rgba(255,255,255,.18)}
-.phil-item:last-child{border-right:none}
-.phil-title{font-weight:900;font-size:clamp(18px,1.8vw,22px);margin-bottom:12px}
-.phil-txt{font-size:16px;line-height:2;font-weight:600;color:rgba(255,255,255,.95)}
-.phil h2 .nw{display:inline-block}
-.mv-txt,.phil-title{word-break:auto-phrase}
-.phil-label{font-weight:800;font-size:15px;margin-top:6px;color:rgba(255,255,255,.85)}
-.mv{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1000px;margin:56px auto 0;text-align:left}
-.mv-item{border:1px solid rgba(255,255,255,.3);padding:28px 32px}
-.mv-txt{margin-top:14px;font-weight:800;font-size:clamp(18px,1.8vw,22px);line-height:1.8}
-.val-head{margin-top:72px}
-.val-head + .phil-items{margin-top:24px}
-.phil-num{font-family:var(--font-en);font-weight:800;font-size:14px;letter-spacing:.12em;opacity:.6;margin-bottom:8px}
-@media (max-width:860px){.mv{grid-template-columns:1fr}.mv-item{padding:24px 20px}}
-@media (max-width:860px){.phil .sub{text-align:left}.phil .sub br{display:none}.phil-items{grid-template-columns:1fr}.phil-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.18);padding:24px 0}.phil-item:last-child{border-bottom:none}}
+.mvv{position:relative;overflow:hidden;background:var(--navy);color:#fff;margin-top:72px;padding:clamp(80px,9vw,136px) var(--pad-x) clamp(80px,9vw,128px)}
+.mvv::before{content:"";position:absolute;left:0;top:0;width:100%;height:6px;background:var(--orange-grad)}
+.mvv-in{position:relative;max-width:var(--max-w);margin:0 auto}
+.mvv-block{position:relative}
+.mvv-block::before{content:attr(data-en);position:absolute;font-family:var(--font-en);font-weight:900;line-height:1;letter-spacing:-.03em;white-space:nowrap;color:rgba(255,255,255,.05);pointer-events:none;z-index:0}
+.mvv-block > *{position:relative;z-index:1}
+.mvv-tag .en{display:inline-flex;align-items:center;gap:12px;font-family:var(--font-en);font-weight:800;font-size:13px;letter-spacing:.24em;color:var(--orange)}
+.mvv-tag .en::before{content:"";width:28px;height:3px;background:var(--orange);transform:skewX(-20deg)}
+.mvv-tag .ja{display:block;font-weight:900;font-size:clamp(22px,2.2vw,28px);margin-top:10px;letter-spacing:.04em}
+/* 理念 */
+.mvv-phil{text-align:center;padding-bottom:clamp(72px,8vw,112px)}
+.mvv-phil::before{font-size:clamp(72px,16vw,232px);left:50%;top:-.18em;transform:translateX(-50%)}
+.mvv-statement{font-weight:900;font-size:clamp(34px,6.2vw,80px);line-height:1.3;margin-top:32px;letter-spacing:-.01em}
+.mvv-statement .nw{display:inline-block}
+.mvv-statement .or{color:var(--orange)}
+.mvv-desc{max-width:860px;margin:48px auto 0;padding-top:40px;border-top:1px solid rgba(255,255,255,.25);font-size:clamp(16px,1.4vw,18px);line-height:2.3;font-weight:600;color:rgba(255,255,255,.92)}
+/* ミッション・ビジョン */
+.mvv-row{display:grid;grid-template-columns:280px 1fr;gap:clamp(24px,4vw,72px);align-items:center;padding:clamp(56px,6vw,88px) 0;border-top:1px solid rgba(255,255,255,.22)}
+.mvv-row::before{font-size:clamp(64px,11vw,168px);right:-.04em;top:50%;transform:translateY(-50%)}
+.mvv-row-txt{font-weight:900;font-size:clamp(22px,2.9vw,38px);line-height:1.6;border-left:5px solid var(--orange);padding-left:clamp(20px,2.6vw,40px);word-break:auto-phrase}
+/* バリュー */
+.mvv-values{padding-top:clamp(56px,6vw,88px);border-top:1px solid rgba(255,255,255,.22)}
+.mvv-values::before{font-size:clamp(64px,11vw,168px);right:-.04em;top:clamp(32px,4vw,56px)}
+.mvv-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.mvv-card{background:#fff;color:var(--ink);padding:36px 32px 40px;border-top:6px solid var(--orange)}
+.mvv-card .num{font-family:var(--font-en);font-weight:900;font-size:clamp(44px,4.4vw,60px);line-height:1;color:var(--orange);letter-spacing:-.02em}
+.mvv-card h3{font-weight:900;font-size:clamp(20px,1.9vw,24px);line-height:1.5;color:var(--navy);margin-top:20px;word-break:auto-phrase}
+.mvv-card p{font-size:16px;line-height:2;font-weight:600;color:var(--ink-mid);margin-top:14px}
+@media (max-width:860px){
+  .mvv-desc{text-align:left}.mvv-desc br{display:none}
+  .mvv-row{grid-template-columns:1fr;gap:20px}
+  .mvv-row::before{top:24px;transform:none}
+  .mvv-cards{grid-template-columns:1fr;gap:16px}
+  .mvv-card{padding:28px 24px 32px}
+}
 
 /* ---------- 代表者の紹介 ---------- */
 .founder-block{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:clamp(32px,4vw,64px);align-items:start;padding:40px 0;border-bottom:1px solid var(--rule)}
@@ -251,42 +265,49 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     </div>
   </section>
 
-  <section class="phil" id="philosophy">
-    <div class="in">
-      <div class="en">PHILOSOPHY</div>
-      <p class="phil-label">理念</p>
-      <h2><span class="nw">「ノビシロ」のない</span><span class="nw">組織は、ない。</span></h2>
-      <div class="mv">
-        <div class="mv-item">
-          <div class="en">MISSION</div>
-          <p class="phil-label">ミッション</p>
-          <p class="mv-txt">人と組織の、本人たちもまだ気づいていない伸びしろを見つけ、伸ばし続ける。</p>
-        </div>
-        <div class="mv-item">
-          <div class="en">VISION</div>
-          <p class="phil-label">ビジョン</p>
-          <p class="mv-txt">人と組織の「ノビシロ」を伸ばす事業を、業種を問わず複数持つグループになる。</p>
-        </div>
+  <section class="mvv" id="philosophy">
+    <div class="mvv-in">
+      <!-- 理念 -->
+      <div class="mvv-block mvv-phil" data-en="PHILOSOPHY">
+        <div class="mvv-tag"><span class="en">PHILOSOPHY</span><span class="ja">理念</span></div>
+        <h2 class="mvv-statement"><span class="nw"><span class="or">「ノビシロ」</span>のない</span><span class="nw">組織は、ない。</span></h2>
+        <p class="mvv-desc">
+          どんな営業組織にも、社長の頭の中にまだ言語化されていない勝ちパターンがある。<br>
+          それが組織の「ノビシロ」。<br>
+          私たちはその余白を誰よりも面白がり、泥臭く現場に入り、社長と一緒に型に変える。<br>
+          社長が現場から解放され、次のロマンを描ける「第二創業」のステージまでやり切る。<br>
+          それが、私たちの存在理由です。
+        </p>
       </div>
-      <div class="val-head">
-        <div class="en">VALUES</div>
-        <p class="phil-label">バリュー</p>
+      <!-- ミッション -->
+      <div class="mvv-block mvv-row" data-en="MISSION">
+        <div class="mvv-tag"><span class="en">MISSION</span><span class="ja">ミッション</span></div>
+        <p class="mvv-row-txt">人と組織の、本人たちもまだ気づいていない伸びしろを見つけ、伸ばし続ける。</p>
       </div>
-      <div class="phil-items">
-        <div class="phil-item">
-          <div class="phil-num">01</div>
-          <div class="phil-title">人の心を動かす仕事をする</div>
-          <p class="phil-txt">お客さまも、その先のお客さまも、協力者も。関わるすべての人の心を動かす仕事をする。</p>
-        </div>
-        <div class="phil-item">
-          <div class="phil-num">02</div>
-          <div class="phil-title">自信を持って挑戦する</div>
-          <p class="phil-txt">誰よりも自分の伸びしろを信じている。だから、背伸びすれば届きそうな目標に自信を持って挑戦できる。その姿が、仲間や家族の応援を生み出す。</p>
-        </div>
-        <div class="phil-item">
-          <div class="phil-num">03</div>
-          <div class="phil-title">できる方法を考え、行動する</div>
-          <p class="phil-txt">どんな仕事でも、どうすればできるかを自分で考え、自分から動く。その積み重ねが、挑戦の土台になる。</p>
+      <!-- ビジョン -->
+      <div class="mvv-block mvv-row" data-en="VISION">
+        <div class="mvv-tag"><span class="en">VISION</span><span class="ja">ビジョン</span></div>
+        <p class="mvv-row-txt">人と組織の「ノビシロ」を伸ばす事業を、業種を問わず複数持つグループになる。</p>
+      </div>
+      <!-- バリュー -->
+      <div class="mvv-block mvv-values" data-en="VALUES">
+        <div class="mvv-tag"><span class="en">VALUES</span><span class="ja">バリュー</span></div>
+        <div class="mvv-cards">
+          <div class="mvv-card">
+            <div class="num">01</div>
+            <h3>人の心を動かす仕事をする</h3>
+            <p>お客さまも、その先のお客さまも、協力者も。関わるすべての人の心を動かす仕事をする。</p>
+          </div>
+          <div class="mvv-card">
+            <div class="num">02</div>
+            <h3>自信を持って挑戦する</h3>
+            <p>誰よりも自分の伸びしろを信じている。だから、背伸びすれば届きそうな目標に自信を持って挑戦できる。その姿が、仲間や家族の応援を生み出す。</p>
+          </div>
+          <div class="mvv-card">
+            <div class="num">03</div>
+            <h3>できる方法を考え、行動する</h3>
+            <p>どんな仕事でも、どうすればできるかを自分で考え、自分から動く。その積み重ねが、挑戦の土台になる。</p>
+          </div>
         </div>
       </div>
     </div>
