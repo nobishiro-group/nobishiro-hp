@@ -77,7 +77,7 @@
 
 ### 代表者の経歴と会社情報
 
-- 経歴の全文・信念・会社情報の表は `company.html` が正本。トップ（`index.html` の `#profile`）は短縮版の経歴と company.html への導線だけ置く
+- 経歴の全文・理念とミッション・ビジョン・バリュー・会社情報の表は `company.html` が正本。トップ（`index.html` の `#profile`）は短縮版の経歴と company.html への導線だけ置く
 - 経歴や会社情報を直す時は、`company.html`・トップの短縮版・`index.html` の Person / Organization の構造化データ・`llms.txt` の基本情報を一緒に見る
 - トップの「導入事例」（`#case`、ノビシロ設立後の支援）と「プロジェクト事例」（`#achievements`、代表2名の過去実施事例）は別ブロックのまま混ぜない
 
