@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>会社概要｜株式会社ノビシロ</title>
-<meta name="description" content="株式会社ノビシロの会社概要です。理念・ミッション・ビジョン・バリューと、代表者の経歴、会社の情報を掲載しています。">
+<meta name="description" content="株式会社ノビシロの会社概要です。理念・ミッション・ビジョン・バリューと、役員の経歴、会社の情報を掲載しています。">
 <link rel="canonical" href="https://nobishiro-group.com/company.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="株式会社ノビシロ">
 <meta property="og:title" content="会社概要｜株式会社ノビシロ">
-<meta property="og:description" content="株式会社ノビシロの会社概要です。理念・ミッション・ビジョン・バリューと、代表者の経歴、会社の情報を掲載しています。">
+<meta property="og:description" content="株式会社ノビシロの会社概要です。理念・ミッション・ビジョン・バリューと、役員の経歴、会社の情報を掲載しています。">
 <meta property="og:url" content="https://nobishiro-group.com/company.html">
 <meta property="og:image" content="https://nobishiro-group.com/ogp.png">
 <meta property="og:locale" content="ja_JP">
@@ -171,26 +171,47 @@ footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 
   .mvv-card{padding:28px 24px 32px}
 }
 
-/* ---------- 代表者の紹介 ---------- */
-.founder-block{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:clamp(32px,4vw,64px);align-items:start;padding:40px 0;border-bottom:1px solid var(--rule)}
-.founder-block:last-child{border-bottom:none}
-.founder-photo img{width:100%;height:auto;display:block}
-.founder-role-en{font-family:var(--font-en);font-size:14px;font-weight:700;letter-spacing:.12em;color:var(--ink-light);margin-bottom:8px}
-.founder-name{font-weight:900;font-size:clamp(24px,3vw,36px);margin-bottom:4px}
-.founder-name-en{font-family:var(--font-en);font-size:14px;font-weight:500;letter-spacing:.1em;color:var(--ink-light);margin-bottom:14px}
-.founder-title{font-size:16px;font-weight:700;margin-bottom:6px}
-.founder-cert,.founder-origin{font-size:16px;color:var(--ink-mid);letter-spacing:.04em;margin-bottom:6px}
-.founder-origin{margin-bottom:20px}
+/* ---------- 役員紹介 ---------- */
+.team{position:relative;overflow:hidden;padding:clamp(88px,9vw,136px) var(--pad-x) clamp(40px,5vw,72px)}
+.team-in{max-width:var(--max-w);margin:0 auto}
+.sec-tag{position:relative}
+.sec-tag::before{content:attr(data-en);position:absolute;right:-.04em;top:50%;transform:translateY(-50%);font-family:var(--font-en);font-weight:900;font-size:clamp(56px,11vw,168px);line-height:1;letter-spacing:-.03em;white-space:nowrap;color:rgba(7,52,139,.06);pointer-events:none}
+.sec-tag .mvv-tag{position:relative}
+.sec-tag .mvv-tag .ja{color:var(--navy)}
+.wrap > .sec-tag{margin:clamp(72px,8vw,112px) 0 36px}
+.member{display:grid;grid-template-columns:minmax(240px,400px) 1fr;gap:clamp(36px,5vw,88px);align-items:start;padding:clamp(56px,6vw,96px) 0;border-bottom:1px solid var(--rule)}
+.member:last-child{border-bottom:none}
+.member.rev{grid-template-columns:1fr minmax(240px,400px)}
+.member.rev .member-photo{order:2}
+.member-photo{position:relative;margin:14px 0 0 14px}
+.member-photo::before{content:"";position:absolute;left:-14px;top:-14px;width:48%;height:48%;background:var(--orange-grad)}
+.member.rev .member-photo{margin:14px 14px 0 0}
+.member.rev .member-photo::before{left:auto;right:-14px}
+.member-photo img{position:relative;width:100%;height:auto;display:block}
+.member-role{display:flex;align-items:center;gap:16px}
+.member-role .en{font-family:var(--font-en);font-weight:900;font-size:clamp(30px,3.2vw,42px);line-height:1;letter-spacing:.01em;color:var(--orange)}
+.member-role .ja{font-weight:800;font-size:15px;color:var(--navy);padding-left:16px;border-left:2px solid var(--rule)}
+.member-name{font-weight:900;font-size:clamp(32px,3.8vw,48px);line-height:1.2;margin-top:20px;color:var(--ink)}
+.member-name-en{display:block;font-family:var(--font-en);font-size:14px;font-weight:600;letter-spacing:.16em;color:var(--ink-light);margin-top:10px}
+.member-meta{list-style:none;margin:20px 0 0;padding:0;font-size:15px;line-height:1.9;color:var(--ink-mid)}
+.member .founder-sns,.member > div > .founder-linkedin{margin:18px 0 0}
+.member-bio{margin-top:28px;padding-top:28px;border-top:1px solid var(--rule)}
+.member-bio p{font-size:16px;line-height:2;color:var(--ink-mid)}
+.member-bio p + p{margin-top:16px}
+.member-msg{margin-top:32px;padding:6px 0 6px clamp(18px,2vw,28px);border-left:5px solid var(--orange);font-weight:800;font-size:clamp(17px,1.6vw,20px);line-height:1.9;color:var(--navy)}
+.member-msg strong{background:linear-gradient(transparent 64%,rgba(255,87,34,.28) 64%)}
 .founder-linkedin{display:inline-block;color:#0A66C2;margin-bottom:24px;transition:opacity .3s}
 .founder-linkedin:hover{opacity:.7}
 .founder-linkedin svg{width:28px;height:28px;display:block}
 .founder-sns{display:flex;align-items:center;gap:14px;margin-bottom:24px}
 .founder-sns .founder-linkedin{margin:0}
 .founder-sns .founder-sns-x,.founder-sns .founder-sns-note{color:#000}
-.story-stage-text{font-size:16px;color:var(--ink-mid);line-height:1.95}
-.story-stage-text + .story-stage-text{margin-top:16px}
-.story-stage-text strong{color:var(--ink)}
-@media (max-width:860px){.founder-block{grid-template-columns:1fr;gap:24px}.founder-photo{max-width:320px}}
+@media (max-width:860px){
+  .member,.member.rev{grid-template-columns:1fr;gap:32px}
+  .member.rev .member-photo{order:0;margin:14px 0 0 14px}
+  .member.rev .member-photo::before{left:-14px;right:auto}
+  .member-photo{max-width:340px}
+}
 
 /* ---------- 会社情報 ---------- */
 .company-table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.9;border-top:2px solid var(--navy)}
@@ -261,7 +282,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     <div class="in">
       <div class="eyebrow">COMPANY</div>
       <h1>会社概要</h1>
-      <p>株式会社ノビシロの理念と、代表者の経歴、会社の情報です。</p>
+      <p>株式会社ノビシロの理念と、役員の経歴、会社の情報です。</p>
     </div>
   </section>
 
@@ -313,54 +334,50 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     </div>
   </section>
 
-  <section class="wrap" id="profile">
-    <div class="sec-head"><span class="en">PROFILE</span><h2>代表者の紹介</h2></div>
-    <!-- 土屋 -->
-    <div class="founder-block">
-      <div class="founder-photo">
+  <section class="team" id="profile">
+    <div class="team-in">
+      <div class="sec-tag" data-en="MANAGEMENT">
+        <div class="mvv-tag"><span class="en">MANAGEMENT</span><h2 class="ja">役員紹介</h2></div>
+      </div>
+      <!-- 土屋 -->
+    <article class="member">
+      <div class="member-photo">
         <img src="tsuchiya-tomohiko-nobishiro-ceo.webp" alt="株式会社ノビシロ 代表取締役 土屋朋彦" width="1080" height="1080" decoding="async">
       </div>
       <div>
-        <div class="founder-role-en">CEO</div>
-        <h3 class="founder-name">土屋 朋彦</h3>
-        <div class="founder-name-en">Tsuchiya Tomohiko</div>
-        <div class="founder-title">代表取締役</div>
-        <div class="founder-cert">プロモーショナル・マーケター／SELプラクティショナー</div>
-        <div class="founder-origin">千葉県出身</div>
+        <div class="member-role"><span class="en">CEO</span><span class="ja">代表取締役</span></div>
+        <h3 class="member-name">土屋 朋彦<span class="member-name-en">Tsuchiya Tomohiko</span></h3>
+        <ul class="member-meta"><li>プロモーショナル・マーケター／SELプラクティショナー</li><li>千葉県出身</li></ul>
         <div class="founder-sns"><a href="https://www.linkedin.com/in/%E6%9C%8B%E5%BD%A6-%E5%9C%9F%E5%B1%8B-b54152406/" class="founder-linkedin" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のLinkedInプロフィール"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"/></svg></a><a href="https://x.com/nobishiro_t" class="founder-linkedin founder-sns-x" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のX（旧Twitter）"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><path fill="#fff" transform="translate(5 5) scale(.5833)" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://note.com/nobishiro_ceo" class="founder-linkedin founder-sns-note" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のnote"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><text x="12" y="15.2" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="800" fill="#fff" letter-spacing="-.2">note</text></svg></a></div>
-        <div class="story-stage">
-          <p class="story-stage-text">TOPPAN株式会社にて約14年間、法人営業の最前線に従事。リーダーとして「売上の大半をエースに依存する組織」の限界を実体験する。この課題を解決すべく、トップの暗黙知を誰でも再現可能な「型」へと仕組み化し、売れる組織への改革に従事。現在は、10名規模の営業組織が直面する「10名の壁」を突破する専門家として活動。変革時に必ず生じる現場の反発や感情の摩擦を鎮め、仕組みを確実に定着させるべく、「SELプラクティショナー」の資格を取得。</p>
-          <p class="story-stage-text founder-text-spaced">「正論」を伝えて終わりにせず、社長と共に泥臭く現場へ入り、<strong>10人中10人が売れる「自走組織」</strong>を構築します。</p>
+        <div class="member-bio">
+          <p>TOPPAN株式会社にて約14年間、法人営業の最前線に従事。リーダーとして「売上の大半をエースに依存する組織」の限界を実体験する。この課題を解決すべく、トップの暗黙知を誰でも再現可能な「型」へと仕組み化し、売れる組織への改革に従事。現在は、10名規模の営業組織が直面する「10名の壁」を突破する専門家として活動。変革時に必ず生じる現場の反発や感情の摩擦を鎮め、仕組みを確実に定着させるべく、「SELプラクティショナー」の資格を取得。</p>
         </div>
-        
+        <p class="member-msg">「正論」を伝えて終わりにせず、社長と共に泥臭く現場へ入り、<strong>10人中10人が売れる「自走組織」</strong>を構築します。</p>
       </div>
-    </div>
+    </article>
 
-    <!-- 今関 -->
-    <div class="founder-block">
-      <div class="founder-photo">
+      <!-- 今関 -->
+    <article class="member rev">
+      <div class="member-photo">
         <img src="imazeki-takafumi-nobishiro-coo.webp" alt="株式会社ノビシロ 取締役 今関貴文" width="1080" height="1080" loading="lazy" decoding="async">
       </div>
       <div>
-        <div class="founder-role-en">COO</div>
-        <h3 class="founder-name">今関 貴文</h3>
-        <div class="founder-name-en">Imazeki Takafumi</div>
-        <div class="founder-title">取締役</div>
-        <div class="founder-cert">SELプラクティショナー</div>
-        <div class="founder-origin">千葉県出身</div>
+        <div class="member-role"><span class="en">COO</span><span class="ja">取締役</span></div>
+        <h3 class="member-name">今関 貴文<span class="member-name-en">Imazeki Takafumi</span></h3>
+        <ul class="member-meta"><li>SELプラクティショナー</li><li>千葉県出身</li></ul>
         <a href="https://www.linkedin.com/in/takafumi-imazeki/" class="founder-linkedin" target="_blank" rel="noopener noreferrer" aria-label="今関貴文のLinkedInプロフィール"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"/></svg></a>
-        <div class="story-stage">
-          <p class="story-stage-text">株式会社ガリバーインターナショナル（現 株式会社IDOM）で8年、SUV専門ブランドの立ち上げや営業マネージャーを担当。3店舗・20名→7店舗・60名へと組織が拡大する中で、「エース依存での拡大」の限界を最前線で経験する。年商も6億→36億まで拡大、最優秀店舗として全社表彰。その後株式会社リクルートで6年、HR領域の営業企画・推進グループにて営業戦略立案を担当。「戦略の優劣ではなく、現場と企画が腹落ちして同じ熱量で走れるかで達成は決まる」と実感する。</p>
-          <p class="story-stage-text">2社で得た結論は、誰でも再現できる型と、現場が腹落ちして走れる状態、その両方を揃えることだった。だが中小企業ほど、両方を作る余裕がない。この構造を変えるため、共同経営者の土屋と2人でノビシロを立ち上げました。</p>
-          <p class="story-stage-text founder-text-spaced">「型は、現場が動いて初めて意味を持つ」。現場の腹落ち感を醸成し、現場と一緒に汗をかく当事者として、<strong>「10人中10人が売れる組織」</strong>を作ります。</p>
+        <div class="member-bio">
+          <p>株式会社ガリバーインターナショナル（現 株式会社IDOM）で8年、SUV専門ブランドの立ち上げや営業マネージャーを担当。3店舗・20名→7店舗・60名へと組織が拡大する中で、「エース依存での拡大」の限界を最前線で経験する。年商も6億→36億まで拡大、最優秀店舗として全社表彰。その後株式会社リクルートで6年、HR領域の営業企画・推進グループにて営業戦略立案を担当。「戦略の優劣ではなく、現場と企画が腹落ちして同じ熱量で走れるかで達成は決まる」と実感する。</p>
+          <p>2社で得た結論は、誰でも再現できる型と、現場が腹落ちして走れる状態、その両方を揃えることだった。だが中小企業ほど、両方を作る余裕がない。この構造を変えるため、共同経営者の土屋と2人でノビシロを立ち上げました。</p>
         </div>
-        
+        <p class="member-msg">「型は、現場が動いて初めて意味を持つ」。現場の腹落ち感を醸成し、現場と一緒に汗をかく当事者として、<strong>「10人中10人が売れる組織」</strong>を作ります。</p>
       </div>
+    </article>
     </div>
   </section>
 
   <section class="wrap" id="company-info">
-    <div class="sec-head"><span class="en">COMPANY</span><h2>会社情報</h2></div>
+    <div class="sec-tag" data-en="COMPANY"><div class="mvv-tag"><span class="en">COMPANY</span><h2 class="ja">会社情報</h2></div></div>
     <table class="company-table">
       <tbody>
         <tr><th>会社名</th><td>株式会社ノビシロ</td></tr>
