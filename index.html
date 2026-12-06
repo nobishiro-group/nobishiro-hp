@@ -3270,52 +3270,79 @@ a.news-item:hover .news-title { color: var(--navy); }
 }
 
 /* ============================================================
-   ヒーロー：伸びしろの線（12/6）
-   左に文字、右に「今のままの線」と「伸びる線」。間の面がノビシロ。
-   1画面に収め、下のメディア出演の帯を少し見せてスクロールを促す。動きは線が1回伸びるだけ
+   ヒーロー：伸びしろの線（12/6 v2）
+   左下で束になった線（いまの組織）が、右へ行くほど広がりながら上へ伸びる。
+   1本だけでなく全員が伸びる＝10人中10人。線が向かう右上の余白がノビシロ。
+   図の注釈は付けない。動きは線が左から右へ1回現れるだけ
 ============================================================ */
 .hero.hero-nb {
-  min-height: 0;
   height: calc(100svh - 76px);
   min-height: 600px; max-height: 920px;
   align-items: stretch; text-align: left;
   padding: 96px var(--pad-x) 0;
+  background:
+    radial-gradient(55% 75% at 92% 4%, rgba(86,140,235,.42) 0%, rgba(86,140,235,0) 70%),
+    radial-gradient(45% 55% at 0% 100%, rgba(2,16,52,.55) 0%, rgba(2,16,52,0) 70%),
+    linear-gradient(165deg, #0A3A94 0%, #07348B 38%, #052A70 100%);
+  isolation: isolate;
+}
+/* 紙のようなざらつき（のっぺり感を消す） */
+.hero.hero-nb::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: .07; mix-blend-mode: overlay;
 }
 .hero-nb .hero-text {
   width: 100%; max-width: var(--max-w); margin: 0 auto;
   align-items: flex-start; justify-content: center;
-  padding: 0; flex: 1;
+  padding: 0 0 4vh; flex: 1; z-index: 3;
 }
-.hero-nb .hero-text > * { max-width: 600px; }
+.hero-nb .hero-text > * { max-width: 620px; }
 .hero-nb .hero-kicker {
-  font-size: clamp(14px, 1.1vw, 16px); line-height: 1.8;
-  padding: 12px 0; margin-bottom: 28px;
-  border-top: none; border-bottom: none;
-  border-left: 3px solid var(--orange); padding-left: 16px;
+  position: relative; display: block;
+  font-size: clamp(14px, 1.1vw, 15.5px); font-weight: 500; line-height: 1.9;
+  color: rgba(255,255,255,.82); letter-spacing: .04em;
+  padding: 0 0 0 52px; margin-bottom: 30px; border: none;
 }
-.hero-nb .hero-kicker .accent { font-size: 1.25em; }
-.hero-nb .hero-h1 { font-size: clamp(44px, 6vw, 88px); margin-bottom: 28px; }
-.hero-nb .hero-sub { margin: 0 0 36px; font-size: clamp(17px, 1.4vw, 20px); }
-.hero-nb-visual {
-  position: absolute; z-index: 1; pointer-events: none;
-  right: 0; bottom: 0; top: 96px; width: 60%;
+.hero-nb .hero-kicker::before {
+  content: ""; position: absolute; left: 0; top: .95em; width: 36px; height: 1px;
+  background: var(--orange);
 }
-.hero-nb-visual svg { width: 100%; height: 100%; display: block; overflow: visible; }
-.nb-t-small { font: 700 16px var(--font-ja); fill: rgba(255,255,255,.75); letter-spacing: .04em; }
-.nb-t-big { font: 900 60px var(--font-ja); fill: #fff; letter-spacing: .04em; }
-.nb-t-phil { font: 700 19px var(--font-ja); fill: rgba(255,255,255,.9); letter-spacing: .02em; }
-/* 動き：線が1回だけ伸び、そのあと面と文字が出る */
-.nb-grow { stroke-dasharray: 1; stroke-dashoffset: 1; animation: nb-draw 1.4s cubic-bezier(.6,0,.2,1) .3s forwards; }
-.nb-gap, .nb-label, .hero-nb-phil { opacity: 0; animation: nb-fade .8s ease 1.4s forwards; }
-@keyframes nb-draw { to { stroke-dashoffset: 0; } }
-@keyframes nb-fade { to { opacity: 1; } }
+.hero-nb .hero-kicker .accent { font-size: 1.2em; }
+.hero-nb .hero-h1 { font-size: clamp(44px, 6vw, 88px); margin-bottom: 28px; text-shadow: 0 2px 30px rgba(2,16,52,.35); }
+.hero-nb .hero-sub { margin: 0 0 40px; font-size: clamp(17px, 1.4vw, 20px); }
+/* 線：ヒーロー全面。文字の下は薄く、右へ行くほどはっきり */
+.hero-nb-lines {
+  position: absolute; z-index: 2; pointer-events: none;
+  left: 0; right: 0; top: 96px; bottom: 0;
+  -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,.35) 0%, rgba(0,0,0,.6) 35%, #000 60%);
+          mask-image: linear-gradient(to right, rgba(0,0,0,.35) 0%, rgba(0,0,0,.6) 35%, #000 60%);
+}
+.hero-nb-lines svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.hero-nb-lines path { vector-effect: non-scaling-stroke; }
+.nb-lead-glow { vector-effect: none !important; }
+.hero-nb-lines svg { clip-path: inset(0 100% 0 0); animation: nb-wipe 2.4s cubic-bezier(.65,0,.2,1) .25s forwards; }
+@keyframes nb-wipe { to { clip-path: inset(0 0 0 0); } }
+/* 理念：線がこれから伸びていく余白（束の上・扇の手前）に縦書きで置く */
+.hero-nb-phil {
+  position: absolute; z-index: 3; top: 20%; left: 61%;
+  writing-mode: vertical-rl; margin: 0;
+  display: flex; gap: 14px; align-items: flex-start;
+  font-family: var(--font-ja); font-weight: 700; color: rgba(255,255,255,.88);
+  font-size: clamp(15px, 1.15vw, 17px); letter-spacing: .32em; line-height: 1;
+  text-shadow: 0 0 18px rgba(2,16,52,.6);
+}
+.hero-nb-phil .en {
+  font-family: "Noto Sans JP", sans-serif; font-weight: 600;
+  font-size: 10.5px; letter-spacing: .5em; color: var(--orange);
+  padding-top: 2px;
+}
 @media (prefers-reduced-motion: reduce) {
-  .nb-grow { animation: none; stroke-dashoffset: 0; }
-  .nb-gap, .nb-label, .hero-nb-phil { animation: none; opacity: 1; }
+  .hero-nb-lines svg { animation: none; clip-path: none; }
 }
-/* 文字と線が重なる幅：線を右下に寄せて薄くする */
 @media (max-width: 1240px) and (min-width: 961px) {
-  .hero-nb-visual { width: 56%; }
+  .hero-nb-phil { left: 57%; }
+  .hero-nb-lines { -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,.25) 0%, rgba(0,0,0,.45) 45%, #000 70%); mask-image: linear-gradient(to right, rgba(0,0,0,.25) 0%, rgba(0,0,0,.45) 45%, #000 70%); }
 }
 /* ヘッダー：目立つボタンは「無料診断を予約」だけ。お問い合わせは枠線の控えめなボタンに */
 #hdr .nav-cta-2 {
@@ -3324,29 +3351,28 @@ a.news-item:hover .news-title { color: var(--navy); }
 }
 #hdr .nav-cta-2::after, #hdr .nav-cta-2::before { display: none; }
 #hdr .nav-cta-2:hover { background: rgba(7,52,139,.06); box-shadow: none; }
-/* スマホ：文字 → 線の図 → ボタンの順。帯が少し見えるところまでを1画面に */
+/* スマホ・タブレット：文字 → 線（下に帯で）→ 理念を横書きで線の右下に */
 @media (max-width: 960px) {
   .hero.hero-nb { height: auto; min-height: 0; max-height: none; padding: 92px var(--pad-x) 0; }
-  .hero-nb .hero-text { display: flex; flex-direction: column; }
-  .hero-nb .hero-kicker { font-size: 13px; padding: 4px 0 4px 12px; margin-bottom: 18px; }
+  .hero-nb .hero-text { display: flex; flex-direction: column; padding: 24px 0 0; flex: none; }
+  .hero-nb .hero-kicker { font-size: 13px; padding-left: 34px; margin-bottom: 20px; }
+  .hero-nb .hero-kicker::before { width: 22px; }
   .hero-nb .hero-h1 { font-size: clamp(38px, 10.5vw, 56px); margin-bottom: 16px; }
-  .hero-nb .hero-sub { font-size: 15px; margin-bottom: 0; }
+  .hero-nb .hero-sub { font-size: 15px; margin-bottom: 28px; }
   .hero-nb .hero-cta-row { margin: 0; }
-  /* 図は下側だけ見せる（線は上へ抜けるので上を切ってよい） */
-  .hero-nb-visual { position: relative; top: auto; width: auto; height: clamp(230px, 46vw, 360px); overflow: hidden; margin: 0 calc(var(--pad-x) * -1);
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 35%); mask-image: linear-gradient(to bottom, transparent 0, #000 35%); }
-  .hero-nb-visual svg { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; }
+  .hero-nb-lines {
+    position: relative; top: auto; left: auto; right: auto; bottom: auto;
+    height: clamp(190px, 44vw, 330px); margin: 8px calc(var(--pad-x) * -1) 0;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 30%); mask-image: linear-gradient(to bottom, transparent 0, #000 30%);
+  }
+  /* 理念：PCと同じく、束の上で線がこれから伸びていく左側の余白に置く */
+  .hero-nb-phil {
+    top: auto; right: auto; left: var(--pad-x); bottom: calc(clamp(190px, 44vw, 330px) * .42);
+    writing-mode: horizontal-tb; flex-direction: column; align-items: flex-start; gap: 8px;
+    font-size: clamp(13px, 2vw, 16px); letter-spacing: .14em;
+  }
+  .hero-nb-phil .en { font-size: 9.5px; letter-spacing: .4em; padding: 0; }
 }
-.hero-nb-phil { display: none; }
-/* 幅の狭いスマホ：図が小さくなるので図の中の文字を大きく、理念は図の下に文字で出す */
-@media (max-width: 600px) {
-  .nb-t-small { font-size: 28px; }
-  .nb-t-big { font-size: 70px; }
-  .nb-label { transform: translateY(30px); }
-  .nb-t-phil { display: none; }
-  .hero-nb-phil { display: block; text-align: right; font-size: 14px; font-weight: 700; color: rgba(255,255,255,.9); margin: -26px 0 24px; position: relative; z-index: 1; }
-}
-@media (max-width: 960px) and (min-width: 601px) { .hero-nb-visual { margin-bottom: 24px; } }
 </style>
 
 <!-- Google tag (gtag.js) - GA4 -->
@@ -3474,29 +3500,34 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <a href="#cta" class="hero-btn">無料診断を予約する <span>→</span></a>
     </div>
   </div>
-  <!-- 伸びしろの線（12/6）：今のままの線と、型と仕組みで伸びる線。その間がノビシロ。数字・目盛りは付けない -->
-  <div class="hero-nb-visual" aria-hidden="true">
-    <svg viewBox="0 0 800 640" preserveAspectRatio="xMaxYMax meet" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="nbGap" x1="0" y1="1" x2="1" y2="0">
-          <stop offset="0" stop-color="#fff" stop-opacity=".04"/>
-          <stop offset=".5" stop-color="#fff" stop-opacity=".14"/>
-          <stop offset="1" stop-color="#fff" stop-opacity=".26"/>
-        </linearGradient>
-      </defs>
-      <path class="nb-gap" d="M40,540 C300,540 480,420 840,-20 L840,490 Z" fill="url(#nbGap)"/>
-      <path class="nb-now" d="M40,540 L840,490" stroke="rgba(255,255,255,.55)" stroke-width="2" stroke-dasharray="6 9" fill="none"/>
-      <path class="nb-grow" d="M40,540 C300,540 480,420 840,-20" stroke="#FF5722" stroke-width="5" stroke-linecap="round" fill="none" pathLength="1"/>
-      <circle cx="40" cy="540" r="8" fill="#fff"/>
-      <text class="nb-t-small" x="40" y="580" text-anchor="middle">いま</text>
-      <text class="nb-t-small" x="786" y="522" text-anchor="end">このままの線</text>
-      <g class="nb-label">
-        <text class="nb-t-big" x="772" y="432" text-anchor="end">ノビシロ</text>
-        <text class="nb-t-phil" x="772" y="470" text-anchor="end">「ノビシロ」のない組織は、ない。</text>
+  <!-- 伸びしろの線（12/6 v2）：束になった線が広がりながら伸びる。全員が伸びる＝10人中10人。数字・注釈は付けない -->
+  <div class="hero-nb-lines" aria-hidden="true">
+    <svg viewBox="0 0 1000 600" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs><filter id="nbGlow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+      <g class="nb-strands" fill="none" stroke="#fff" stroke-width="1">
+        <path d="M-10,565.0 L494.7,565.0 C793.6,565.0 917.2,441.3 1010,424.4" stroke-opacity="0.11"/>
+        <path d="M-10,564.4 L481.5,564.4 C788.1,564.4 914.9,425.2 1010,406.2" stroke-opacity="0.11"/>
+        <path d="M-10,563.8 L475.5,563.8 C785.5,563.8 913.8,403.3 1010,381.4" stroke-opacity="0.10"/>
+        <path d="M-10,563.1 L481.1,563.1 C787.9,563.1 914.8,375.6 1010,350.0" stroke-opacity="0.12"/>
+        <path d="M-10,562.5 L475.2,562.5 C785.4,562.5 913.7,364.7 1010,337.7" stroke-opacity="0.14"/>
+        <path d="M-10,561.9 L463.6,561.9 C780.5,561.9 911.6,340.4 1010,310.2" stroke-opacity="0.23"/>
+        <path d="M-10,561.2 L468.6,561.2 C782.6,561.2 912.5,315.6 1010,282.1" stroke-opacity="0.25"/>
+        <path d="M-10,560.6 L447.0,560.6 C773.5,560.6 908.7,300.6 1010,265.1" stroke-opacity="0.21"/>
+        <path d="M-10,560.0 L444.3,560.0 C772.4,560.0 908.2,268.6 1010,228.9" stroke-opacity="0.23"/>
+        <path d="M-10,559.4 L458.9,559.4 C778.5,559.4 910.8,248.0 1010,205.5" stroke-opacity="0.28"/>
+        <path d="M-10,558.8 L447.9,558.8 C773.9,558.8 908.8,229.2 1010,184.2" stroke-opacity="0.29"/>
+        <path d="M-10,558.1 L425.0,558.1 C764.3,558.1 904.7,203.2 1010,154.8" stroke-opacity="0.28"/>
+        <path d="M-10,557.5 L437.9,557.5 C769.7,557.5 907.0,186.9 1010,136.3" stroke-opacity="0.31"/>
+        <path d="M-10,556.9 L429.4,556.9 C766.2,556.9 905.5,165.7 1010,112.4" stroke-opacity="0.33"/>
+        <path d="M-10,556.2 L430.1,556.2 C766.4,556.2 905.6,147.7 1010,91.9" stroke-opacity="0.34"/>
+        <path d="M-10,555.6 L417.9,555.6 C761.3,555.6 903.4,123.7 1010,64.8" stroke-opacity="0.41"/>
+        <path d="M-10,555.0 L416.9,555.0 C760.9,555.0 903.2,98.8 1010,36.6" stroke-opacity="0.44"/>
       </g>
+      <path class="nb-lead-glow" d="M-10,555 L400,555 C753.8,555 900.2,78.9 1010,14" fill="none" stroke="#FF5722" stroke-width="10" stroke-opacity=".45" filter="url(#nbGlow)"/>
+      <path class="nb-lead" d="M-10,555 L400,555 C753.8,555 900.2,78.9 1010,14" fill="none" stroke="#FF5722" stroke-width="2.5" stroke-linecap="round"/>
     </svg>
   </div>
-  <p class="hero-nb-phil">「ノビシロ」のない組織は、ない。</p>
+  <p class="hero-nb-phil"><span class="en">NOBISHIRO</span><span class="ja">「ノビシロ」のない組織は、ない。</span></p>
 </section>
 
 <!-- ====================================================
