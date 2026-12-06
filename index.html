@@ -3268,6 +3268,85 @@ a.news-item:hover .news-title { color: var(--navy); }
   .ms-name { font-size:16px; }
   .ms-title { font-size:12.5px; }
 }
+
+/* ============================================================
+   ヒーロー：伸びしろの線（12/6）
+   左に文字、右に「今のままの線」と「伸びる線」。間の面がノビシロ。
+   1画面に収め、下のメディア出演の帯を少し見せてスクロールを促す。動きは線が1回伸びるだけ
+============================================================ */
+.hero.hero-nb {
+  min-height: 0;
+  height: calc(100svh - 76px);
+  min-height: 600px; max-height: 920px;
+  align-items: stretch; text-align: left;
+  padding: 96px var(--pad-x) 0;
+}
+.hero-nb .hero-text {
+  width: 100%; max-width: var(--max-w); margin: 0 auto;
+  align-items: flex-start; justify-content: center;
+  padding: 0; flex: 1;
+}
+.hero-nb .hero-text > * { max-width: 600px; }
+.hero-nb .hero-kicker {
+  font-size: clamp(14px, 1.1vw, 16px); line-height: 1.8;
+  padding: 12px 0; margin-bottom: 28px;
+  border-top: none; border-bottom: none;
+  border-left: 3px solid var(--orange); padding-left: 16px;
+}
+.hero-nb .hero-kicker .accent { font-size: 1.25em; }
+.hero-nb .hero-h1 { font-size: clamp(44px, 6vw, 88px); margin-bottom: 28px; }
+.hero-nb .hero-sub { margin: 0 0 36px; font-size: clamp(17px, 1.4vw, 20px); }
+.hero-nb-visual {
+  position: absolute; z-index: 1; pointer-events: none;
+  right: 0; bottom: 0; top: 96px; width: 60%;
+}
+.hero-nb-visual svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.nb-t-small { font: 700 16px var(--font-ja); fill: rgba(255,255,255,.75); letter-spacing: .04em; }
+.nb-t-big { font: 900 60px var(--font-ja); fill: #fff; letter-spacing: .04em; }
+.nb-t-phil { font: 700 19px var(--font-ja); fill: rgba(255,255,255,.9); letter-spacing: .02em; }
+/* 動き：線が1回だけ伸び、そのあと面と文字が出る */
+.nb-grow { stroke-dasharray: 1; stroke-dashoffset: 1; animation: nb-draw 1.4s cubic-bezier(.6,0,.2,1) .3s forwards; }
+.nb-gap, .nb-label, .hero-nb-phil { opacity: 0; animation: nb-fade .8s ease 1.4s forwards; }
+@keyframes nb-draw { to { stroke-dashoffset: 0; } }
+@keyframes nb-fade { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .nb-grow { animation: none; stroke-dashoffset: 0; }
+  .nb-gap, .nb-label, .hero-nb-phil { animation: none; opacity: 1; }
+}
+/* 文字と線が重なる幅：線を右下に寄せて薄くする */
+@media (max-width: 1240px) and (min-width: 961px) {
+  .hero-nb-visual { width: 56%; }
+}
+/* ヘッダー：目立つボタンは「無料診断を予約」だけ。お問い合わせは枠線の控えめなボタンに */
+#hdr .nav-cta-2 {
+  background: transparent; color: var(--navy); box-shadow: none;
+  border: 1.5px solid rgba(7,52,139,.35);
+}
+#hdr .nav-cta-2::after, #hdr .nav-cta-2::before { display: none; }
+#hdr .nav-cta-2:hover { background: rgba(7,52,139,.06); box-shadow: none; }
+/* スマホ：文字 → 線の図 → ボタンの順。帯が少し見えるところまでを1画面に */
+@media (max-width: 960px) {
+  .hero.hero-nb { height: auto; min-height: 0; max-height: none; padding: 92px var(--pad-x) 0; }
+  .hero-nb .hero-text { display: flex; flex-direction: column; }
+  .hero-nb .hero-kicker { font-size: 13px; padding: 4px 0 4px 12px; margin-bottom: 18px; }
+  .hero-nb .hero-h1 { font-size: clamp(38px, 10.5vw, 56px); margin-bottom: 16px; }
+  .hero-nb .hero-sub { font-size: 15px; margin-bottom: 0; }
+  .hero-nb .hero-cta-row { margin: 0; }
+  /* 図は下側だけ見せる（線は上へ抜けるので上を切ってよい） */
+  .hero-nb-visual { position: relative; top: auto; width: auto; height: clamp(230px, 46vw, 360px); overflow: hidden; margin: 0 calc(var(--pad-x) * -1);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 35%); mask-image: linear-gradient(to bottom, transparent 0, #000 35%); }
+  .hero-nb-visual svg { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; }
+}
+.hero-nb-phil { display: none; }
+/* 幅の狭いスマホ：図が小さくなるので図の中の文字を大きく、理念は図の下に文字で出す */
+@media (max-width: 600px) {
+  .nb-t-small { font-size: 28px; }
+  .nb-t-big { font-size: 70px; }
+  .nb-label { transform: translateY(30px); }
+  .nb-t-phil { display: none; }
+  .hero-nb-phil { display: block; text-align: right; font-size: 14px; font-weight: 700; color: rgba(255,255,255,.9); margin: -26px 0 24px; position: relative; z-index: 1; }
+}
+@media (max-width: 960px) and (min-width: 601px) { .hero-nb-visual { margin-bottom: 24px; } }
 </style>
 
 <!-- Google tag (gtag.js) - GA4 -->
@@ -3376,20 +3455,12 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </nav>
 </div>
 
-<section class="hero" id="top">
-  <div class="hero-bg-lines" aria-hidden="true">
-    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-      <path d="M-100,820 Q300,720 650,520 T1550,140" stroke="rgba(255,255,255,.10)" stroke-width="1.4" fill="none"/>
-      <path d="M-100,880 Q400,780 750,580 T1550,210" stroke="rgba(255,255,255,.07)" stroke-width="1.2" fill="none"/>
-      <path d="M-100,720 Q250,660 550,460 T1550,80" stroke="rgba(255,255,255,.05)" stroke-width="1" fill="none"/>
-      <path d="M-100,950 Q500,860 850,640 T1550,280" stroke="rgba(255,255,255,.04)" stroke-width="1" fill="none"/>
-    </svg>
-  </div>
-  <div class="hero-text rv">
-    <div class="hero-kicker">
+<section class="hero hero-nb" id="top">
+  <div class="hero-text">
+    <p class="hero-kicker">
       売上の7割を、社長とエース1〜2名で作っている<br>
       「<span class="accent">エース依存</span>」の営業組織専門
-    </div>
+    </p>
     <h1 class="hero-h1">
       <span class="accent">属人化</span><span class="hira-sm">を</span><br>
       <span class="fwd">型</span><span class="hira-sm">と</span><span class="fwd">仕組み</span><span class="hira-sm">で</span><br>
@@ -3403,6 +3474,29 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <a href="#cta" class="hero-btn">無料診断を予約する <span>→</span></a>
     </div>
   </div>
+  <!-- 伸びしろの線（12/6）：今のままの線と、型と仕組みで伸びる線。その間がノビシロ。数字・目盛りは付けない -->
+  <div class="hero-nb-visual" aria-hidden="true">
+    <svg viewBox="0 0 800 640" preserveAspectRatio="xMaxYMax meet" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="nbGap" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#fff" stop-opacity=".04"/>
+          <stop offset=".5" stop-color="#fff" stop-opacity=".14"/>
+          <stop offset="1" stop-color="#fff" stop-opacity=".26"/>
+        </linearGradient>
+      </defs>
+      <path class="nb-gap" d="M40,540 C300,540 480,420 840,-20 L840,490 Z" fill="url(#nbGap)"/>
+      <path class="nb-now" d="M40,540 L840,490" stroke="rgba(255,255,255,.55)" stroke-width="2" stroke-dasharray="6 9" fill="none"/>
+      <path class="nb-grow" d="M40,540 C300,540 480,420 840,-20" stroke="#FF5722" stroke-width="5" stroke-linecap="round" fill="none" pathLength="1"/>
+      <circle cx="40" cy="540" r="8" fill="#fff"/>
+      <text class="nb-t-small" x="40" y="580" text-anchor="middle">いま</text>
+      <text class="nb-t-small" x="786" y="522" text-anchor="end">このままの線</text>
+      <g class="nb-label">
+        <text class="nb-t-big" x="772" y="432" text-anchor="end">ノビシロ</text>
+        <text class="nb-t-phil" x="772" y="470" text-anchor="end">「ノビシロ」のない組織は、ない。</text>
+      </g>
+    </svg>
+  </div>
+  <p class="hero-nb-phil">「ノビシロ」のない組織は、ない。</p>
 </section>
 
 <!-- ====================================================
