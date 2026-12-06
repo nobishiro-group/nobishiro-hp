@@ -3,14 +3,14 @@
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var io = 'IntersectionObserver' in window;
 
-  /* マーカー・タイムライン：画面に入ったら .in を付ける（1回だけ） */
+  /* マーカー・タイムライン：画面に入ったら .is-on を付ける（1回だけ） */
   var targets = document.querySelectorAll('.mk, .tl');
   if (reduce || !io) {
-    targets.forEach(function(el){ el.classList.add('in'); });
+    targets.forEach(function(el){ el.classList.add('is-on'); });
   } else {
     var ob = new IntersectionObserver(function(es){
       es.forEach(function(e){
-        if (e.isIntersecting) { e.target.classList.add('in'); ob.unobserve(e.target); }
+        if (e.isIntersecting) { e.target.classList.add('is-on'); ob.unobserve(e.target); }
       });
     }, { rootMargin: '0px 0px -30% 0px', threshold: 0 });
     targets.forEach(function(el){ ob.observe(el); });

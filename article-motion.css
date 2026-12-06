@@ -26,19 +26,19 @@
 
 /* ---------- 2) マーカー ---------- */
 .mk{background-image:linear-gradient(transparent 62%,rgba(255,87,34,.24) 62%);background-repeat:no-repeat;background-size:0% 100%;transition:background-size 1.1s cubic-bezier(.4,0,.2,1)}
-.mk.in{background-size:100% 100%}
+.mk.is-on{background-size:100% 100%}
 .staff .mk{background-image:linear-gradient(transparent 62%,rgba(255,138,101,.42) 62%)}
 
 /* ---------- 3) タイムライン ---------- */
 .tl{list-style:none;position:relative;margin:36px 0 8px;padding:4px 0 4px 34px}
 .tl::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:var(--rule)}
 .tl::after{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:var(--navy);transform-origin:top;transform:scaleY(0);transition:transform 1.6s cubic-bezier(.4,0,.2,1)}
-.tl.in::after{transform:scaleY(1)}
+.tl.is-on::after{transform:scaleY(1)}
 .tl li{position:relative;padding-bottom:26px}
 .tl li:last-child{padding-bottom:0}
 .tl li::before{content:"";position:absolute;left:-32px;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:2px solid #C9CFDA;box-sizing:border-box;transition:background .35s,border-color .35s,transform .35s}
-.tl.in li::before{background:var(--navy);border-color:var(--navy)}
-.tl.in li.hl::before{background:var(--orange);border-color:var(--orange);transform:scale(1.15)}
+.tl.is-on li::before{background:var(--navy);border-color:var(--navy)}
+.tl.is-on li.hl::before{background:var(--orange);border-color:var(--orange);transform:scale(1.15)}
 .tl li:nth-child(1)::before{transition-delay:.05s}
 .tl li:nth-child(2)::before{transition-delay:.5s}
 .tl li:nth-child(3)::before{transition-delay:.95s}
