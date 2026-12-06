@@ -83,6 +83,14 @@
 - 効果はClarityで、事例ページを最後まで読んだ人の割合を入れる前後で比べる
 - 画面に入ったことを示すクラス名は `is-on`。各ページの `.in` は箱の枠（`.staff .in` など）に使われているので、動きの合図には使わない（2026-12 試行版で担当者よりの枠が崩れた）
 
+### セクション見出しの型（トップ・会社概要共通）
+
+2026-12-06 土屋さん承認でトップを会社概要と同じ型にそろえた。新しいセクションを足す時もこの型で作る。
+- 見出しの箱に `sec-tag` を付け、`data-en="CASES"` のように英字を入れる（背景に薄い大きな英字が出る）。中は `<p class="mvv-tag"><span class="en">CASES</span></p>` ＋ `h2` ＋ 必要なら `p.sec-lead`。左寄せ
+- 背景の英字がはみ出さないよう、セクションは `.sucmof-sec`（または `.profile-top`）の中に置く（`overflow-x:clip` が効く）
+- 申し込み系（`#solution-cta`・`#cta`・`#contact`）は従来の見出しのまま。CTAの計測で使う id（hdr・fix_hdr・top・solution-cta・cta・profile・contact）は消さない
+- トップの並びは「ヒーロー → 実績の数字（`.kpi.kpi-strip`）→ 導入事例（`.tc-rail`、スマホは横スワイプ）→ 問題・根本原因・よくある間違い（`#problems` の中に `#why`・`#mistakes`）→ サービス…」。事例を足す時は `.tc-rail` にもカードを足すか差し替える
+
 ### メニューの並び
 
 ヘッダーとフッターのメニューは「サービス／導入事例／コラム／お知らせ／会社概要」の順（2026-11-14決定）。リンク先は、サービス＝`index.html#solution-cta`、お知らせ＝`news.html`、会社概要＝`company.html`（2026-11-15 トップの会社概要と信念を company.html に移した）。項目を変える時は、`index.html` の4箇所（ヘッダー2つ・スマホメニュー・フッター）、`cases.html`・`case-*.html`・`column.html`・`company.html`・`news.html` のヘッダー（PC用 `.gnav` とスマホ用 `.gnav-sp`）とフッター、ほかのページのフッターを全部直す。
