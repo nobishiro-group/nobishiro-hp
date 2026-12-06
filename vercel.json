@@ -71,6 +71,11 @@
       "permanent": false
     },
     {
+      "source": "/li/discount{/}?",
+      "destination": "/column-discount.html?utm_source=linkedin&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
       "source": "/li/lcs{/}?",
       "destination": "/case-lcs.html?utm_source=linkedin&utm_medium=social&utm_content=post",
       "permanent": false
@@ -123,6 +128,11 @@
     {
       "source": "/x/newbie{/}?",
       "destination": "/column-inexperienced-sales.html?utm_source=x&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
+      "source": "/x/discount{/}?",
+      "destination": "/column-discount.html?utm_source=x&utm_medium=social&utm_content=post",
       "permanent": false
     },
     {
