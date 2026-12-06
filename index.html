@@ -3232,6 +3232,28 @@ a.news-item:hover .news-title { color: var(--navy); }
   .reason-card-title { min-height: 0; font-size: 17px; }
   .reason-card-text { font-size: 15px; line-height: 1.85; }
 }
+
+/* ============================================================
+   メディア出演・掲載の1行（12/6）：ファーストビュー直下。写真は小さく1枚、押すとJ:COM出演のお知らせへ
+============================================================ */
+.media-strip { background:#fff; border-bottom:1px solid var(--rule); }
+.media-strip-inner { max-width:1200px; margin:0 auto; padding:18px var(--pad-x); display:flex; align-items:center; justify-content:center; gap:18px; }
+.media-strip-photo { flex:0 0 auto; display:block; width:104px; aspect-ratio:16/9; border-radius:4px; overflow:hidden; box-shadow:0 1px 6px rgba(0,0,0,.08); }
+.media-strip-photo img { width:100%; height:100%; object-fit:cover; display:block; }
+.media-strip-body { display:flex; align-items:center; flex-wrap:wrap; gap:6px 18px; min-width:0; }
+.media-strip-label { font-size:12px; font-weight:700; letter-spacing:.08em; color:var(--navy); padding-right:18px; border-right:1px solid var(--rule); white-space:nowrap; }
+.media-strip-list { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:4px 0; font-size:14px; }
+.media-strip-list li + li::before { content:"／"; color:rgba(0,0,0,.28); margin:0 .5em; }
+.media-strip-list a { color:#333; text-decoration:none; }
+.media-strip-list a:hover { color:var(--navy); text-decoration:underline; text-underline-offset:3px; }
+@media (max-width: 768px) {
+  .media-strip-inner { justify-content:flex-start; align-items:flex-start; gap:14px; padding:16px var(--pad-x); }
+  .media-strip-photo { width:88px; margin-top:2px; }
+  .media-strip-body { flex-direction:column; align-items:flex-start; gap:4px; }
+  .media-strip-label { font-size:11px; padding-right:0; border-right:none; }
+  .media-strip-list { flex-direction:column; gap:1px; font-size:13px; line-height:1.6; }
+  .media-strip-list li + li::before { content:none; }
+}
 </style>
 
 <!-- Google tag (gtag.js) - GA4 -->
@@ -3368,6 +3390,23 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     </div>
   </div>
 </section>
+
+<!-- ====================================================
+     01a. メディア出演・掲載（ファーストビュー直下の1行。J:COMの写真は使用の了解あり）
+==================================================== -->
+<aside class="media-strip" aria-label="メディア出演・掲載">
+  <div class="media-strip-inner">
+    <a class="media-strip-photo" href="news-20260828-chibaste.html"><img src="news-20260828-chibaste.webp" width="828" height="457" alt="J:COM「ちばステLIVE！」に生出演する株式会社ノビシロ代表の土屋" decoding="async"></a>
+    <div class="media-strip-body">
+      <span class="media-strip-label">メディア出演・掲載</span>
+      <ul class="media-strip-list">
+        <li><a href="news-20260828-chibaste.html">J:COM「ちばステLIVE！」生出演</a></li>
+        <li><a href="https://the-next-generation.jp/2026/09/04/%e3%80%8c%e3%83%8e%e3%83%93%e3%82%b7%e3%83%ad%e3%80%8d%e3%81%ae%e3%81%aa%e3%81%84%e4%ba%ba%e3%81%af%e3%80%81%e3%81%84%e3%81%aa%e3%81%84/" target="_blank" rel="noopener">THE NEXT GENERATION</a></li>
+        <li><a href="https://kigyo-meikan.com/archives/tsuchiya_tomohiko/" target="_blank" rel="noopener">企業名鑑</a></li>
+      </ul>
+    </div>
+  </div>
+</aside>
 
 <!-- ====================================================
      01b. プロジェクト事例の数字（ファーストビューの直後に置く）
@@ -3889,6 +3928,63 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 </section>
 
 <!-- ====================================================
+     役員紹介（12/6 FAQの後・申込みの前へ移動）
+==================================================== -->
+<section class="profile profile-top sec" id="profile">
+  <div class="profile-inner">
+    <div class="profile-head sec-tag rv" data-en="MANAGEMENT">
+      <div class="mvv-tag"><span class="en">MANAGEMENT</span></div>
+      <h2 class="sec-h2">役員紹介</h2>
+    </div>
+
+    <!-- 土屋 -->
+    <div class="founder-block rv">
+      <div class="founder-photo">
+        <img src="tsuchiya-tomohiko-nobishiro-ceo.webp" alt="株式会社ノビシロ 代表取締役 土屋朋彦" width="1080" height="1080" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <div class="founder-role-en">CEO</div>
+        <h3 class="founder-name">土屋 朋彦</h3>
+        <div class="founder-name-en">Tsuchiya Tomohiko</div>
+        <div class="founder-title">代表取締役</div>
+        <div class="founder-cert">プロモーショナル・マーケター／SELプラクティショナー</div>
+        <div class="founder-origin">千葉県出身</div>
+        <div class="founder-sns"><a href="https://www.linkedin.com/in/%E6%9C%8B%E5%BD%A6-%E5%9C%9F%E5%B1%8B-b54152406/" class="founder-linkedin" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のLinkedInプロフィール"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"/></svg></a><a href="https://x.com/nobishiro_t" class="founder-linkedin founder-sns-x" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のX（旧Twitter）"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><path fill="#fff" transform="translate(5 5) scale(.5833)" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://note.com/nobishiro_ceo" class="founder-linkedin founder-sns-note" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のnote"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><text x="12" y="15.2" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="800" fill="#fff" letter-spacing="-.2">note</text></svg></a></div>
+        <div class="story-stage">
+          <p class="story-stage-text">TOPPAN株式会社にて約14年間、大手企業の販促プロモーション支援と法人営業に従事。社長やエースの売り方を言葉にして、全員が使える形にする支援に取り組んでいます。</p>
+          <p class="story-stage-text founder-text-spaced">「正論」を伝えて終わりにせず、社長と共に泥臭く現場へ入り、<strong>10人中10人が売れる「自走組織」</strong>を構築します。</p>
+        </div>
+        
+      </div>
+    </div>
+
+    <!-- 今関 -->
+    <div class="founder-block rv">
+      <div class="founder-photo">
+        <img src="imazeki-takafumi-nobishiro-coo.webp" alt="株式会社ノビシロ 取締役 今関貴文" width="1080" height="1080" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <div class="founder-role-en">COO</div>
+        <h3 class="founder-name">今関 貴文</h3>
+        <div class="founder-name-en">Imazeki Takafumi</div>
+        <div class="founder-title">取締役</div>
+        <div class="founder-cert">SELプラクティショナー</div>
+        <div class="founder-origin">千葉県出身</div>
+        <a href="https://www.linkedin.com/in/takafumi-imazeki/" class="founder-linkedin" target="_blank" rel="noopener noreferrer" aria-label="今関貴文のLinkedInプロフィール"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"/></svg></a>
+        <div class="story-stage">
+          <p class="story-stage-text">株式会社ガリバーインターナショナル（現 株式会社IDOM）で8年、SUV専門ブランドの立ち上げや営業マネージャーを担当。その後株式会社リクルートで6年、HR領域の営業戦略立案を担当。</p>
+          <p class="story-stage-text founder-text-spaced">「型は、現場が動いて初めて意味を持つ」。現場の腹落ち感を醸成し、現場と一緒に汗をかく当事者として、<strong>「10人中10人が売れる組織」</strong>を作ります。</p>
+        </div>
+        
+      </div>
+    </div>
+    <div class="profile-more rv">
+      <a href="company.html#profile">役員の経歴と会社概要を見る <span>→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
      CTA — premium design
 ==================================================== -->
 <section class="cta-section sec" id="cta">
@@ -3977,59 +4073,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </div>
 </section>
 
-<section class="profile profile-top sec" id="profile">
-  <div class="profile-inner">
-    <div class="profile-head sec-tag rv" data-en="MANAGEMENT">
-      <div class="mvv-tag"><span class="en">MANAGEMENT</span></div>
-      <h2 class="sec-h2">役員紹介</h2>
-    </div>
-
-    <!-- 土屋 -->
-    <div class="founder-block rv">
-      <div class="founder-photo">
-        <img src="tsuchiya-tomohiko-nobishiro-ceo.webp" alt="株式会社ノビシロ 代表取締役 土屋朋彦" width="1080" height="1080" loading="lazy" decoding="async">
-      </div>
-      <div>
-        <div class="founder-role-en">CEO</div>
-        <h3 class="founder-name">土屋 朋彦</h3>
-        <div class="founder-name-en">Tsuchiya Tomohiko</div>
-        <div class="founder-title">代表取締役</div>
-        <div class="founder-cert">プロモーショナル・マーケター／SELプラクティショナー</div>
-        <div class="founder-origin">千葉県出身</div>
-        <div class="founder-sns"><a href="https://www.linkedin.com/in/%E6%9C%8B%E5%BD%A6-%E5%9C%9F%E5%B1%8B-b54152406/" class="founder-linkedin" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のLinkedInプロフィール"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"/></svg></a><a href="https://x.com/nobishiro_t" class="founder-linkedin founder-sns-x" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のX（旧Twitter）"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><path fill="#fff" transform="translate(5 5) scale(.5833)" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://note.com/nobishiro_ceo" class="founder-linkedin founder-sns-note" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のnote"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><text x="12" y="15.2" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="800" fill="#fff" letter-spacing="-.2">note</text></svg></a></div>
-        <div class="story-stage">
-          <p class="story-stage-text">TOPPAN株式会社にて約14年間、大手企業の販促プロモーション支援と法人営業に従事。社長やエースの売り方を言葉にして、全員が使える形にする支援に取り組んでいます。</p>
-          <p class="story-stage-text founder-text-spaced">「正論」を伝えて終わりにせず、社長と共に泥臭く現場へ入り、<strong>10人中10人が売れる「自走組織」</strong>を構築します。</p>
-        </div>
-        
-      </div>
-    </div>
-
-    <!-- 今関 -->
-    <div class="founder-block rv">
-      <div class="founder-photo">
-        <img src="imazeki-takafumi-nobishiro-coo.webp" alt="株式会社ノビシロ 取締役 今関貴文" width="1080" height="1080" loading="lazy" decoding="async">
-      </div>
-      <div>
-        <div class="founder-role-en">COO</div>
-        <h3 class="founder-name">今関 貴文</h3>
-        <div class="founder-name-en">Imazeki Takafumi</div>
-        <div class="founder-title">取締役</div>
-        <div class="founder-cert">SELプラクティショナー</div>
-        <div class="founder-origin">千葉県出身</div>
-        <a href="https://www.linkedin.com/in/takafumi-imazeki/" class="founder-linkedin" target="_blank" rel="noopener noreferrer" aria-label="今関貴文のLinkedInプロフィール"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"/></svg></a>
-        <div class="story-stage">
-          <p class="story-stage-text">株式会社ガリバーインターナショナル（現 株式会社IDOM）で8年、SUV専門ブランドの立ち上げや営業マネージャーを担当。その後株式会社リクルートで6年、HR領域の営業戦略立案を担当。</p>
-          <p class="story-stage-text founder-text-spaced">「型は、現場が動いて初めて意味を持つ」。現場の腹落ち感を醸成し、現場と一緒に汗をかく当事者として、<strong>「10人中10人が売れる組織」</strong>を作ります。</p>
-        </div>
-        
-      </div>
-    </div>
-    <div class="profile-more rv">
-      <a href="company.html#profile">役員の経歴と会社概要を見る <span>→</span></a>
-    </div>
-  </div>
-</section>
 <!-- ====================================================
      10.5 NEWS（お知らせ・掲載情報）
 ==================================================== -->
