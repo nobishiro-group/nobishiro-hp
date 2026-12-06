@@ -57,8 +57,8 @@
 .kpi-ttl{display:flex;align-items:baseline;gap:14px;margin:0 0 22px;font-size:17px;font-weight:700;color:var(--navy);line-height:1.5}
 .kpi-ttl .no{font-family:var(--font-en);font-weight:800;font-size:12px;letter-spacing:.16em;color:var(--orange);flex:none}
 .kpi-row{display:grid;grid-template-columns:minmax(0,1fr) 96px minmax(0,1.25fr);align-items:end;gap:20px}
-.kpi-row .tag{display:block;font-family:var(--font-en);font-weight:800;font-size:11px;letter-spacing:.18em;color:var(--ink-light);margin-bottom:6px}
-.kpi-a .tag{color:var(--orange)}
+.kpi-row .kpi-tag{display:block;font-family:var(--font-en);font-weight:800;font-size:11px;letter-spacing:.18em;color:var(--ink-light);margin-bottom:6px}
+.kpi-a .kpi-tag{color:var(--orange)}
 .kpi-row .v{display:block;font-family:var(--font-en);font-weight:800;line-height:1;letter-spacing:-.01em;white-space:nowrap}
 .kpi-b .v{font-size:34px;color:#9AA1AD}
 .kpi-a .v{font-size:68px;color:var(--navy)}
@@ -76,10 +76,13 @@
 .kpi-bars .goal{position:absolute;top:-6px;bottom:-6px;left:var(--x);border-left:2px dashed var(--orange)}
 .kpi-bars .goal span{position:absolute;bottom:100%;left:-1px;transform:translateX(-50%);margin-bottom:4px;font-size:11px;font-weight:700;color:var(--orange);white-space:nowrap}
 .kpi-bars.has-goal{margin-top:40px}
+.kpi-who{margin:0 0 10px;font-size:13px;font-weight:700;color:var(--ink-light)}
+.kpi-row + .kpi-who{margin-top:30px;padding-top:24px;border-top:1px dashed var(--rule)}
+.kpi-note{margin:0;padding:0 40px 26px;font-size:12px;color:var(--ink-light);line-height:1.7}
 .kpi.is-on .kpi-arr::before,.kpi.is-on .kpi-bars .bar i{transform:scaleX(1)}
 .kpi.is-on .kpi-arr::after{opacity:1}
 @media (max-width:600px){
-  .kpi-item{padding:24px 20px 28px}
+  .kpi-item{padding:24px 20px 28px} .kpi-note{padding:0 20px 22px}
   .kpi-ttl{font-size:15px;gap:10px;flex-direction:column;align-items:flex-start}
   .kpi-row{grid-template-columns:minmax(0,1fr) 40px minmax(0,1.2fr);gap:10px}
   .kpi-b .v{font-size:24px}.kpi-b .v.ja{font-size:18px}

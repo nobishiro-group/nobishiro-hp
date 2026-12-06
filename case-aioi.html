@@ -104,14 +104,6 @@ main{padding-top:96px}
 .rinen{list-style:none;margin:8px 0 28px;border-left:3px solid var(--orange);padding:6px 0 6px 22px}
 .rinen li{font-weight:700;font-size:16px;padding:6px 0}
 .rinen li span{font-family:var(--font-en);color:var(--orange);font-weight:800;margin-right:12px}
-.data{margin:32px 0 8px;background:var(--offwhite);padding:26px 28px;position:relative}
-.data .lb{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--navy);padding:4px 12px;margin-bottom:14px}
-.data .row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;text-align:center;margin-top:8px}
-.data .from{font-size:15px;color:var(--ink-mid);font-weight:700}
-.data .to{font-size:22px;color:var(--navy);font-weight:900;font-family:var(--font-en)}
-.data .to small,.data .from small{font-family:var(--font-ja);font-size:13px;font-weight:700}
-.data .arr{color:var(--orange);font-size:22px;font-weight:900}
-.data .note{font-size:12px;color:var(--ink-light);margin-top:14px}
 
 /* ---------- 担当者より ---------- */
 .staff{position:relative;background:var(--navy);color:#fff;overflow:hidden;margin-top:80px}
@@ -321,15 +313,44 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <li class="hl"><div class="when">8月3日<small>開始から2週間</small></div><div class="what">「次回の予定日」の入力率が <b>93.5%</b> に到達</div></li>
         <li><div class="when">その後<small>3〜4ヶ月</small></div><div class="what">入力の継続率 <b>80%以上</b> を維持。毎週の定例で案件を確認し続ける</div></li>
       </ol>
-      <div class="data">
-        <span class="lb">SFAのルールを動かす前と比べた変化</span>
-        <p style="font-size:14px;margin:0;color:var(--ink-mid)">SFAに「次回の予定日」が入っている案件の割合</p>
-        <div class="row"><div class="from">26.4<small>%</small></div><div class="arr">→</div><div class="to">91.6<small>%</small></div></div>
-        <p style="font-size:14px;margin:18px 0 0;color:var(--ink-mid)">SFAに「次回の行動予定」が入っている案件の割合</p>
-        <div class="row"><div class="from">44.7<small>%</small></div><div class="arr">→</div><div class="to">82.8<small>%</small></div></div>
-        <p style="font-size:14px;margin:18px 0 0;color:var(--ink-mid)">動きのないまま止まっていた案件の数</p>
-        <div class="row"><div class="from">273<small>件</small></div><div class="arr">→</div><div class="to">23<small>件（約9割減）</small></div></div>
-        <p class="note">※取り組みの対象となった営業メンバーの案件で集計。「次回の予定日」の入力率は、ルール開始から2週間（8/3）で93.5%に到達。その後も入力の継続率は3〜4ヶ月にわたり80%以上を維持</p>
+      <div class="kpi" role="group" aria-label="SFAのルールを動かす前と比べた変化">
+        <div class="kpi-item">
+      <p class="kpi-ttl"><span class="no">RESULT 01</span>SFAに「次回の予定日」が入っている案件の割合</p>
+      <div class="kpi-row">
+        <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">26.4<small>%</small></span><span class="when">ルールを動かす前</span></div>
+        <span class="kpi-arr" aria-hidden="true"></span>
+        <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">91.6<small>%</small></span></div>
+      </div>
+      <div class="kpi-bars" aria-hidden="true">
+        <div class="bar b"><i style="--w:26.4%"></i></div>
+        <div class="bar a"><i style="--w:91.6%"></i></div>
+      </div>
+    </div>
+        <div class="kpi-item">
+      <p class="kpi-ttl"><span class="no">RESULT 02</span>SFAに「次回の行動予定」が入っている案件の割合</p>
+      <div class="kpi-row">
+        <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">44.7<small>%</small></span><span class="when">ルールを動かす前</span></div>
+        <span class="kpi-arr" aria-hidden="true"></span>
+        <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">82.8<small>%</small></span></div>
+      </div>
+      <div class="kpi-bars" aria-hidden="true">
+        <div class="bar b"><i style="--w:44.7%"></i></div>
+        <div class="bar a"><i style="--w:82.8%"></i></div>
+      </div>
+    </div>
+        <div class="kpi-item">
+      <p class="kpi-ttl"><span class="no">RESULT 03</span>動きのないまま止まっていた案件の数</p>
+      <div class="kpi-row">
+        <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">273<small>件</small></span><span class="when">ルールを動かす前</span></div>
+        <span class="kpi-arr" aria-hidden="true"></span>
+        <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">23<small>件</small></span><span class="when">約9割減</span></div>
+      </div>
+      <div class="kpi-bars" aria-hidden="true">
+        <div class="bar b"><i style="--w:100%"></i></div>
+        <div class="bar a"><i style="--w:8.4%"></i></div>
+      </div>
+    </div>
+        <p class="kpi-note">※取り組みの対象となった営業メンバーの案件で集計。「次回の予定日」の入力率は、ルール開始から2週間（8/3）で93.5%に到達。その後も入力の継続率は3〜4ヶ月にわたり80%以上を維持</p>
       </div>
     </section>
 

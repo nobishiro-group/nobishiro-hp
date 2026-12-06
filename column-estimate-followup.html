@@ -74,14 +74,6 @@ main{padding-top:96px}
 .rinen{list-style:none;margin:8px 0 28px;border-left:3px solid var(--orange);padding:6px 0 6px 22px}
 .rinen li{font-weight:700;font-size:16px;padding:6px 0}
 .rinen li span{font-family:var(--font-en);color:var(--orange);font-weight:800;margin-right:12px}
-.data{margin:32px 0 8px;background:var(--offwhite);padding:26px 28px;position:relative}
-.data .lb{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--navy);padding:4px 12px;margin-bottom:14px}
-.data .row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;text-align:center;margin-top:8px}
-.data .from{font-size:15px;color:var(--ink-mid);font-weight:700}
-.data .to{font-size:22px;color:var(--navy);font-weight:900;font-family:var(--font-en)}
-.data .to small,.data .from small{font-family:var(--font-ja);font-size:13px;font-weight:700}
-.data .arr{color:var(--orange);font-size:22px;font-weight:900}
-.data .note{font-size:12px;color:var(--ink-light);margin-top:14px}
 
 /* ---------- CTA ---------- */
 .cta{position:relative;background:var(--offwhite);overflow:hidden;margin-top:72px}
@@ -139,9 +131,6 @@ footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 
 .pts{list-style:none;margin:4px 0 28px;display:grid;gap:8px}
 .pts li{position:relative;background:var(--offwhite);padding:12px 18px 12px 40px;font-weight:700;font-size:15px;line-height:1.7}
 .pts li::before{content:"";position:absolute;left:18px;top:1.25em;width:8px;height:8px;background:var(--navy);transform:skewX(-14deg)}
-.data + .data{margin-top:12px}
-.data .row br + small{color:var(--ink-light);font-size:12px}
-@media (max-width:600px){.data{padding:22px 18px}.data .row{gap:8px}.data .to{font-size:20px}}
 .tonote a{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--navy)}
 .tonote a::after{content:"↗";font-family:var(--font-en)}
 .tonote a:hover{text-decoration:underline;text-underline-offset:4px}
@@ -318,9 +307,9 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <div class="kpi-item">
           <p class="kpi-ttl"><span class="no">RESULT 01</span>次の連絡日が入っている見積もりの割合</p>
           <div class="kpi-row">
-            <div class="kpi-b"><span class="tag">BEFORE</span><span class="v ja">4件に1件</span><span class="when">測り始めた初日</span></div>
+            <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v ja">4件に1件</span><span class="when">測り始めた初日</span></div>
             <span class="kpi-arr" aria-hidden="true"></span>
-            <div class="kpi-a"><span class="tag">AFTER</span><span class="v">91<small>%</small></span><span class="when">10月末</span></div>
+            <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">91<small>%</small></span><span class="when">10月末</span></div>
           </div>
           <div class="kpi-bars has-goal" aria-hidden="true">
             <div class="bar b"><i style="--w:25%"></i></div>
@@ -331,9 +320,9 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <div class="kpi-item">
           <p class="kpi-ttl"><span class="no">RESULT 02</span>予定の入っていない案件</p>
           <div class="kpi-row">
-            <div class="kpi-b"><span class="tag">BEFORE</span><span class="v">273<small>件</small></span></div>
+            <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">273<small>件</small></span></div>
             <span class="kpi-arr" aria-hidden="true"></span>
-            <div class="kpi-a"><span class="tag">AFTER</span><span class="v">23<small>件</small></span></div>
+            <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">23<small>件</small></span></div>
           </div>
           <div class="kpi-bars" aria-hidden="true">
             <div class="bar b"><i style="--w:100%"></i></div>

@@ -99,14 +99,6 @@ main{padding-top:96px}
 .rinen{list-style:none;margin:8px 0 28px;border-left:3px solid var(--orange);padding:6px 0 6px 22px}
 .rinen li{font-weight:700;font-size:16px;padding:6px 0}
 .rinen li span{font-family:var(--font-en);color:var(--orange);font-weight:800;margin-right:12px}
-.data{margin:32px 0 8px;background:var(--offwhite);padding:26px 28px;position:relative}
-.data .lb{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--navy);padding:4px 12px;margin-bottom:14px}
-.data .row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;text-align:center;margin-top:8px}
-.data .from{font-size:15px;color:var(--ink-mid);font-weight:700}
-.data .to{font-size:22px;color:var(--navy);font-weight:900;font-family:var(--font-en)}
-.data .to small,.data .from small{font-family:var(--font-ja);font-size:13px;font-weight:700}
-.data .arr{color:var(--orange);font-size:22px;font-weight:900}
-.data .note{font-size:12px;color:var(--ink-light);margin-top:14px}
 
 /* ---------- 担当者より ---------- */
 .staff{position:relative;background:var(--navy);color:#fff;overflow:hidden;margin-top:80px}
@@ -314,15 +306,26 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <div class="q">3ヶ月で、どのような変化がありましたか。</div>
       <div class="pull">「私に判断を仰ぐ回数が劇的に減りました。自分に使える時間が増えたんです。」<small>代表取締役　岡 裕輔 様</small></div>
       <div class="ans">
-        <p>一番は、<span class="mk">私に判断を仰ぐ回数が劇的に減ったこと</span>です。おかげさまで、私の時間が空きました。自分に使える時間が増えたんです。</p>
+        <p>一番は、私に判断を仰ぐ回数が劇的に減ったことです。おかげさまで、私の時間が空きました。自分に使える時間が増えたんです。</p>
         <p>二人は、自分の裁量で決めるべきものは、自分たちで判断して決められるようになりました。評価制度も、抽象的なものから具体的なものに置き換わりました。</p>
       </div>
-      <div class="data">
-        <span class="lb">事後アンケートより</span>
-        <p style="font-size:14px;margin:0;color:var(--ink-mid)">社長に判断を仰ぐ回数（1ヶ月あたり）</p>
-        <div class="row"><div class="from">12〜13<small>回</small></div><div class="arr">→</div><div class="to">5〜9<small>回</small></div></div>
-        <div class="row"><div class="from">10<small>回程度</small></div><div class="arr">→</div><div class="to">0〜4<small>回</small></div></div>
-        <p class="note">※幹部お二人それぞれの回答</p>
+      <div class="kpi" role="group" aria-label="事後アンケートより">
+        <div class="kpi-item">
+          <p class="kpi-ttl"><span class="no">RESULT</span>社長に判断を仰ぐ回数（1ヶ月あたり）</p>
+          <p class="kpi-who">幹部 1人目の回答</p>
+          <div class="kpi-row">
+            <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">12〜13<small>回</small></span></div>
+            <span class="kpi-arr" aria-hidden="true"></span>
+            <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">5〜9<small>回</small></span></div>
+          </div>
+          <p class="kpi-who">幹部 2人目の回答</p>
+          <div class="kpi-row">
+            <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">10<small>回程度</small></span></div>
+            <span class="kpi-arr" aria-hidden="true"></span>
+            <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">0〜4<small>回</small></span></div>
+          </div>
+        </div>
+        <p class="kpi-note">※事後アンケートより。幹部お二人それぞれの回答</p>
       </div>
     </section>
 
