@@ -3325,23 +3325,18 @@ a.news-item:hover .news-title { color: var(--navy); }
 @keyframes nb-wipe { to { clip-path: inset(0 0 0 0); } }
 /* 理念：線がこれから伸びていく余白（束の上・扇の手前）に縦書きで置く */
 .hero-nb-phil {
-  position: absolute; z-index: 3; top: 20%; left: 61%;
+  position: absolute; z-index: 3; top: 16%; left: 61%;
   writing-mode: vertical-rl; margin: 0;
   display: flex; gap: 14px; align-items: flex-start;
   font-family: var(--font-ja); font-weight: 700; color: rgba(255,255,255,.88);
-  font-size: clamp(15px, 1.15vw, 17px); letter-spacing: .32em; line-height: 1;
+  font-size: clamp(20px, 1.75vw, 26px); letter-spacing: .26em; line-height: 1;
   text-shadow: 0 0 18px rgba(2,16,52,.6);
-}
-.hero-nb-phil .en {
-  font-family: "Noto Sans JP", sans-serif; font-weight: 600;
-  font-size: 10.5px; letter-spacing: .5em; color: var(--orange);
-  padding-top: 2px;
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-nb-lines svg { animation: none; clip-path: none; }
 }
 @media (max-width: 1240px) and (min-width: 961px) {
-  .hero-nb-phil { left: 57%; }
+  .hero-nb-phil { left: 55%; top: 15%; }
   .hero-nb-lines { -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,.25) 0%, rgba(0,0,0,.45) 45%, #000 70%); mask-image: linear-gradient(to right, rgba(0,0,0,.25) 0%, rgba(0,0,0,.45) 45%, #000 70%); }
 }
 /* ヘッダー：目立つボタンは「無料診断を予約」だけ。お問い合わせは枠線の控えめなボタンに */
@@ -3369,9 +3364,8 @@ a.news-item:hover .news-title { color: var(--navy); }
   .hero-nb-phil {
     top: auto; right: auto; left: var(--pad-x); bottom: calc(clamp(190px, 44vw, 330px) * .42);
     writing-mode: horizontal-tb; flex-direction: column; align-items: flex-start; gap: 8px;
-    font-size: clamp(13px, 2vw, 16px); letter-spacing: .14em;
+    font-size: clamp(17px, 4.6vw, 24px); letter-spacing: .1em;
   }
-  .hero-nb-phil .en { font-size: 9.5px; letter-spacing: .4em; padding: 0; }
 }
 </style>
 
@@ -3527,7 +3521,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <path class="nb-lead" d="M-10,555 L400,555 C753.8,555 900.2,78.9 1010,14" fill="none" stroke="#FF5722" stroke-width="2.5" stroke-linecap="round"/>
     </svg>
   </div>
-  <p class="hero-nb-phil"><span class="en">NOBISHIRO</span><span class="ja">「ノビシロ」のない組織は、ない。</span></p>
+  <p class="hero-nb-phil">「ノビシロ」のない組織は、ない。</p>
 </section>
 
 <!-- ====================================================
