@@ -157,6 +157,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article-motion.css">
 <style>
 /* ============================================================
    RESET & ROOT
@@ -3042,6 +3043,132 @@ a.news-item:hover .news-title { color: var(--navy); }
 .news-more a { font-size: 15px; font-weight: 700; color: var(--navy); display: inline-flex; align-items: center; gap: 8px; transition: opacity .3s; }
 .news-more a:hover { opacity: .7; }
 .news-more svg { width: 22px; height: 19px; }
+
+/* ============================================================
+   トップの見直し（12/6）：見出しの型・数字の帯・事例の並び・問題の統合
+============================================================ */
+/* --- 見出しの型（会社概要ページと同じ：オレンジの英字ラベル＋背景のうすい英字） --- */
+.sucmof-sec:has(.sec-tag), .profile-top { overflow-x: clip; }
+.sec-tag { position: relative; text-align: left; }
+.sec-tag::before {
+  content: attr(data-en); position: absolute; right: -.04em; top: 50%; transform: translateY(-50%);
+  font-family: var(--font-en); font-weight: 900; font-size: clamp(56px, 11vw, 168px); line-height: 1;
+  letter-spacing: -.03em; white-space: nowrap; color: rgba(7,52,139,.06); pointer-events: none; z-index: 0;
+}
+.sec-tag > * { position: relative; z-index: 1; }
+.sec-tag .mvv-tag { margin-bottom: 18px; }
+.mvv-tag .en {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--font-en); font-weight: 800; font-size: 13px; letter-spacing: .24em; color: var(--orange);
+}
+.mvv-tag .en::before { content: ""; width: 28px; height: 3px; background: var(--orange); transform: skewX(-20deg); }
+.sec-tag .sec-h2 { color: var(--ink); }
+.sec-tag .sec-lead { margin: 20px 0 0 !important; max-width: 760px !important; }
+.sucmof-sec-head.sec-tag { margin-bottom: clamp(40px, 5vw, 64px); }
+.profile-head.sec-tag { margin-bottom: 48px !important; }
+.faq .sec-tag, .news-sec .sec-tag { max-width: 920px; margin-left: auto; margin-right: auto; }
+
+/* --- 数字の帯（.kpi を4つ横並びに） --- */
+.achievements { padding-top: clamp(64px, 7vw, 100px); padding-bottom: clamp(40px, 4vw, 56px); }
+.kpi-strip { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); margin: 0; }
+.kpi-strip .kpi-item { padding: 26px 24px 30px; }
+.kpi-strip .kpi-item + .kpi-item { border-top: none; border-left: 1px solid var(--rule); }
+.kpi-strip .kpi-ttl { font-size: 14px; margin-bottom: 14px; gap: 10px; }
+.kpi-strip .kpi-row { grid-template-columns: auto 30px auto; justify-content: start; gap: 12px; }
+.kpi-strip .kpi-b .v { font-size: 24px; }
+.kpi-strip .kpi-a .v { font-size: 46px; }
+.kpi-strip .kpi-arr { margin-top: 10px; }
+.achievements .achievements-note { margin-top: 12px; }
+@media (max-width: 1060px) {
+  .kpi-strip { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .kpi-strip .kpi-item:nth-child(3) { border-left: none; }
+  .kpi-strip .kpi-item:nth-child(n+3) { border-top: 1px solid var(--rule); }
+}
+@media (max-width: 600px) {
+  .kpi-strip { grid-template-columns: 1fr; }
+  .kpi-strip .kpi-item { padding: 16px 20px 18px; display: grid; grid-template-columns: 74px minmax(0,1fr); align-items: end; gap: 0 8px; }
+  .kpi-strip .kpi-item + .kpi-item { border-left: none; border-top: 1px solid var(--rule); }
+  .kpi-strip .kpi-ttl { margin: 0 0 4px; font-size: 13px; flex-direction: column; gap: 2px; align-self: center; }
+  .kpi-strip .kpi-row { grid-template-columns: minmax(0,1fr) 30px minmax(0,1.3fr); gap: 8px; }
+  .kpi-strip .kpi-b .v { font-size: 19px; }
+  .kpi-strip .kpi-a .v { font-size: 34px; }
+  .kpi-strip .kpi-row .kpi-tag { font-size: 10px; margin-bottom: 4px; }
+}
+
+/* --- 導入事例（PCは4列、スマホは横スワイプ） --- */
+.achievements + .top-case { padding-top: clamp(48px, 5vw, 72px); }
+.tc-rail { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 28px; }
+.tc-c { display: flex; flex-direction: column; border-top: 2px solid var(--navy); padding-top: 20px; color: inherit; text-decoration: none; }
+.tc-ph { aspect-ratio: 16/10; overflow: hidden; background: #E8ECF6; clip-path: polygon(6% 0,100% 0,94% 100%,0 100%); }
+.tc-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tc-c .tc-co { font-size: 13px; margin: 14px 0 6px; line-height: 1.6; }
+.tc-t { font-family: var(--font-ja); font-weight: 900; font-size: 16px; line-height: 1.7; transition: color .3s; }
+.tc-c:hover .tc-t { color: var(--navy); }
+.tc-c .tc-more { margin-top: auto; padding-top: 16px; font-size: 14px; }
+.tc-c:hover .tc-more::after { width: 52px; }
+.tc-hint { display: none; }
+.top-case .tc-list-link { max-width: none; margin-top: 36px; }
+@media (max-width: 1100px) { .tc-rail { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 44px 28px; } }
+@media (max-width: 760px) {
+  .tc-rail {
+    display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+    margin: 0 calc(var(--pad-x) * -1); padding: 0 var(--pad-x) 6px; scroll-padding: 0 var(--pad-x);
+    scrollbar-width: none;
+  }
+  .tc-rail::-webkit-scrollbar { display: none; }
+  .tc-c { flex: 0 0 82%; scroll-snap-align: start; }
+  .tc-hint { display: block; margin-top: 14px; font-size: 12px; color: var(--ink-light); text-align: right; }
+  .top-case .tc-list-link { margin-top: 20px; }
+}
+
+/* --- 問題提示（3つの問題・根本原因・よくある間違いを1つに） --- */
+.three-problems .problems-grid { margin-top: 0; gap: 20px; }
+.three-problems .problem-card { padding: 28px 26px 30px; }
+.three-problems .problem-cat { font-size: 14px; margin-bottom: 8px; }
+.three-problems .problem-main { min-height: 0; margin-bottom: 14px; font-size: clamp(17px, 1.6vw, 20px); }
+.three-problems .problem-illust { height: 104px; margin-bottom: 16px; }
+.three-problems .problem-list { gap: 8px; }
+.three-problems .problem-list li { font-size: 15px; min-height: 0; line-height: 1.65; }
+.pb-why, .pb-mis { margin-top: clamp(40px, 5vw, 56px); }
+.pb-why { background: #fff; border-top: 3px solid var(--navy); padding: 30px clamp(20px, 3vw, 40px) 26px; }
+.pb-lb { font-size: 13px; font-weight: 700; color: var(--ink-light); letter-spacing: .08em; margin-bottom: 6px; }
+.pb-h3 { font-family: var(--font-ja); font-weight: 900; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.5; color: var(--ink); }
+.pb-h3 .accent { color: var(--navy); }
+.pb-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 20px; border-top: 1px solid var(--rule); }
+.pb-fact { padding: 20px 0 0; }
+.pb-fact + .pb-fact { border-left: 1px solid var(--rule); padding-left: clamp(20px, 3vw, 40px); }
+.pb-fact:first-child { padding-right: clamp(20px, 3vw, 40px); }
+.pb-num { font-family: var(--font-en); font-weight: 800; font-size: 40px; line-height: 1.1; color: var(--navy); }
+.pb-num small { font-family: var(--font-ja); font-size: 15px; font-weight: 700; color: var(--ink); margin-left: 6px; }
+.pb-tx { font-size: 15px; line-height: 1.7; color: var(--ink-mid); margin-top: 4px; }
+.pb-tx strong { color: var(--ink); }
+.pb-tx-top { margin: 0 0 8px; font-size: 13px; }
+.pb-cmp { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 8px 0; border-bottom: 1px dashed var(--rule); font-size: 14px; color: var(--ink-mid); }
+.pb-cmp b { flex: none; font-size: 15px; color: var(--ink-light); }
+.pb-cmp b.up { color: var(--navy); font-size: 17px; }
+.pb-cmp strong { color: var(--ink); }
+.pb-src { margin-top: 10px; font-size: 11px; line-height: 1.7; color: var(--ink-light); }
+.pb-src a { color: var(--ink-light); text-decoration: underline; }
+.pb-lead { margin-top: 6px; font-size: 15px; color: var(--ink-mid); }
+.pb-mis-list { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
+.pb-mis-list li { background: #fff; padding: 20px 22px 22px; border-left: 3px solid var(--navy); }
+.pb-mis-list .no { display: block; font-family: var(--font-en); font-weight: 800; font-size: 12px; letter-spacing: .16em; color: var(--orange); margin-bottom: 6px; }
+.pb-mis-list b { display: block; font-size: 16px; line-height: 1.55; color: var(--ink); }
+.pb-mis-list p { margin-top: 8px; font-size: 14px; line-height: 1.75; color: var(--ink-mid); }
+@media (max-width: 960px) {
+  .pb-facts { grid-template-columns: 1fr; }
+  .pb-fact + .pb-fact { border-left: none; padding-left: 0; border-top: 1px solid var(--rule); margin-top: 18px; }
+  .pb-fact:first-child { padding-right: 0; }
+  .pb-mis-list { grid-template-columns: 1fr; gap: 12px; }
+}
+@media (max-width: 600px) {
+  .three-problems .problem-card { padding: 22px 20px 24px; text-align: left; display: grid; grid-template-columns: 1fr 88px; gap: 0 12px; }
+  .three-problems .problem-cat, .three-problems .problem-main, .three-problems .problem-list { grid-column: 1 / -1; }
+  .three-problems .problem-cat { grid-column: 1; grid-row: 1; }
+  .three-problems .problem-main { grid-column: 1; grid-row: 2; align-self: start; }
+  .three-problems .problem-illust { grid-column: 2; grid-row: 1 / 3; height: 80px; margin: 0; padding: 0; }
+  .three-problems .problem-list { grid-row: 3; margin-top: 12px; }
+}
 </style>
 
 <!-- Google tag (gtag.js) - GA4 -->
@@ -3180,12 +3307,108 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 </section>
 
 <!-- ====================================================
-     02. 3つの課題提示 ／ サクモフ式カード型
+     01b. プロジェクト事例の数字（ファーストビューの直後に置く）
+==================================================== -->
+<section class="achievements sucmof-sec" id="achievements">
+  <div class="sucmof-inner">
+    <div class="sucmof-sec-head sec-tag rv" data-en="RESULTS">
+      <div class="mvv-tag"><span class="en">RESULTS</span></div>
+      <h2 class="sec-h2"><span class="accent">"売<span class="hira-sm">れる</span>組織"</span><span class="hira-sm">を</span>構築<span class="hira-sm">してきた</span><br>プロジェクト事例</h2>
+      <p class="sec-lead">業界・規模を問わず、属人化に向き合い<br>"自走する売れる組織"を構築してきました</p>
+    </div>
+    <div class="kpi kpi-strip" role="group" aria-label="プロジェクト事例の数字の変化">
+      <div class="kpi-item">
+        <p class="kpi-ttl"><span class="no">01</span>BtoB営業</p>
+        <div class="kpi-row">
+          <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">700<small>万円</small></span></div>
+          <span class="kpi-arr" aria-hidden="true"></span>
+          <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">6<small>億円</small></span></div>
+        </div>
+      </div>
+      <div class="kpi-item">
+        <p class="kpi-ttl"><span class="no">02</span>BtoC営業</p>
+        <div class="kpi-row">
+          <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">6<small>億円</small></span></div>
+          <span class="kpi-arr" aria-hidden="true"></span>
+          <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">36<small>億円</small></span></div>
+        </div>
+      </div>
+      <div class="kpi-item">
+        <p class="kpi-ttl"><span class="no">03</span>BtoB営業</p>
+        <div class="kpi-row">
+          <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">8<small>億円</small></span></div>
+          <span class="kpi-arr" aria-hidden="true"></span>
+          <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">16<small>億円</small></span></div>
+        </div>
+      </div>
+      <div class="kpi-item">
+        <p class="kpi-ttl"><span class="no">04</span>BtoB営業</p>
+        <div class="kpi-row">
+          <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">2千<small>万円</small></span></div>
+          <span class="kpi-arr" aria-hidden="true"></span>
+          <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">2<small>億円</small></span></div>
+        </div>
+      </div>
+    </div>
+    <p class="achievements-note">※過去実施事例（〜2025年）</p>
+  </div>
+</section>
+
+<!-- ====================================================
+     01c. 導入事例（ノビシロ設立後の支援。上の「プロジェクト事例」とは分けて載せる）
+==================================================== -->
+<section class="top-case sucmof-sec" id="case">
+  <div class="sucmof-inner">
+    <div class="sucmof-sec-head sec-tag rv" data-en="CASES">
+      <div class="mvv-tag"><span class="en">CASES</span></div>
+      <h2 class="sec-h2">ノビシロ<span class="hira-sm">と</span>取<span class="hira-sm">り</span>組<span class="hira-sm">んだ</span><br>お客さま<span class="hira-sm">の</span>変化</h2>
+      <p class="sec-lead">ご支援したお客さまに<br class="tc-br">ご依頼の背景と、取り組み後の変化を伺いました</p>
+    </div>
+    <div class="tc-rail" role="list">
+      <a class="tc-c" role="listitem" href="case-aioi.html">
+        <div class="tc-ph"><img src="case-aioi-hero.webp" alt="株式会社アイオイ・システム 丸山 貴之 様、江田 雄輝 様と、株式会社ノビシロ 今関" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 40%"></div>
+        <p class="tc-co">株式会社アイオイ・システム　部長　<b>丸山 貴之 様</b></p>
+        <h3 class="tc-t">ルールも管理も個人任せだった営業部が、チームで案件を追いかける営業部へ。半年で、お客さまへの「踏み込み方」が変わった</h3>
+        <span class="tc-more">事例を読む</span>
+      </a>
+      <a class="tc-c" role="listitem" href="case-lcs.html">
+        <div class="tc-ph"><img src="case-lcs-oka-yusuke.webp" alt="株式会社エルシーエス 代表取締役 岡 裕輔 様" width="1200" height="692" loading="lazy" decoding="async" style="object-position:60% 30%"></div>
+        <p class="tc-co">株式会社エルシーエス　代表取締役　<b>岡 裕輔 様</b></p>
+        <h3 class="tc-t">社長が一人で背負う組織から、幹部が自ら判断する組織へ。3ヶ月の幹部育成で、社長に「自分の時間」が戻った</h3>
+        <span class="tc-more">事例を読む</span>
+      </a>
+      <a class="tc-c" role="listitem" href="case-ad-agency.html">
+        <div class="tc-ph"><img src="case-ad-agency.svg" alt="営業メンバー全員が同じヒアリングシートを使い、案件化率が上がったイメージ図" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <p class="tc-co">広告・販促の会社　<b>代表者様</b></p>
+        <h3 class="tc-t">「御用聞き」の営業から抜け出し、案件化率1.5倍。ヒアリングシートとトークスクリプトの型化</h3>
+        <span class="tc-more">事例を読む</span>
+      </a>
+      <a class="tc-c" role="listitem" href="case-car-dealer.html">
+        <div class="tc-ph"><img src="case-car-dealer.svg" alt="店舗スタッフがヒアリングし、店長と役割を分けて商談を進めるイメージ図" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <p class="tc-co">自動車販売の会社　<b>店長様</b></p>
+        <h3 class="tc-t">車両知識のないスタッフでも、役割分担で成約率10%向上。ヒアリングシートと店長との分業制</h3>
+        <span class="tc-more">事例を読む</span>
+      </a>
+    </div>
+    <p class="tc-hint" aria-hidden="true">横にスワイプして、ほかの事例を見る</p>
+    <div class="news-more tc-list-link rv">
+      <a href="cases.html">導入事例の一覧を見る
+        <svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="24" y2="12"/>
+          <polyline points="18,6 24,12 18,18"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     02. 問題提示（3つの問題・根本原因・よくある間違いを1つに統合）
 ==================================================== -->
 <section class="three-problems sucmof-sec" id="problems">
   <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">ノビシロが解決できる問題</div>
+    <div class="sucmof-sec-head sec-tag rv" data-en="PROBLEMS">
+      <div class="mvv-tag"><span class="en">PROBLEMS</span></div>
       <h2 class="sec-h2"><span class="accent" style="color:var(--navy);">エース依存<span class="hira-sm">の</span>営業組織</span><span class="hira-sm">が</span><br>直面<span class="hira-sm">する</span>3<span class="hira-sm">つの</span>問題</h2>
     </div>
     <div class="problems-grid">
@@ -3228,120 +3451,40 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         </ul>
       </article>
     </div>
-  </div>
-</section>
 
-<!-- ====================================================
-     03. なぜ型化が必要？ ／ 事実2点（横並び）+ グラフ + 論
-==================================================== -->
-<section class="why-needed sucmof-sec" id="why">
-  <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">根本原因</div>
-      <h2 class="sec-h2">3<span class="hira-sm">つの</span>問題<span class="hira-sm">の</span>根本<span class="hira-sm">は</span><br><span class="accent" style="color:var(--navy);">属人化</span><span class="hira-sm">です</span></h2>
-      <p class="sec-lead" style="max-width:760px;margin:24px auto 0;">
-        さきほどの3つの問題（型／仕組み／感情）<br>
-        これらはすべて、ひとつの根本原因<br class="sp-only">「属人化」に行き着きます
-      </p>
-    </div>
-
-    <!-- 事実2点（横並び・各項目はエビデンスデータで構成） -->
-    <div class="why-facts">
-      <div class="why-fact rv">
-        <div class="why-fact-body">
-          <h3 class="why-fact-title">属人化対策は、もはや<br>中小企業経営の<span class="accent">標準</span>に</h3>
-
-          <!-- データハイライト：取り組み済み企業の割合 -->
-          <div class="why-data-block">
-            <div class="why-data-stat">
-              <span class="why-data-num">5〜6割</span>
-              <span class="why-data-unit">の中小企業</span>
-            </div>
-            <p class="why-data-caption">が、すでに業務の属人化対策に <strong>取り組み済み</strong>。<br>※ 未着手の企業は約4〜5割。取り組まないことが、<strong>競合との差を広げる</strong>リスクに。</p>
-          </div>
-
-          <p class="why-fact-desc">
-            ノウハウが特定の個人に依存し、組織知化されない状態は、経営の透明性と組織の継続性を脅かす<strong>中核課題</strong>。"取り組まないこと"自体がリスクとなる時代に。
-          </p>
-          <p class="why-fact-source">
-            出典：<a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_1_2.html" target="_blank" rel="noopener">中小企業白書 2025年版 第2-1-18図「組織運営の透明化への取組状況」</a>
-          </p>
+    <!-- 根本原因（中小企業白書の事実2点） -->
+    <div class="pb-why rv" id="why">
+      <p class="pb-lb">根本原因</p>
+      <h3 class="pb-h3">3つの問題の根本は、<span class="accent">属人化</span>です</h3>
+      <div class="pb-facts">
+        <div class="pb-fact">
+          <p class="pb-num">5〜6割<small>の中小企業</small></p>
+          <p class="pb-tx">が、すでに業務の属人化対策に<strong>取り組み済み</strong></p>
+          <p class="pb-src">出典：<a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_1_2.html" target="_blank" rel="noopener">中小企業白書 2025年版 第2-1-18図「組織運営の透明化への取組状況」</a></p>
         </div>
-      </div>
-      <div class="why-fact rv">
-        <div class="why-fact-body">
-          <h3 class="why-fact-title">属人化を防ぐ企業は<br>付加価値額が<span class="accent">明確に伸びている</span></h3>
-
-          <!-- データハイライト：付加価値額の比較バー -->
-          <div class="why-data-block">
-            <div class="why-data-bars">
-              <div class="why-bar-row">
-                <div class="why-bar-label">属人化対策に<strong>取り組んでいる</strong>企業</div>
-                <div class="why-bar-track"><div class="why-bar-fill why-bar-high"></div></div>
-                <div class="why-bar-value why-bar-value-pos">プラス成長</div>
-              </div>
-              <div class="why-bar-row">
-                <div class="why-bar-label">属人化対策に取り組んでいない企業</div>
-                <div class="why-bar-track"><div class="why-bar-fill why-bar-low"></div></div>
-                <div class="why-bar-value why-bar-value-neg">横ばい〜停滞</div>
-              </div>
-            </div>
-            <p class="why-data-caption">付加価値額の変化率（中央値）の比較</p>
-          </div>
-
-          <p class="why-fact-desc">
-            業務の属人化を防ぐ取組をしている事業者は、ボトルネック工程の削減や業務標準化による効率アップを通じて、<strong>付加価値額の伸びにつながる</strong>傾向が確認されています。
-            <span class="why-fact-note">※ 付加価値額＝売上から仕入れを差し引いた、企業が新たに生み出す経済価値。売上の伸びと利益体質の改善を表します。</span>
-          </p>
-          <p class="why-fact-source">
-            出典：<a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_1_2.html" target="_blank" rel="noopener">中小企業白書 2025年版 第2-1-22図「付加価値額の変化率（取組状況別、中央値）」</a>
-          </p>
+        <div class="pb-fact">
+          <p class="pb-tx pb-tx-top">付加価値額の変化率（中央値）の比較</p>
+          <div class="pb-cmp"><span>属人化対策に<strong>取り組んでいる</strong>企業</span><b class="up">プラス成長</b></div>
+          <div class="pb-cmp"><span>属人化対策に取り組んでいない企業</span><b>横ばい〜停滞</b></div>
+          <p class="pb-src">※ 付加価値額＝売上から仕入れを差し引いた、企業が新たに生み出す経済価値<br>出典：<a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_1_2.html" target="_blank" rel="noopener">中小企業白書 2025年版 第2-1-22図「付加価値額の変化率（取組状況別、中央値）」</a></p>
         </div>
       </div>
     </div>
 
+    <!-- よくある間違い -->
+    <div class="pb-mis rv" id="mistakes">
+      <p class="pb-lb">よくある失敗</p>
+      <h3 class="pb-h3">多くの経営者が<span class="accent">"良かれ"</span>と思って犯す、よくある間違い</h3>
+      <p class="pb-lead">そのいずれも、属人化をかえって"深める"結果に終わります</p>
+      <ol class="pb-mis-list">
+        <li><span class="no">01</span><b>社長が全商談に同席し、トッププレイヤーを兼務し続ける</b><p>売上は一時的に安定するが、社長自身がボトルネック化。組織が属人化から抜け出せない。</p></li>
+        <li><span class="no">02</span><b>エースの背中を見せるOJTで若手を育成する</b><p>教える人によってバラつき、育成がエース1人の稼働と属人性に依存し続ける。</p></li>
+        <li><span class="no">03</span><b>SFA・営業管理ツールを導入して"仕組み化"した気になる</b><p>箱だけ整っても、入力する"型"がないため現場は疲弊し、3ヶ月で形骸化する。</p></li>
+      </ol>
+    </div>
   </div>
 </section>
 
-<!-- ====================================================
-     03b. よくある間違い ／ 自社単独では解けない
-==================================================== -->
-<section class="mistakes-empathy sucmof-sec" id="mistakes">
-  <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">よくある失敗</div>
-      <h2 class="sec-h2">多<span class="hira-sm">くの</span>経営者<span class="hira-sm">が</span><br><span class="accent" style="color:var(--navy);">"良<span class="hira-sm">かれ</span>"</span><span class="hira-sm">と思って</span>犯<span class="hira-sm">す</span><br><span class="hira-sm">よくある</span>間違<span class="hira-sm">い</span></h2>
-      <p class="sec-lead" style="max-width:760px;margin:24px auto 0;">属人化を超えようとして<br>同じ打ち手に走るものの<br>そのいずれも、属人化をかえって"深める"結果に終わります</p>
-    </div>
-
-    <div class="mistakes-grid">
-      <article class="mistake-card rv">
-        <h3 class="mistake-main">社長が全商談に同席し、<br>トッププレイヤーを兼務し続ける</h3>
-        <div class="mistake-illust">
-          <img src="illustrations/mistake-1-follow-the-leader.svg" alt="社長が先頭でひっぱる属人化のイメージ" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('placeholder')">
-        </div>
-        <p class="mistake-desc">売上は一時的に安定するが、社長自身がボトルネック化。組織が属人化から抜け出せない。</p>
-      </article>
-
-      <article class="mistake-card rv">
-        <h3 class="mistake-main">エースの背中を見せる<br>OJTで若手を育成する</h3>
-        <div class="mistake-illust">
-          <img src="illustrations/mistake-2-teacher-student.svg" alt="先輩が後輩に教えるOJTのイメージ" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('placeholder')">
-        </div>
-        <p class="mistake-desc">教える人によってバラつき、育成がエース1人の稼働と属人性に依存し続ける。</p>
-      </article>
-
-      <article class="mistake-card rv">
-        <h3 class="mistake-main">SFA・営業管理ツールを導入して<br>"仕組み化"した気になる</h3>
-        <div class="mistake-illust">
-          <img src="illustrations/mistake-3-digital-tools.svg" alt="ツール導入で仕組み化した気になるイメージ" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('placeholder')">
-        </div>
-        <p class="mistake-desc">箱だけ整っても、入力する"型"がないため現場は疲弊し、3ヶ月で形骸化する。</p>
-      </article>
-    </div>
-
-  </div>
-</section>
 
 <!-- ====================================================
      03c. ソリューション + 中間CTA ／ ネイビー全ベタの統合ブロック
@@ -3392,8 +3535,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 ==================================================== -->
 <section class="our-service sucmof-sec" id="method">
   <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">ご支援サービス</div>
+    <div class="sucmof-sec-head sec-tag rv" data-en="METHOD">
+      <div class="mvv-tag"><span class="en">METHOD</span></div>
       <h2 class="sec-h2">6ヶ月<span class="hira-sm">で</span><span class="accent">"自走組織"</span><span class="hira-sm">を</span>完成<span class="hira-sm">させる</span><br>4<span class="hira-sm">つの</span>ステップ</h2>
       <p class="sec-lead" style="max-width:760px;margin:24px auto 0;">
         現在地の可視化 → 型化 → 現場の定着 →<br class="sp-only"> マネジメントの仕組み化まで<br>
@@ -3476,114 +3619,15 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </div>
 </section>
 
-<!-- ====================================================
-     05.5 導入事例（ノビシロ設立後の支援。過去実施事例とは分けて載せる）
-==================================================== -->
-<section class="top-case sucmof-sec" id="case">
-  <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">導入事例</div>
-      <h2 class="sec-h2">ノビシロ<span class="hira-sm">と</span>取<span class="hira-sm">り</span>組<span class="hira-sm">んだ</span><br>お客さま<span class="hira-sm">の</span>変化</h2>
-      <p class="sec-lead" style="max-width:760px;margin:24px auto 0;">ご支援したお客さまに<br class="tc-br">ご依頼の背景と、取り組み後の変化を伺いました</p>
-    </div>
-    <a class="tc-card rv" href="case-lcs.html">
-      <div class="tc-photo">
-        <img src="case-lcs-oka-yusuke.webp" alt="株式会社エルシーエス 代表取締役 岡 裕輔 様" width="1200" height="692" loading="lazy" decoding="async">
-      </div>
-      <div class="tc-body">
-        <p class="tc-co">株式会社エルシーエス　代表取締役　<b>岡 裕輔 様</b></p>
-        <h3 class="tc-ttl">社長が一人で背負う組織から、幹部が自ら判断する組織へ。3ヶ月の幹部育成で、社長に「自分の時間」が戻った</h3>
-        <p class="tc-ex">横浜と東京・六本木を拠点に、ソフトウェア開発とDX支援を手がける株式会社エルシーエス様。社長が一人で組織を背負っていた状態から、幹部2名の方とともに3ヶ月の幹部育成に取り組みました。</p>
-        <div class="tc-result">
-          <div class="tc-lb">社長に判断を仰ぐ回数（1ヶ月あたり）<small>事後アンケートより</small></div>
-          <div class="tc-row"><span class="tc-from">12〜13<small>回</small></span><span class="tc-arr">→</span><span class="tc-to">5〜9<small>回</small></span></div>
-          <div class="tc-row"><span class="tc-from">10<small>回程度</small></span><span class="tc-arr">→</span><span class="tc-to">0〜4<small>回</small></span></div>
-        </div>
-        <span class="tc-more">事例を読む</span>
-      </div>
-    </a>
-    <div class="news-more tc-list-link rv">
-      <a href="cases.html">導入事例の一覧を見る
-        <svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="3" y1="12" x2="24" y2="12"/>
-          <polyline points="18,6 24,12 18,18"/>
-        </svg>
-      </a>
-    </div>
-  </div>
-</section>
 
-<!-- ====================================================
-     06. 当社実績
-==================================================== -->
-<section class="achievements sucmof-sec" id="achievements">
-  <div class="sucmof-inner">
-    <div class="achievements-head rv">
-      <div class="eyebrow">プロジェクト事例</div>
-      <h2 class="sec-h2"><span class="accent">"売<span class="hira-sm">れる</span>組織"</span><span class="hira-sm">を</span>構築<span class="hira-sm">してきた</span><br>プロジェクト事例</h2>
-      <p class="sec-lead" style="max-width:760px;margin:24px auto 0;">業界・規模を問わず、属人化に向き合い<br>"自走する売れる組織"を構築してきました</p>
-    </div>
-    <div class="achievements-grid rv">
-      <div class="ach-item">
-        <svg class="ach-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="6" y1="36" x2="36" y2="36"/>
-          <line x1="10" y1="36" x2="10" y2="28"/>
-          <line x1="18" y1="36" x2="18" y2="22"/>
-          <line x1="26" y1="36" x2="26" y2="14"/>
-          <line x1="34" y1="36" x2="34" y2="6"/>
-          <polyline points="28,12 34,4 40,12" transform="translate(-6 0)"/>
-        </svg>
-        <div class="ach-num">700万<span class="ach-unit">円</span> → 6億<span class="ach-unit">円</span></div>
-        <div class="ach-label">（BtoB営業）</div>
-      </div>
-      <div class="ach-item">
-        <svg class="ach-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="6" y1="36" x2="36" y2="36"/>
-          <line x1="10" y1="36" x2="10" y2="28"/>
-          <line x1="18" y1="36" x2="18" y2="22"/>
-          <line x1="26" y1="36" x2="26" y2="14"/>
-          <line x1="34" y1="36" x2="34" y2="6"/>
-          <polyline points="28,12 34,4 40,12" transform="translate(-6 0)"/>
-        </svg>
-        <div class="ach-num">6億<span class="ach-unit">円</span> → 36億<span class="ach-unit">円</span></div>
-        <div class="ach-label">（BtoC営業）</div>
-      </div>
-      <div class="ach-item">
-        <svg class="ach-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="6" y1="36" x2="36" y2="36"/>
-          <line x1="10" y1="36" x2="10" y2="28"/>
-          <line x1="18" y1="36" x2="18" y2="22"/>
-          <line x1="26" y1="36" x2="26" y2="14"/>
-          <line x1="34" y1="36" x2="34" y2="6"/>
-          <polyline points="28,12 34,4 40,12" transform="translate(-6 0)"/>
-        </svg>
-        <div class="ach-num">8億<span class="ach-unit">円</span> → 16億<span class="ach-unit">円</span></div>
-        <div class="ach-label">（BtoB営業）</div>
-      </div>
-      <div class="ach-item">
-        <svg class="ach-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="6" y1="36" x2="36" y2="36"/>
-          <line x1="10" y1="36" x2="10" y2="28"/>
-          <line x1="18" y1="36" x2="18" y2="22"/>
-          <line x1="26" y1="36" x2="26" y2="14"/>
-          <line x1="34" y1="36" x2="34" y2="6"/>
-          <polyline points="28,12 34,4 40,12" transform="translate(-6 0)"/>
-        </svg>
-        <div class="ach-num">2千万<span class="ach-unit">円</span> → 2億<span class="ach-unit">円</span></div>
-        <div class="ach-label">（BtoB営業）</div>
-      </div>
-    </div>
-    <p class="achievements-note rv">※過去実施事例（〜2025年）</p>
-  </div>
-</section>
 
 <!-- ====================================================
      07. 選ばれる3つの理由 ／ サクモフ式3カードカード横並び
 ==================================================== -->
 <section class="three-reasons sucmof-sec" id="reasons">
   <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">選ばれる理由</div>
+    <div class="sucmof-sec-head sec-tag rv" data-en="REASONS">
+      <div class="mvv-tag"><span class="en">REASONS</span></div>
       <h2 class="sec-h2">なぜ、<span class="accent">ノビシロが選ばれる</span>のか</h2>
     </div>
     <div class="reasons-grid">
@@ -3623,7 +3667,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 ==================================================== -->
 <section class="intro-flow sucmof-sec" id="flow">
   <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
+    <div class="sucmof-sec-head sec-tag rv" data-en="FLOW">
+      <div class="mvv-tag"><span class="en">FLOW</span></div>
       <h2 class="sec-h2">導入までの流れ</h2>
     </div>
 
@@ -3713,9 +3758,9 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 ==================================================== -->
 <section class="faq sucmof-sec" id="faq">
   <div class="faq-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">よくある質問</div>
-      <h2 class="sec-h2">FAQ</h2>
+    <div class="sucmof-sec-head sec-tag rv" data-en="FAQ">
+      <div class="mvv-tag"><span class="en">FAQ</span></div>
+      <h2 class="sec-h2">よくある質問</h2>
     </div>
 
     <div class="faq-list">
@@ -3870,8 +3915,9 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 
 <section class="profile profile-top sec" id="profile">
   <div class="profile-inner">
-    <div class="profile-head rv" style="text-align:center;margin-bottom:64px;">
-      <div class="eyebrow" style="justify-content:center;">役員紹介</div>
+    <div class="profile-head sec-tag rv" data-en="MANAGEMENT">
+      <div class="mvv-tag"><span class="en">MANAGEMENT</span></div>
+      <h2 class="sec-h2">役員紹介</h2>
     </div>
 
     <!-- 土屋 -->
@@ -3925,8 +3971,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 ==================================================== -->
 <section class="news-sec sucmof-sec" id="news">
   <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <span class="eyebrow" style="justify-content:center;">NEWS</span>
+    <div class="sucmof-sec-head sec-tag rv" data-en="NEWS">
+      <div class="mvv-tag"><span class="en">NEWS</span></div>
       <h2 class="sec-h2">お知らせ・掲載情報</h2>
     </div>
     <div class="news-list rv">
@@ -4203,5 +4249,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   });
 })();
 </script>
+<script src="article-motion.js" defer></script>
 </body>
 </html>
