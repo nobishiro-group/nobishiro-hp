@@ -196,6 +196,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 </script>
 
 <!-- Favicon -->
+<link rel="stylesheet" href="article-motion.css">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -248,10 +249,23 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     <span class="tag"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.6c3 0 6 1.6 6 5.4"/></svg></span>100～299名</span>
     <span class="tag"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></span>仕組み化</span>
   </div>
+  <div class="art-wrap">
+  <nav class="toc" aria-label="この記事の目次">
+    <p class="ttl">CONTENTS</p>
+    <ol>
+      <li><a href="#s01"><span class="no">01</span>ピッキングシステムで現場を支える会社</a></li>
+      <li><a href="#s02"><span class="no">02</span>「背中を見て覚えろ」の営業育成</a></li>
+      <li><a href="#s03"><span class="no">03</span>外部の支援が合うのか、という不安</a></li>
+      <li><a href="#s04"><span class="no">04</span>管理ルールづくりと毎週の定例</a></li>
+      <li><a href="#s05"><span class="no">05</span>言葉を額面どおりに受け取らなくなった</a></li>
+      <li><a href="#s06"><span class="no">06</span>管理職には社外の目が要る</a></li>
+      <li><a href="#staff"><span class="no">+</span>担当者より</a></li>
+    </ol>
+  </nav>
   <article class="article">
     <p class="lead">デジタルピッキングシステムを軸に、製造・物流の現場改善を支える株式会社アイオイ・システム様。営業のルールも案件の管理方法も個人に任されていた状態から、半年間、営業部の皆さまと「チームで案件を追いかける仕組み」づくりに取り組みました。最初の1か月で現在地を分析し、7月からSFAのルールを動かし始めています。プロジェクトを率いた第一営業部 部長の丸山様と、現場で取り組みを進めた江田様のお二人に、支援が入ると聞いたときの本音と、半年での変化を伺いました。</p>
 
-    <section class="sec">
+    <section class="sec" id="s01">
       <div class="sec-no">01</div>
       <h2>製造・物流の現場を、ピッキングシステムで支える会社</h2>
       <p>株式会社アイオイ・システム様は、1984年設立。表示器を使ったデジタルピッキングシステムを中心に、製造・物流現場の省人化を支えるソリューションを、世界70カ国以上に届けてきました。2021年からはTOPPANグループの一員として、「物流システムインテグレーター」を掲げています。</p>
@@ -261,18 +275,18 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       </div>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s02">
       <div class="sec-no">02</div>
       <h2>ルールも型もなく、「背中を見て覚えろ」の営業育成だった</h2>
       <div class="q">支援が始まる前、営業部としてどのような課題を感じていましたか。</div>
       <div class="ans">
-        <p data-who="丸山様">一番はルールが体系化されていないことでした。私も現場で指揮をしていますが、いつ、誰に、どんなアドバイスをすればいいのか。型がないので、マネジメントが本当に大変でした。「最低限これさえ押さえておけばいい」というものがなかったんです。</p>
+        <p data-who="丸山様">一番はルールが体系化されていないことでした。私も現場で指揮をしていますが、いつ、誰に、どんなアドバイスをすればいいのか。型がないので、マネジメントが本当に大変でした。<span class="mk">「最低限これさえ押さえておけばいい」というものがなかった</span>んです。</p>
         <p>若手や新入社員、中途社員に向けたカリキュラムもなく、OJTで基本だけ教えて「行ってこい」という形でした。現場を見ていると、特に若い世代に「背中を見て覚えろ」は難しい。最低限の項目をカリキュラムやマニュアルにして、目に見える形にする必要があると感じていました。</p>
         <p>私が中途で入社したのは2010年ですが、当時からそういう状態でした。研修は1週間もなく、「営業の基本は分かっているでしょう。何かあったら先輩に聞いて」という環境でしたね。</p>
       </div>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s03">
       <div class="sec-no">03</div>
       <h2>「うちのような癖の強い会社に、外部の支援が合うのか」</h2>
       <div class="q">外部の支援が入ると聞いたとき、正直どう思われましたか。</div>
@@ -297,10 +311,16 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       </div>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s04">
       <div class="sec-no">04</div>
       <h2>案件の管理ルールづくりから、毎週の定例運営まで</h2>
       <p>ご支援では、6月からの1か月で営業部の案件の状況を一緒に洗い出し、現在地を分析しました。そのうえで7月21日から、SFAに「次にいつ、何をするか」を入れるルールを動かし始めています。あわせて毎週の定例で案件の進み具合を確認し、ヒアリングの手順などをメンバーの皆さまと一つずつ形にしていきました。</p>
+      <ol class="tl" aria-label="取り組みの流れ">
+        <li><div class="when">6月<small>最初の1か月</small></div><div class="what">営業部の案件の状況を一緒に洗い出し、現在地を分析</div></li>
+        <li><div class="when">7月21日<small>ルール開始</small></div><div class="what">SFAに「次にいつ、何をするか」を入れるルールを動かし始める</div></li>
+        <li class="hl"><div class="when">8月3日<small>開始から2週間</small></div><div class="what">「次回の予定日」の入力率が <b>93.5%</b> に到達</div></li>
+        <li><div class="when">その後<small>3〜4ヶ月</small></div><div class="what">入力の継続率 <b>80%以上</b> を維持。毎週の定例で案件を確認し続ける</div></li>
+      </ol>
       <div class="data">
         <span class="lb">SFAのルールを動かす前と比べた変化</span>
         <p style="font-size:14px;margin:0;color:var(--ink-mid)">SFAに「次回の予定日」が入っている案件の割合</p>
@@ -313,13 +333,13 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       </div>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s05">
       <div class="sec-no">05</div>
       <h2>お客さまの言葉を、額面どおりに受け取らなくなった</h2>
       <div class="q">半年で、一番変わったと感じることは何ですか。</div>
       <div class="pull">「『いらっしゃいませ営業』から、少しずつ脱却できている場面が見えてきました。」<small>第一営業部 部長　丸山 貴之 様</small></div>
       <div class="ans">
-        <p data-who="丸山様">まだ全員がそろっているわけではありませんが、お客さまに言われたことを額面どおりに受け取らなくなってきました。今までは「そうですか。また次回何かありましたらお願いします」で終わっていたところで、「なぜお越しいただいたんですか」「今どんな課題を抱えていらっしゃいますか」「いつごろご判断いただけそうですか」と、一歩、二歩踏み込んだ質問ができるようになってきた。</p>
+        <p data-who="丸山様">まだ全員がそろっているわけではありませんが、お客さまに言われたことを額面どおりに受け取らなくなってきました。今までは「そうですか。また次回何かありましたらお願いします」で終わっていたところで、「なぜお越しいただいたんですか」「今どんな課題を抱えていらっしゃいますか」「いつごろご判断いただけそうですか」と、<span class="mk">一歩、二歩踏み込んだ質問ができるようになってきた</span>。</p>
         <p>お客さまが来るのを待つ「いらっしゃいませ営業」から、少しずつ脱却できている場面が、何か所も見えてきました。</p>
       </div>
       <div class="ans">
@@ -340,7 +360,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       </div>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s06">
       <div class="sec-no">06</div>
       <h2>ときには社外の目に相談することが、管理職には要る</h2>
       <div class="q">同じ悩みを持つ営業部長・管理職の方へ、メッセージをお願いします。</div>
@@ -354,13 +374,14 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       </div>
     </section>
   </article>
+  </div>
 
-  <section class="staff">
+  <section class="staff" id="staff">
     <div class="in">
       <div class="eyebrow">FROM OUR TEAM</div>
       <h2>担当者より</h2>
       <p>丸山様が最初に挙げられた課題は、「最低限これさえ押さえておけばいい、というものがない」ことでした。営業の力がある方は社内にたくさんいらっしゃる。ただ、そのやり方が一人ひとりの頭の中にあり、チームで共有する形になっていませんでした。</p>
-      <p>そこで、売り方を教える前に、まず案件の「次にいつ、何をするか」をSFAに残すことから始めました。毎週の定例で案件を一緒に確認し続けた結果、入力は一度きりで終わらず、数ヶ月にわたって続いています。メンバーの方から「ヒアリングのやり方を、初めてはっきり教わった」という声をいただいたことも、私たちにとって大きな励みになりました。</p>
+      <p>そこで、売り方を教える前に、<span class="mk">まず案件の「次にいつ、何をするか」をSFAに残すこと</span>から始めました。毎週の定例で案件を一緒に確認し続けた結果、入力は一度きりで終わらず、数ヶ月にわたって続いています。メンバーの方から「ヒアリングのやり方を、初めてはっきり教わった」という声をいただいたことも、私たちにとって大きな励みになりました。</p>
       <p>ここまでは、案件を追いかける仕組みを現場に定着させる期間でした。次は、反論への切り返しや製品説明だけで終わらない提案の練習に取り組みます。受注の変化は、次にお話を伺うときにお伝えできればと思っています。</p>
       <p class="sign">株式会社ノビシロ　今関 貴文</p>
     </div>
@@ -401,6 +422,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </div>
   <p class="copy">© 2025-2026 Nobishiro Inc.</p>
 </footer>
+<script src="article-motion.js" defer></script>
 <script>
 /* CTAクリック計測（GA4イベント cta_click）。index.html と同じ仕組み */
 (function(){

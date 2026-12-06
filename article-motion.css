@@ -1,0 +1,61 @@
+/* =========================================================
+   記事ページ共通の動き（導入事例・コラムで使い回す）
+   使い方は CLAUDE.md「記事ページの動き」を参照
+   1) .toc        目次（PC幅で記事の左に固定。今読んでいる見出しを強調）
+   2) .mk         マーカー（画面に入ると下線が引かれる。1記事2〜3か所まで）
+   3) .tl         タイムライン（画面に入ると線が伸び、点が順に灯る）
+   動きは1画面に1つまで。prefers-reduced-motion では動かさず最終形を出す
+   ========================================================= */
+
+/* ---------- 1) 目次 ---------- */
+.art-wrap{max-width:var(--max-w);margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);justify-content:center}
+.toc{display:none}
+@media (min-width:1100px){
+  .art-wrap{grid-template-columns:200px minmax(0,760px);gap:48px;padding:0 var(--pad-x)}
+  .art-wrap .article{max-width:none;margin:0;padding-left:0;padding-right:0;box-sizing:border-box}
+  .toc{display:block;position:sticky;top:120px;align-self:start;margin-top:136px;max-height:calc(100vh - 140px);overflow-y:auto}
+}
+.toc .ttl{font-family:var(--font-en);font-weight:800;font-size:12px;letter-spacing:.16em;color:var(--orange);margin-bottom:14px}
+.toc ol{list-style:none;border-left:2px solid var(--rule)}
+.toc li a{display:block;position:relative;padding:9px 0 9px 16px;margin-left:-2px;border-left:2px solid transparent;font-size:13px;line-height:1.55;font-weight:500;color:var(--ink-light);transition:color .25s,border-color .25s}
+.toc li a .no{display:block;font-family:var(--font-en);font-weight:800;font-size:11px;letter-spacing:.1em;margin-bottom:2px}
+.toc li a:hover{color:var(--navy)}
+.toc li a.on{color:var(--navy);font-weight:700;border-left-color:var(--navy)}
+.toc li a.on .no{color:var(--orange)}
+.sec[id]{scroll-margin-top:120px}
+
+/* ---------- 2) マーカー ---------- */
+.mk{background-image:linear-gradient(transparent 62%,rgba(255,87,34,.24) 62%);background-repeat:no-repeat;background-size:0% 100%;transition:background-size 1.1s cubic-bezier(.4,0,.2,1)}
+.mk.in{background-size:100% 100%}
+.staff .mk{background-image:linear-gradient(transparent 62%,rgba(255,138,101,.42) 62%)}
+
+/* ---------- 3) タイムライン ---------- */
+.tl{list-style:none;position:relative;margin:36px 0 8px;padding:4px 0 4px 34px}
+.tl::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:var(--rule)}
+.tl::after{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:var(--navy);transform-origin:top;transform:scaleY(0);transition:transform 1.6s cubic-bezier(.4,0,.2,1)}
+.tl.in::after{transform:scaleY(1)}
+.tl li{position:relative;padding-bottom:26px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-32px;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:2px solid #C9CFDA;box-sizing:border-box;transition:background .35s,border-color .35s,transform .35s}
+.tl.in li::before{background:var(--navy);border-color:var(--navy)}
+.tl.in li.hl::before{background:var(--orange);border-color:var(--orange);transform:scale(1.15)}
+.tl li:nth-child(1)::before{transition-delay:.05s}
+.tl li:nth-child(2)::before{transition-delay:.5s}
+.tl li:nth-child(3)::before{transition-delay:.95s}
+.tl li:nth-child(4)::before{transition-delay:1.4s}
+.tl li:nth-child(5)::before{transition-delay:1.85s}
+.tl .when{font-family:var(--font-en);font-weight:800;font-size:14px;color:var(--navy);letter-spacing:.04em}
+.tl .when small{font-family:var(--font-ja);font-size:12px;font-weight:700;color:var(--ink-light);margin-left:8px;letter-spacing:0}
+.tl .what{font-size:15px;line-height:1.7;margin-top:2px}
+.tl .what b{font-family:var(--font-en);font-size:20px;font-weight:900;color:var(--navy)}
+.tl li.hl .what b{color:var(--orange)}
+
+/* ---------- 動きを減らす設定の人には、最初から最終形を出す ---------- */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto!important}
+  .mk,.tl::after,.tl li::before,.toc li a{transition:none!important}
+  .mk{background-size:100% 100%}
+  .tl::after{transform:scaleY(1)}
+  .tl li::before{background:var(--navy);border-color:var(--navy)}
+  .tl li.hl::before{background:var(--orange);border-color:var(--orange)}
+}
