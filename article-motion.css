@@ -50,10 +50,48 @@
 .tl .what b{font-family:var(--font-en);font-size:20px;font-weight:900;color:var(--navy)}
 .tl li.hl .what b{color:var(--orange)}
 
+/* ---------- 数字の変化（.kpi）：BEFORE → AFTER を大きく見せる ---------- */
+.kpi{margin:36px 0 12px;background:var(--offwhite);border-top:3px solid var(--navy)}
+.kpi-item{padding:30px 40px 34px}
+.kpi-item + .kpi-item{border-top:1px solid var(--rule)}
+.kpi-ttl{display:flex;align-items:baseline;gap:14px;margin:0 0 22px;font-size:17px;font-weight:700;color:var(--navy);line-height:1.5}
+.kpi-ttl .no{font-family:var(--font-en);font-weight:800;font-size:12px;letter-spacing:.16em;color:var(--orange);flex:none}
+.kpi-row{display:grid;grid-template-columns:minmax(0,1fr) 96px minmax(0,1.25fr);align-items:end;gap:20px}
+.kpi-row .tag{display:block;font-family:var(--font-en);font-weight:800;font-size:11px;letter-spacing:.18em;color:var(--ink-light);margin-bottom:6px}
+.kpi-a .tag{color:var(--orange)}
+.kpi-row .v{display:block;font-family:var(--font-en);font-weight:800;line-height:1;letter-spacing:-.01em;white-space:nowrap}
+.kpi-b .v{font-size:34px;color:#9AA1AD}
+.kpi-a .v{font-size:68px;color:var(--navy)}
+.kpi-row .v small{font-family:var(--font-ja);font-weight:700;font-size:.4em;margin-left:4px;letter-spacing:0}
+.kpi-b .v.ja{font-family:var(--font-ja);font-size:28px;font-weight:700}
+.kpi-row .when{display:block;margin-top:10px;font-size:13px;font-weight:700;color:var(--ink-light)}
+.kpi-arr{align-self:center;display:block;height:16px;position:relative;margin-top:14px}
+.kpi-arr::before{content:"";position:absolute;left:0;right:6px;top:7px;height:2px;background:var(--orange);transform-origin:left;transform:scaleX(0);transition:transform .7s cubic-bezier(.4,0,.2,1)}
+.kpi-arr::after{content:"";position:absolute;right:1px;top:2px;width:10px;height:10px;border-top:2px solid var(--orange);border-right:2px solid var(--orange);transform:rotate(45deg);opacity:0;transition:opacity .2s .6s}
+.kpi-bars{margin-top:26px;position:relative;display:grid;gap:8px}
+.kpi-bars .bar{height:10px;background:rgba(7,52,139,.08);position:relative;overflow:hidden}
+.kpi-bars .bar i{position:absolute;inset:0 auto 0 0;width:var(--w);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.4,0,.2,1)}
+.kpi-bars .bar.b i{background:#B9BFCA}
+.kpi-bars .bar.a i{background:var(--navy);transition-delay:.35s}
+.kpi-bars .goal{position:absolute;top:-6px;bottom:-6px;left:var(--x);border-left:2px dashed var(--orange)}
+.kpi-bars .goal span{position:absolute;bottom:100%;left:-1px;transform:translateX(-50%);margin-bottom:4px;font-size:11px;font-weight:700;color:var(--orange);white-space:nowrap}
+.kpi-bars.has-goal{margin-top:40px}
+.kpi.is-on .kpi-arr::before,.kpi.is-on .kpi-bars .bar i{transform:scaleX(1)}
+.kpi.is-on .kpi-arr::after{opacity:1}
+@media (max-width:600px){
+  .kpi-item{padding:24px 20px 28px}
+  .kpi-ttl{font-size:15px;gap:10px;flex-direction:column;align-items:flex-start}
+  .kpi-row{grid-template-columns:minmax(0,1fr) 40px minmax(0,1.2fr);gap:10px}
+  .kpi-b .v{font-size:24px}.kpi-b .v.ja{font-size:18px}
+  .kpi-a .v{font-size:46px}
+}
+
 /* ---------- 動きを減らす設定の人には、最初から最終形を出す ---------- */
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto!important}
-  .mk,.tl::after,.tl li::before,.toc li a{transition:none!important}
+  .mk,.tl::after,.tl li::before,.toc li a,.kpi-arr::before,.kpi-arr::after,.kpi-bars .bar i{transition:none!important}
+  .kpi-arr::before,.kpi-bars .bar i{transform:scaleX(1)}
+  .kpi-arr::after{opacity:1}
   .mk{background-size:100% 100%}
   .tl::after{transform:scaleY(1)}
   .tl li::before{background:var(--navy);border-color:var(--navy)}

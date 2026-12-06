@@ -3,8 +3,8 @@
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var io = 'IntersectionObserver' in window;
 
-  /* マーカー・タイムライン：画面に入ったら .is-on を付ける（1回だけ） */
-  var targets = document.querySelectorAll('.mk, .tl');
+  /* マーカー・タイムライン・数字の変化：画面に入ったら .is-on を付ける（1回だけ） */
+  var targets = document.querySelectorAll('.mk, .tl, .kpi');
   if (reduce || !io) {
     targets.forEach(function(el){ el.classList.add('is-on'); });
   } else {
