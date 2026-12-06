@@ -2314,6 +2314,33 @@ footer { background: #07348B; color:#fff; padding: clamp(60px,6vw,100px) var(--p
   #back-to-top { bottom: 20px; right: 20px; width: 44px; height: 44px; }
 }
 
+/* === スマホ下の予約帯（12/6）。ファーストビューを過ぎたら出し、申込み欄・お問い合わせ・フッターが見えている間は隠す === */
+#sp_bar { display: none; }
+@media (max-width: 960px) {
+  #sp_bar {
+    display: block;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 140;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255,255,255,.94);
+    border-top: 1px solid rgba(7,52,139,.10);
+    box-shadow: 0 -6px 20px rgba(7,52,139,.08);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    transform: translateY(110%); visibility: hidden;
+    transition: transform .35s var(--ease), visibility .35s;
+  }
+  #sp_bar.show { transform: translateY(0); visibility: visible; }
+  #sp_bar a {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    max-width: 480px; margin: 0 auto; height: 50px; border-radius: 999px;
+    background: var(--orange-grad); box-shadow: var(--orange-shadow);
+    color: #fff; font-weight: 700; font-size: 15px; letter-spacing: .06em; text-decoration: none;
+  }
+  body.sp-bar-on #back-to-top { bottom: calc(86px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) { #sp_bar { transition: none; } }
+/* 申込み欄の右側が出てくる前（右から寄ってくる演出）に画面の外へはみ出し、スマホで横にぶれるのを止める */
+.cta-section { overflow-x: clip; }
+
 /* === eyebrowテキストサイズを大きく（v_sucmof内の各セクション見出し） === */
 .sucmof-sec-head .eyebrow,
 .achievements-head .eyebrow,
@@ -4321,6 +4348,32 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 })();
 </script>
 
+<!-- スマホ下の予約帯（12/6） -->
+<div id="sp_bar" aria-hidden="true"><a href="#cta" tabindex="-1">無料診断を予約する <span>→</span></a></div>
+<script>
+(function(){
+  var bar=document.getElementById('sp_bar');
+  if(!bar || !('IntersectionObserver' in window)) return;
+  var link=bar.querySelector('a');
+  var hero=document.getElementById('top');
+  var hide=['cta','contact'].map(function(id){return document.getElementById(id);}).concat([document.querySelector('footer')]).filter(Boolean);
+  var state={hero:true};
+  function update(){
+    var on=!state.hero && !hide.some(function(el){return state[el.id||'footer'];});
+    bar.classList.toggle('show',on);
+    bar.setAttribute('aria-hidden',on?'false':'true');
+    link.tabIndex=on?0:-1;
+    document.body.classList.toggle('sp-bar-on',on);
+  }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ state[e.target===hero?'hero':(e.target.id||'footer')]=e.isIntersecting; });
+    update();
+  });
+  if(hero) io.observe(hero);
+  hide.forEach(function(el){io.observe(el);});
+})();
+</script>
+
 <!-- ====================================================
      FOOTER
 ==================================================== -->
@@ -4471,6 +4524,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   }
   function where(a){
     if(a.closest('#mobileMenu')) return 'mobile_menu';
+    if(a.closest('#sp_bar')) return 'sp_bar';
     var box=a.closest('header[id], section[id], footer');
     if(!box) return 'other';
     return box.id || box.tagName.toLowerCase();
