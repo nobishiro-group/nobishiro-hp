@@ -211,6 +211,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 </script>
 
 <!-- Favicon -->
+<link rel="stylesheet" href="article-motion.css">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -252,13 +253,24 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     </div>
   </section>
 
+  <div class="art-wrap">
+  <nav class="toc" aria-label="この記事の目次">
+    <p class="ttl">CONTENTS</p>
+    <ol>
+      <li><a href="#s01"><span class="no">01</span>3つの仕事を一人で抱えている</a></li>
+      <li><a href="#s02"><span class="no">02</span>手放すのは「全部の商談」と「進行」</a></li>
+      <li><a href="#s03"><span class="no">03</span>実例：提案を選び直し、進行を任せた</a></li>
+      <li><a href="#s04"><span class="no">04</span>手放すと細かい状況は分からなくなる</a></li>
+      <li><a href="#s05"><span class="no">05</span>まず、今週の時間を3つに分ける</a></li>
+    </ol>
+  </nav>
   <article class="article">
     <div class="answer">
       <span class="lb">この記事の結論</span>
       <p>プレイングマネージャーの社長は、3つの仕事を一人で抱えています。仕事を取りに行く営業、取った仕事の進行、会社全体の管理です。限界の前に手放すのは、全部の商談に入ることと、取った仕事の日々の進行です。社長の手元には、自分が入る商談を選ぶことと、要所で状況を確かめることを残します。選ぶ基準は案件の大きさではありません。メンバーだけで、まだ進められるかどうかです。</p>
     </div>
 
-    <section class="sec">
+    <section class="sec" id="s01">
       <div class="sec-no">01</div>
       <h2>プレイングマネージャーの社長は、3つの仕事を一人で抱えている</h2>
       <p>10名前後の会社では、社長がいちばんの売り手であることが少なくありません。社長が営業の先頭に立ちながら、組織も見ています。いわゆるプレイングマネージャーの状態です。</p>
@@ -271,10 +283,10 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <p>1つずつなら、こなせます。手が足りなくなるのは、3つが同時に重なったときです。締め切りが近い1つ目と2つ目が先になり、3つ目は夜や週末にずれ込みます。会社全体の管理が夜や週末にしかできなくなっていたら、限界の手前にいる合図です。</p>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s02">
       <div class="sec-no">02</div>
       <h2>限界の前に手放すのは、「全部の商談」と「日々の進行」</h2>
-      <p>3つのうち、会社全体の管理は社長にしかできません。手放すのは、残りの2つの一部です。</p>
+      <p>3つのうち、<span class="mk">会社全体の管理は社長にしかできません</span>。手放すのは、残りの2つの一部です。</p>
       <div class="split" role="table" aria-label="社長の手元に残すことと手放すこと">
         <div class="row hd" role="row"><span role="columnheader">仕事</span><span role="columnheader">社長の手元に残すこと</span><span role="columnheader">手放すこと</span></div>
         <div class="row" role="row"><span role="cell" class="st">仕事を取りに行く</span><span role="cell" class="who">自分が入る商談を選ぶ</span><span role="cell">それ以外の商談</span></div>
@@ -285,7 +297,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <p>基準を案件の大きさにすると、社長が入らなかった商談は「小さいから後回しにされた」と受け取られます。お客さまにも、担当したメンバーにもです。基準をメンバーの経験に置けば、社長が入らない商談は「任された商談」になります。</p>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s03">
       <div class="sec-no">03</div>
       <h2>実例：提案を選び直し、進行をメンバーに任せた</h2>
       <p>代表の土屋が、前職で10名ほどの営業組織のリーダーをしていたころの話です。社長ではなく、会社から組織を任された立場でした。採用や資金の判断は持っていませんでした。それでも、組織の数字に責任を持ち、自分が先頭に立って売りながらメンバーを見るという点は、10名前後の会社の社長と重なります。</p>
@@ -295,16 +307,16 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <p>もう1つは、取った仕事の進行を、メンバーだけで進められるようにしたことです。経験のあるメンバーと、まだ経験の浅いメンバーを組にして任せました。経験のあるメンバーがいるので、進行は安定します。経験の浅いメンバーは、そばで進め方を覚えられます。報告のタイミングと、「これが起きたら相談する」という場面も、先に決めておきました。</p>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s04">
       <div class="sec-no">04</div>
       <h2>手放すと、細かい状況は分からなくなる</h2>
       <p>手放したことで、失ったものもあります。現場の細かい状況を、すべて把握することはできなくなりました。</p>
       <p>そこで、状況を確かめる場面を2つ用意しました。1つは週1回の定例です。もう1つは、メンバーの近くにいる時間をなるべく作ることです。社内ではメンバーの隣に座りました。外出が多い日も、メンバーと同じシェアオフィスで仕事をするようにしました。近くにいれば、メンバーは困ったときにすぐ声をかけられます。定例を待たなくていい相談は、その場で片づきます。</p>
       <p>空いた時間は、既存のお客さまへの新しい提案に使いました。取引のあるお客さまに、まだ提案していない種類の仕事を持ちかける時間です。</p>
-      <p>細かい状況を全部知っている状態は、手放すと元には戻りません。だから、知ることをやめるのではなく、状況を確かめる場面を先に決めておきます。</p>
+      <p>細かい状況を全部知っている状態は、手放すと元には戻りません。だから、<span class="mk">知ることをやめるのではなく、状況を確かめる場面を先に決めておきます</span>。</p>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s05">
       <div class="sec-no">05</div>
       <h2>まず、今週の時間を3つに分けて書き出す</h2>
       <div class="pull">今週、会社全体の管理に、平日の時間をどれくらい使えましたか。</div>
@@ -347,6 +359,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 
     <p class="back"><a href="column.html">コラムの一覧へ</a></p>
   </article>
+  </div>
 
   <section class="cta" id="cta">
     <div class="in">
@@ -371,6 +384,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </div>
   <p class="copy">© 2025-2026 Nobishiro Inc.</p>
 </footer>
+<script src="article-motion.js" defer></script>
 <script>
 /* CTAクリック計測（GA4イベント cta_click）。index.html と同じ仕組み */
 (function(){

@@ -214,6 +214,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 </script>
 
 <!-- Favicon -->
+<link rel="stylesheet" href="article-motion.css">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -255,21 +256,33 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     </div>
   </section>
 
+  <div class="art-wrap">
+  <nav class="toc" aria-label="この記事の目次">
+    <p class="ttl">CONTENTS</p>
+    <ol>
+      <li><a href="#s01"><span class="no">01</span>「検討します」は検討開始の合図</a></li>
+      <li><a href="#s02"><span class="no">02</span>失注がどこで起きているかを数える</a></li>
+      <li><a href="#s03"><span class="no">03</span>決めることは3つ</a></li>
+      <li><a href="#s04"><span class="no">04</span>実例：2週間で9割を超えた</a></li>
+      <li><a href="#s05"><span class="no">05</span>ルールで決まるのは「いつ動くか」まで</a></li>
+      <li><a href="#s06"><span class="no">06</span>まず、先週の見積もりを数える</a></li>
+    </ol>
+  </nav>
   <article class="article">
     <div class="answer">
       <span class="lb">この記事の結論</span>
       <p>見積もりを出した後に案件が止まるのは、営業の能力の問題ではないことが多いです。見積もりを出したらお客さまの返事を待つ、が当たり前になっているだけです。決めることは3つあります。見積もりを出したら、次の連絡日と次にやることを必ず入れる。毎週の営業会議で、予定の入っていない案件を確かめる。新しいルールを始める前に、いま止まっている案件を整理する。</p>
     </div>
 
-    <section class="sec">
+    <section class="sec" id="s01">
       <div class="sec-no">01</div>
       <h2>「検討します」は、お客さまの検討が始まった合図</h2>
       <p>見積もりを出すと、多くのお客さまは「検討します」と返します。営業の側は、これを返事を待つ合図と受け取りがちです。</p>
-      <p>お客さまの検討は、そこから始まります。社内で相談し、他社と比べ、予算の時期を探ります。その間に営業からの連絡が途切れると、案件は少しずつ止まっていきます。次にお客さまから声がかかったときには、他社の見積もりも並んでいます。</p>
+      <p><span class="mk">お客さまの検討は、そこから始まります</span>。社内で相談し、他社と比べ、予算の時期を探ります。その間に営業からの連絡が途切れると、案件は少しずつ止まっていきます。次にお客さまから声がかかったときには、他社の見積もりも並んでいます。</p>
       <p>見積もりの後に案件が止まる会社で起きているのは、手抜きではありません。返事を待つことが、営業の当たり前になっていることです。</p>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s02">
       <div class="sec-no">02</div>
       <h2>手を打つ前に、失注がどこで起きているかを数える</h2>
       <p>先にやるのは、今の状態を数えることです。数えるのは次の3つです。</p>
@@ -281,7 +294,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <p>だから私たちは、失注の多くが見積もりの後に起きている会社では、商談の進め方より先に、見積もりの後の動き方を決めます。なぜなら、商談の中身を磨いても、見積もりの後に誰も動かなければ、案件は止まったままだからです。</p>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s03">
       <div class="sec-no">03</div>
       <h2>決めることは3つ</h2>
       <div class="split two" role="table" aria-label="見積もりの後に決めること">
@@ -292,15 +305,15 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       </div>
       <p>次の連絡日を金額で分けるのは、金額が大きい案件ほど、お客さまの社内で相談する人が増え、決まるまでに時間がかかるからです。全部の案件を同じ間隔で追うと、小さな案件には遅すぎ、大きな案件には早すぎる連絡になります。</p>
       <p>毎週の営業会議は、数字をきれいにするための時間ではありません。予定の入っていない案件を、どう進めるかを話すための時間です。</p>
-      <p>あわせて、考え方もそろえます。追客は催促ではなく、お客さまの検討に伴走することです。そして、商談の終わりには必ず次の約束を決めます。</p>
+      <p>あわせて、考え方もそろえます。<span class="mk">追客は催促ではなく、お客さまの検討に伴走すること</span>です。そして、商談の終わりには必ず次の約束を決めます。</p>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s04">
       <div class="sec-no">04</div>
       <h2>実例：4件に1件だった予定が、2週間で9割を超えた</h2>
       <p>代表の土屋がご支援している会社の一例です。会社名は伏せています。</p>
       <p>最初に、失注した案件がどの段階で止まったかを調べました。7割近くは、見積もりを出した後でした。見積もりを出した案件の6割には、次の予定が入っていませんでした。放置されていた案件は350件近くあり、そのうち4割は120日を超えて誰も動いていませんでした。入力率を測り始めた初日、次の連絡日が入っていた見積もりは4件に1件でした。</p>
-      <p>そこで、上の3つを決めて始めました。入力率の目標は70%です。測り始めて2週間で90%を超え、その後も8週続けて目標を上回りました。10月末の入力率は91%です。予定の入っていない案件は、273件から23件に減りました。</p>
+      <p>そこで、上の3つを決めて始めました。入力率の目標は70%です。測り始めて2週間で90%を超え、その後も8週続けて目標を上回りました。10月末の入力率は91%です。<span class="mk">予定の入っていない案件は、273件から23件に減りました</span>。</p>
       <div class="data">
         <span class="lb">次の連絡日の入力率</span>
         <div class="row"><span class="from">4件に1件<br><small>測り始めた初日</small></span><span class="arr">→</span><span class="to">91<small>%</small><br><small>10月末</small></span></div>
@@ -313,7 +326,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <p class="tonote"><a href="https://note.com/nobishiro_ceo/n/ncc3ad8e777fc" target="_blank" rel="noopener">このときの経緯は、noteに詳しく書いています</a></p>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s05">
       <div class="sec-no">05</div>
       <h2>ルールで決まるのは「いつ動くか」まで</h2>
       <p>追客のルールで決まるのは、いつ動くかです。次の連絡で何を聞き、何を提案するかは、別に準備が要ります。</p>
@@ -326,7 +339,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <p>3つ目で決めた日を、そのまま次の連絡日に入れます。見積もりを送って終わりにしないためです。</p>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="s06">
       <div class="sec-no">06</div>
       <h2>まず、先週の見積もりを数える</h2>
       <div class="pull">貴社で先週出した見積もりのうち、次にいつ連絡するかが決まっているものは、何件ありますか。</div>
@@ -368,6 +381,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 
     <p class="back"><a href="column.html">コラムの一覧へ</a></p>
   </article>
+  </div>
 
   <section class="cta" id="cta">
     <div class="in">
@@ -392,6 +406,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </div>
   <p class="copy">© 2025-2026 Nobishiro Inc.</p>
 </footer>
+<script src="article-motion.js" defer></script>
 <script>
 /* CTAクリック計測（GA4イベント cta_click）。index.html と同じ仕組み */
 (function(){
