@@ -66,8 +66,8 @@
 .kpi-b .v.ja{font-family:var(--font-ja);font-size:28px;font-weight:700}
 .kpi-row .when{display:block;margin-top:10px;font-size:13px;font-weight:700;color:var(--ink-light)}
 .kpi-arr{align-self:center;display:block;height:16px;position:relative;margin-top:14px}
-.kpi-arr::before{content:"";position:absolute;left:0;right:6px;top:7px;height:2px;background:var(--orange);transform-origin:left;transform:scaleX(0);transition:transform .7s cubic-bezier(.4,0,.2,1)}
-.kpi-arr::after{content:"";position:absolute;right:1px;top:2px;width:10px;height:10px;border-top:2px solid var(--orange);border-right:2px solid var(--orange);transform:rotate(45deg);opacity:0;transition:opacity .2s .6s}
+.kpi-arr::before{content:"";position:absolute;left:0;right:10px;top:6px;height:4px;background:var(--orange);transform-origin:left;transform:scaleX(0);transition:transform .7s cubic-bezier(.4,0,.2,1)}
+.kpi-arr::after{content:"";position:absolute;right:0;top:0;width:0;height:0;border-left:14px solid var(--orange);border-top:8px solid transparent;border-bottom:8px solid transparent;opacity:0;transition:opacity .2s .6s}
 .kpi-bars{margin-top:26px;position:relative;display:grid;gap:8px}
 .kpi-bars .bar{height:10px;background:rgba(7,52,139,.08);position:relative;overflow:hidden}
 .kpi-bars .bar i{position:absolute;inset:0 auto 0 0;width:var(--w);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.4,0,.2,1)}
