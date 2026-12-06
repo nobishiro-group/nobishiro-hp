@@ -3077,7 +3077,7 @@ a.news-item:hover .news-title { color: var(--navy); }
 .kpi-strip .kpi-row { grid-template-columns: auto 30px auto; justify-content: start; gap: 12px; }
 .kpi-strip .kpi-b .v { font-size: 24px; }
 .kpi-strip .kpi-a .v { font-size: 46px; }
-.kpi-strip .kpi-arr { margin-top: 10px; }
+.kpi-strip .kpi-arr { align-self: end; margin: 0 0 9px; }
 .achievements .achievements-note { margin-top: 12px; }
 @media (max-width: 1060px) {
   .kpi-strip { grid-template-columns: repeat(2, minmax(0,1fr)); }
@@ -3086,10 +3086,12 @@ a.news-item:hover .news-title { color: var(--navy); }
 }
 @media (max-width: 600px) {
   .kpi-strip { grid-template-columns: 1fr; }
-  .kpi-strip .kpi-item { padding: 16px 20px 18px; display: grid; grid-template-columns: 74px minmax(0,1fr); align-items: end; gap: 0 8px; }
+  .kpi-strip .kpi-item { padding: 16px 20px 18px; display: grid; grid-template-columns: 66px minmax(0,1fr); align-items: end; gap: 0 8px; }
   .kpi-strip .kpi-item + .kpi-item { border-left: none; border-top: 1px solid var(--rule); }
   .kpi-strip .kpi-ttl { margin: 0 0 4px; font-size: 13px; flex-direction: column; gap: 2px; align-self: center; }
-  .kpi-strip .kpi-row { grid-template-columns: minmax(0,1fr) 30px minmax(0,1.3fr); gap: 8px; }
+  .kpi-strip .kpi-row { grid-template-columns: 70px 30px auto; justify-content: start; gap: 9px; }
+  .kpi-strip .kpi-b { text-align: right; }
+  .kpi-strip .kpi-arr { margin-bottom: 5px; }
   .kpi-strip .kpi-b .v { font-size: 19px; }
   .kpi-strip .kpi-a .v { font-size: 34px; }
   .kpi-strip .kpi-row .kpi-tag { font-size: 10px; margin-bottom: 4px; }
