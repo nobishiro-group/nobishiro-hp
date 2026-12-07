@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://nobishiro-group.com/column.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -110,6 +110,12 @@
     <image:image>
       <image:loc>https://nobishiro-group.com/tsuchiya-tomohiko-nobishiro-ceo-portrait.webp</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://nobishiro-group.com/column-sales-scenes.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nobishiro-group.com/column-discount.html</loc>
