@@ -153,6 +153,16 @@ footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 
 .faq h3::before{content:"Q.";position:absolute;left:0;color:var(--navy);font-family:var(--font-en);font-weight:800}
 .faq .qa p{position:relative;padding-left:2em;font-size:16px}
 .faq .qa p::before{content:"A.";position:absolute;left:0;color:var(--orange);font-family:var(--font-en);font-weight:800}
+.colcta{margin-top:56px;background:var(--offwhite);border-top:4px solid var(--orange);padding:32px 32px 36px}
+.colcta .lb{font-size:13px;font-weight:700;color:var(--orange)}
+.colcta h2{margin-top:6px}
+.colcta .btns{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap}
+.colcta .pill{padding:16px 28px;font-size:15px}
+.colcta .pill.nv{background:#fff}
+@media (max-width:600px){.colcta{padding:24px 20px 28px}.colcta .btns{flex-direction:column}.colcta .pill{justify-content:center}}
+.related .noteline{margin-top:18px;font-size:13px;color:var(--ink-mid)}
+.related .noteline a{display:inline;background:none;padding:0;font-weight:400;font-size:13px;color:var(--ink-mid);text-decoration:underline;text-underline-offset:3px}
+.related .noteline a::after{content:"↗";margin-left:4px;color:var(--ink-mid);font-weight:400}
 .related ul{list-style:none;display:grid;gap:10px}
 .related a{display:flex;align-items:center;gap:14px;background:var(--offwhite);padding:16px 18px;font-weight:700;font-size:15px;line-height:1.6}
 .related a:hover{color:var(--navy)}
@@ -331,7 +341,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         </div>
       </div>
       <p style="margin-top:28px">変えたのは、営業の能力ではありません。見積もりの後に何をするかを決めたことと、それを毎週確かめる場を作ったことです。</p>
-      <p class="tonote"><a href="https://note.com/nobishiro_ceo/n/ncc3ad8e777fc" target="_blank" rel="noopener">このときの経緯は、noteに詳しく書いています</a></p>
     </section>
 
     <section class="sec" id="s05">
@@ -370,12 +379,23 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       </div>
     </section>
 
+    <section class="sec colcta" id="col_cta">
+      <p class="lb">貴社の場合はどうか</p>
+      <h2>見積もりのあとに止まる理由を、60分で一緒に見つけます</h2>
+      <p>直近の見積もりをもとに、失注がどこで起きているかを数えます。オンライン対応・契約義務なし。</p>
+      <div class="btns">
+        <a class="pill or" href="https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/" target="_blank" rel="noopener">無料診断を予約する →</a>
+        <a class="pill nv" href="contact.html">お問い合わせ →</a>
+      </div>
+    </section>
+
     <section class="sec related">
       <h2>あわせて読みたい</h2>
       <ul>
+        <li><a href="column-discount.html"><span class="k">コラム</span>営業がすぐ値引きする会社は、「高い」の理由を3つに聞き分ける</a></li>
         <li><a href="column-president-sales.html"><span class="k">コラム</span>社長が営業しないと売れない会社は、何から変えるか</a></li>
-        <li><a href="https://note.com/nobishiro_ceo/n/ncc3ad8e777fc" target="_blank" rel="noopener"><span class="k">note</span>「検討します」と言われた見積もりを、放っておかないために決めたこと</a></li>
       </ul>
+      <p class="noteline">実例の経緯は、noteに詳しく書いています：<a href="https://note.com/nobishiro_ceo/n/ncc3ad8e777fc" target="_blank" rel="noopener">「検討します」と言われた見積もりを、放っておかないために決めたこと</a></p>
     </section>
 
     <aside class="author">

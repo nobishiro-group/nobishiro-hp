@@ -153,6 +153,16 @@ footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 
 .faq h3::before{content:"Q.";position:absolute;left:0;color:var(--navy);font-family:var(--font-en);font-weight:800}
 .faq .qa p{position:relative;padding-left:2em;font-size:16px}
 .faq .qa p::before{content:"A.";position:absolute;left:0;color:var(--orange);font-family:var(--font-en);font-weight:800}
+.colcta{margin-top:56px;background:var(--offwhite);border-top:4px solid var(--orange);padding:32px 32px 36px}
+.colcta .lb{font-size:13px;font-weight:700;color:var(--orange)}
+.colcta h2{margin-top:6px}
+.colcta .btns{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap}
+.colcta .pill{padding:16px 28px;font-size:15px}
+.colcta .pill.nv{background:#fff}
+@media (max-width:600px){.colcta{padding:24px 20px 28px}.colcta .btns{flex-direction:column}.colcta .pill{justify-content:center}}
+.related .noteline{margin-top:18px;font-size:13px;color:var(--ink-mid)}
+.related .noteline a{display:inline;background:none;padding:0;font-weight:400;font-size:13px;color:var(--ink-mid);text-decoration:underline;text-underline-offset:3px}
+.related .noteline a::after{content:"↗";margin-left:4px;color:var(--ink-mid);font-weight:400}
 .related ul{list-style:none;display:grid;gap:10px}
 .related a{display:flex;align-items:center;gap:14px;background:var(--offwhite);padding:16px 18px;font-weight:700;font-size:15px;line-height:1.6}
 .related a:hover{color:var(--navy)}
@@ -310,7 +320,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <p>お客さま役には、先に設定を決めていました。いま別の外注に毎月同じくらいの金額を払っていて、その契約が1月で終わる。提案の中身には乗り気だが、いまは二重には払えない。ただし、それは自分からは言わない、という設定です。</p>
       <p>提案を聞き終えたお客さま役は「金額的に高いのかなっていうのは、所感ですかね」と返しました。提案した側は、まず金額の問題か効果の問題かを確かめ、次に「小さく始める案」を出しました。それ自体は良い提案でしたが、お客さま役の答えは変わりませんでした。ためらっている理由が、金額の大きさではなかったからです。</p>
       <p>状況が変わったのは、次の質問からでした。「具体的に、どうだったらそのお金の問題はクリアできそうですか」。ここで初めて、お客さま役は「別の外注の契約が1月で終わる」と話しました。提案した側はその場で、具体案と見込みの試算を持っていく打ち合わせとして、翌週に1時間を押さえて終えました。</p>
-      <p class="tonote"><a href="https://note.com/nobishiro_ceo/n/nb21fade75100" target="_blank" rel="noopener">このときの経緯は、noteに詳しく書いています</a></p>
     </section>
 
     <section class="sec" id="s06">
@@ -338,13 +347,23 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       </div>
     </section>
 
+    <section class="sec colcta" id="col_cta">
+      <p class="lb">貴社の場合はどうか</p>
+      <h2>値引きの前に聞く言葉を、60分で一緒に整理します</h2>
+      <p>「高い」と言われた商談をもとに、理由の聞き分け方を整理します。オンライン対応・契約義務なし。</p>
+      <div class="btns">
+        <a class="pill or" href="https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/" target="_blank" rel="noopener">無料診断を予約する →</a>
+        <a class="pill nv" href="contact.html">お問い合わせ →</a>
+      </div>
+    </section>
+
     <section class="sec related">
       <h2>あわせて読みたい</h2>
       <ul>
         <li><a href="column-estimate-followup.html"><span class="k">コラム</span>「検討します」で案件が止まる会社は、見積もりと一緒に次の連絡日を決める</a></li>
         <li><a href="column-president-sales.html"><span class="k">コラム</span>社長が営業しないと売れない会社は、何から変えるか</a></li>
-        <li><a href="https://note.com/nobishiro_ceo/n/nb21fade75100" target="_blank" rel="noopener"><span class="k">note</span>「高い」と言われたら、値段を変える前に聞くこと</a></li>
       </ul>
+      <p class="noteline">実例の経緯は、noteに詳しく書いています：<a href="https://note.com/nobishiro_ceo/n/nb21fade75100" target="_blank" rel="noopener">「高い」と言われたら、値段を変える前に聞くこと</a></p>
     </section>
 
     <aside class="author">

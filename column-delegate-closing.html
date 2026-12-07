@@ -155,6 +155,16 @@ footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 
 .faq h3::before{content:"Q.";position:absolute;left:0;color:var(--navy);font-family:var(--font-en);font-weight:800}
 .faq .qa p{position:relative;padding-left:2em;font-size:16px}
 .faq .qa p::before{content:"A.";position:absolute;left:0;color:var(--orange);font-family:var(--font-en);font-weight:800}
+.colcta{margin-top:56px;background:var(--offwhite);border-top:4px solid var(--orange);padding:32px 32px 36px}
+.colcta .lb{font-size:13px;font-weight:700;color:var(--orange)}
+.colcta h2{margin-top:6px}
+.colcta .btns{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap}
+.colcta .pill{padding:16px 28px;font-size:15px}
+.colcta .pill.nv{background:#fff}
+@media (max-width:600px){.colcta{padding:24px 20px 28px}.colcta .btns{flex-direction:column}.colcta .pill{justify-content:center}}
+.related .noteline{margin-top:18px;font-size:13px;color:var(--ink-mid)}
+.related .noteline a{display:inline;background:none;padding:0;font-weight:400;font-size:13px;color:var(--ink-mid);text-decoration:underline;text-underline-offset:3px}
+.related .noteline a::after{content:"↗";margin-left:4px;color:var(--ink-mid);font-weight:400}
 .related ul{list-style:none;display:grid;gap:10px}
 .related a{display:flex;align-items:center;gap:14px;background:var(--offwhite);padding:16px 18px;font-weight:700;font-size:15px;line-height:1.6}
 .related a:hover{color:var(--navy)}
@@ -300,7 +310,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <p>考えが変わったのは、メンバー一人ひとりの今後を棚卸ししていたときです。毎回同席していたため、メンバーは自分の力で最後までやりきった商談が少なく、クロージングの経験をほとんど積めていませんでした。</p>
       <p>そこで、提案の方向性は商談の前に一緒に決め、クロージングは本人に任せ、振り返りは一緒にやる形に分け直しました。</p>
       <p>結果は、予想とは違いました。メンバーはそれぞれ自分の力で成果を出すようになり、<span class="mk">組織の数字は、すべてのクロージングに同席していたころより大きく伸びました</span>。土屋自身も、リーダーとしてやるべき仕事に時間を使えるようになりました。</p>
-      <p class="tonote"><a href="https://note.com/nobishiro_ceo/n/n11c8901f47cf" target="_blank" rel="noopener">このときの経緯は、noteに詳しく書いています</a></p>
     </section>
 
     <section class="sec" id="s04">
@@ -327,6 +336,16 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       </div>
     </section>
 
+    <section class="sec colcta" id="col_cta">
+      <p class="lb">貴社の場合はどうか</p>
+      <h2>社長が手放せる商談を、60分で一緒に整理します</h2>
+      <p>今の商談を営業のプロセスごとに分け、どこから任せられるかを見ます。オンライン対応・契約義務なし。</p>
+      <div class="btns">
+        <a class="pill or" href="https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/" target="_blank" rel="noopener">無料診断を予約する →</a>
+        <a class="pill nv" href="contact.html">お問い合わせ →</a>
+      </div>
+    </section>
+
     <section class="sec related">
       <h2>あわせて読みたい</h2>
       <ul>
@@ -334,6 +353,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <li><a href="case-ad-agency.html"><span class="k">導入事例</span>広告・販促の会社様（エースだけが聞き出せていたヒアリングを、全員が使えるようにした事例）</a></li>
         <li><a href="column-playing-manager.html"><span class="k">コラム</span>プレイングマネージャーの社長が、限界の前に手放すもの</a></li>
       </ul>
+      <p class="noteline">実例の経緯は、noteに詳しく書いています：<a href="https://note.com/nobishiro_ceo/n/n11c8901f47cf" target="_blank" rel="noopener">最初は私たちも同じでした｜全部のクロージングに出るのをやめたら、数字が伸びた</a></p>
     </section>
 
     <aside class="author">
