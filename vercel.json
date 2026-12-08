@@ -76,6 +76,11 @@
       "permanent": false
     },
     {
+      "source": "/li/self-introduction{/}?",
+      "destination": "/column-self-introduction.html?utm_source=linkedin&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
       "source": "/li/scenes{/}?",
       "destination": "/column-sales-scenes.html?utm_source=linkedin&utm_medium=social&utm_content=post",
       "permanent": false
@@ -138,6 +143,11 @@
     {
       "source": "/x/discount{/}?",
       "destination": "/column-discount.html?utm_source=x&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
+      "source": "/x/self-introduction{/}?",
+      "destination": "/column-self-introduction.html?utm_source=x&utm_medium=social&utm_content=post",
       "permanent": false
     },
     {
