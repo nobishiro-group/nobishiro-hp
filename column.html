@@ -222,6 +222,10 @@ footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 
   .gnav-sp a{padding:11px 0;flex:none}
   .gnav-sp a.on{color:var(--navy);box-shadow:inset 0 -3px 0 var(--orange)}
 }
+/* テーマのまとめページ（新着の上に置く。.clist はJSが拾うので別クラスにする） */
+.hublist{border-top:2px solid var(--navy)}
+.citem .hl{grid-column:2;grid-row:1;align-self:end;font-weight:700;font-size:13px;color:var(--orange);letter-spacing:.04em}
+@media (max-width:600px){.citem .hl{grid-column:1/-1;grid-row:2;align-self:start}}
 </style>
 <!-- Google tag (gtag.js) - GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0R27R7TYYP"></script>
@@ -290,6 +294,18 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </section>
 
   <div class="wrap">
+    <div class="sec-head"><span class="en">THEME</span><h2>テーマでまとめて読む</h2></div>
+    <div class="hublist">
+      <a class="citem" href="column-president-handoff.html">
+        <span class="th"><img src="column-thumbs/column-president-handoff.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <span class="hl">まとめ　社長の手放し方（5本）</span>
+        <div>
+          <p class="ttl">社長が営業を手放す順番　何から任せればいいか</p>
+          <p class="ex">社長が営業から抜けられない会社は、何から手放せばいいのか。今の時間の書き出しから、最初に渡す判断まで、5本のコラムを手放す順番に並べました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+    </div>
     <div class="sec-head"><span class="en">COLUMN</span><h2>新着のコラム</h2></div>
     <div class="clist">
       <!-- HPオリジナルの新しい記事は、この下の先頭に a.citem を1つ足す。6本目から先は自動で「すべてのコラムを見る」の中に入る。手順はリポジトリの CLAUDE.md -->
