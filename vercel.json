@@ -81,6 +81,11 @@
       "permanent": false
     },
     {
+      "source": "/li/hearing-score{/}?",
+      "destination": "/column-hearing-score.html?utm_source=linkedin&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
       "source": "/li/hearing-questions{/}?",
       "destination": "/column-hearing-questions.html?utm_source=linkedin&utm_medium=social&utm_content=post",
       "permanent": false
@@ -163,6 +168,11 @@
     {
       "source": "/x/handoff{/}?",
       "destination": "/column-president-handoff.html?utm_source=x&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
+      "source": "/x/hearing-score{/}?",
+      "destination": "/column-hearing-score.html?utm_source=x&utm_medium=social&utm_content=post",
       "permanent": false
     },
     {
