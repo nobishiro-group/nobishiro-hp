@@ -81,6 +81,11 @@
       "permanent": false
     },
     {
+      "source": "/li/objection{/}?",
+      "destination": "/column-objection.html?utm_source=linkedin&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
       "source": "/li/proposal-redo{/}?",
       "destination": "/column-proposal-redo.html?utm_source=linkedin&utm_medium=social&utm_content=post",
       "permanent": false
@@ -183,6 +188,11 @@
     {
       "source": "/x/handoff{/}?",
       "destination": "/column-president-handoff.html?utm_source=x&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
+      "source": "/x/objection{/}?",
+      "destination": "/column-objection.html?utm_source=x&utm_medium=social&utm_content=post",
       "permanent": false
     },
     {
