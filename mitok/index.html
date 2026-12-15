@@ -44,6 +44,9 @@ img { max-width: 100%; display: block; }
 .header-logo img { height: 56px; width: auto; }
 .header-back { font-size: 14px; color: var(--ink-mid); display: inline-flex; align-items: center; gap: 6px; transition: color .3s; }
 .header-back:hover { color: var(--navy); }
+.header-back { white-space: nowrap; }
+@media (max-width: 600px) { .header-logo img { height: 40px; } .header-back { font-size: 13px; } }
+.eyebrow { text-transform: none; }
 
 main { padding: clamp(60px, 8vw, 120px) var(--pad-x) clamp(80px, 10vw, 140px); }
 .contact-page-inner { max-width: var(--max-w); margin: 0 auto; }
