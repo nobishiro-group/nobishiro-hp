@@ -3366,13 +3366,6 @@ a.news-item:hover .news-title { color: var(--navy); }
   .hero-nb-phil { left: 55%; top: 15%; }
   .hero-nb-lines { -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,.25) 0%, rgba(0,0,0,.45) 45%, #000 70%); mask-image: linear-gradient(to right, rgba(0,0,0,.25) 0%, rgba(0,0,0,.45) 45%, #000 70%); }
 }
-/* ヘッダー：目立つボタンは「無料診断を予約」だけ。お問い合わせは枠線の控えめなボタンに */
-#hdr .nav-cta-2 {
-  background: transparent; color: var(--navy); box-shadow: none;
-  border: 1.5px solid rgba(7,52,139,.35);
-}
-#hdr .nav-cta-2::after, #hdr .nav-cta-2::before { display: none; }
-#hdr .nav-cta-2:hover { background: rgba(7,52,139,.06); box-shadow: none; }
 /* スマホ・タブレット：文字 → 線（下に帯で）→ 理念を横書きで線の右下に */
 @media (max-width: 960px) {
   .hero.hero-nb { height: auto; min-height: 0; max-height: none; padding: 92px var(--pad-x) 0; }
