@@ -81,6 +81,11 @@
       "permanent": false
     },
     {
+      "source": "/li/ideal-scene{/}?",
+      "destination": "/column-ideal-scene.html?utm_source=linkedin&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
       "source": "/li/ask-timing{/}?",
       "destination": "/column-ask-timing.html?utm_source=linkedin&utm_medium=social&utm_content=post",
       "permanent": false
@@ -223,6 +228,11 @@
     {
       "source": "/x/handoff{/}?",
       "destination": "/column-president-handoff.html?utm_source=x&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
+      "source": "/x/ideal-scene{/}?",
+      "destination": "/column-ideal-scene.html?utm_source=x&utm_medium=social&utm_content=post",
       "permanent": false
     },
     {
