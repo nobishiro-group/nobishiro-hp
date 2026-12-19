@@ -81,6 +81,11 @@
       "permanent": false
     },
     {
+      "source": "/li/meeting-time{/}?",
+      "destination": "/column-meeting-time.html?utm_source=linkedin&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
       "source": "/li/input-habit{/}?",
       "destination": "/column-input-habit.html?utm_source=linkedin&utm_medium=social&utm_content=post",
       "permanent": false
@@ -213,6 +218,11 @@
     {
       "source": "/x/handoff{/}?",
       "destination": "/column-president-handoff.html?utm_source=x&utm_medium=social&utm_content=post",
+      "permanent": false
+    },
+    {
+      "source": "/x/meeting-time{/}?",
+      "destination": "/column-meeting-time.html?utm_source=x&utm_medium=social&utm_content=post",
       "permanent": false
     },
     {
