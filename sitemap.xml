@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://nobishiro-group.com/cases.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -63,6 +63,12 @@
   <url>
     <loc>https://nobishiro-group.com/case-car-dealer.html</loc>
     <lastmod>2026-11-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nobishiro-group.com/case-manufacturer.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
