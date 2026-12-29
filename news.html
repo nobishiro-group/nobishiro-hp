@@ -13,6 +13,7 @@
 <meta property="og:url" content="https://nobishiro-group.com/news.html">
 <meta property="og:image" content="https://nobishiro-group.com/ogp.png">
 <meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index,follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,7 +42,7 @@
 </script>
 <style>
 :root{
-  --navy:#003399; --navy-h:#002277; --white:#FFF; --offwhite:#F5F5F2;
+  --navy:#07348B; --navy-h:#052A70; --white:#FFF; --offwhite:#F5F5F2;
   --orange:#FF5722; --orange-h:#E64A1A;
   --orange-grad:linear-gradient(180deg,#FF6B40 0%,#FF5722 50%,#E64A1A 100%);
   --ink:#111; --ink-mid:#444; --ink-light:#888; --rule:rgba(0,0,0,.10);
@@ -64,11 +65,11 @@ img{max-width:100%;height:auto;display:block}
 .gnav a.lk:hover{color:var(--navy)}
 .gnav a.lk.on{color:var(--navy);position:relative}
 .gnav a.lk.on::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:3px;background:var(--orange);transform:skewX(-20deg)}
-.pill{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14px;transition:.3s}
-.pill.or{background:var(--orange-grad);color:#fff}
-.pill.or:hover{background:var(--orange-h)}
-.pill.nv{border:1.5px solid var(--navy);color:var(--navy)}
-.pill.nv:hover{background:var(--navy);color:#fff}
+.pill{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14px;position:relative;overflow:hidden;isolation:isolate;transition:background .35s cubic-bezier(.22,1,.36,1),transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s cubic-bezier(.22,1,.36,1)}.pill::before{content:'';position:absolute;top:0;left:-120%;width:100%;height:100%;background:linear-gradient(120deg,transparent 0%,rgba(255,255,255,.32) 50%,transparent 100%);transition:left .7s cubic-bezier(.22,1,.36,1);pointer-events:none;z-index:-1}.pill:hover::before{left:120%}.pill:active{transform:translateY(3px);box-shadow:none}@media (prefers-reduced-motion:reduce){.pill,.pill::before{transition:none}.pill:hover,.pill:active{transform:none}}
+.pill.or{background:var(--orange-grad);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 8px 24px rgba(255,87,34,.32),0 2px 6px rgba(255,87,34,.18)}
+.pill.or:hover{background:linear-gradient(180deg,#E64A1A 0%,#C53D14 100%);transform:translateY(2px);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 2px 8px rgba(255,87,34,.22),0 1px 2px rgba(255,87,34,.14)}
+.pill.nv{background:linear-gradient(180deg,#1C4792 0%,#07348B 50%,#052A70 100%);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 8px 24px rgba(7,52,139,.32),0 2px 6px rgba(7,52,139,.18)}
+.pill.nv:hover{background:linear-gradient(180deg,#052A70 0%,#041F55 100%);transform:translateY(2px);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 2px 8px rgba(7,52,139,.22),0 1px 2px rgba(7,52,139,.14)}
 @media (max-width:960px){.gnav .lk,.gnav .pill.nv{display:none}.gnav .pill.or{padding:10px 16px;font-size:13px}.site-header{height:72px}.site-header .logo img{height:60px}}
 
 /* ---------- breadcrumb ---------- */
@@ -105,11 +106,11 @@ img{max-width:100%;height:auto;display:block}
 .cta p{margin-top:16px;color:var(--ink-mid);font-size:15px}
 .cta .btns{display:flex;flex-direction:column;gap:14px}
 .cta .pill{justify-content:center;padding:20px 32px;font-size:16px}
-.cta .pill.nv{background:#fff}
+
 @media (max-width:860px){.cta::before{width:100%;right:0;top:auto;height:30%;clip-path:polygon(0 40%,100% 0,100% 100%,0 100%)}.cta .in{grid-template-columns:1fr;padding:64px var(--pad-x) 120px}}
 
 /* ---------- footer (HP共通) ---------- */
-footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 48px}
+footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 48px}
 .ft-top{max-width:var(--max-w);margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.18)}
 .ft-top img{width:260px}
 .ft-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 32px;font-size:14px;font-weight:500}
@@ -216,6 +217,26 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     <div class="nlist">
       <!-- お知らせは会社の出来事（メディア掲載・テレビ出演・プレスリリース等）だけを載せる。note・コラムの記事は載せない -->
       <!-- 新しいお知らせは、この下の先頭に a.nitem を1つ足す。外部記事は class="nitem ext"・target="_blank"・掲載先・↗、サイト内は → -->
+      <a class="nitem ext" href="https://www.zeroworks.biz/zukan/nobishiro-tsuchiya/" target="_blank" rel="noopener">
+        <time datetime="2026-12-25">2026.12.25</time>
+        <div>
+          <span class="cat">メディア掲載</span>
+          <div class="ttl">インタビュー記事「『ノビシロ』のない組織は、ない。」が掲載されました</div>
+          <p class="ex">代表の土屋が、独立のきっかけになった後輩の言葉と、全員が売れる営業組織づくりへの考え方を語ったインタビュー記事です。</p>
+          <p class="src">掲載先：Z図鑑（ZEROWORKS）</p>
+        </div>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="nitem ext" href="https://www.coco-sugo.com/post/nobishiro-group" target="_blank" rel="noopener">
+        <time datetime="2026-12-19">2026.12.19</time>
+        <div>
+          <span class="cat">メディア掲載</span>
+          <div class="ttl">インタビュー記事「社長やエースの『売れる理由』を、誰でも使える型に。」が掲載されました</div>
+          <p class="ex">代表の土屋が、中小企業の営業の仕組みづくりと、営業の現場で成果を出してきたメンバーが直接支援する体制について語ったインタビュー記事です。</p>
+          <p class="src">掲載先：Key to Pride（株式会社Bunter）</p>
+        </div>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
       <a class="nitem ext" href="https://prtimes.jp/main/html/rd/p/000000002.000182887.html" target="_blank" rel="noopener">
         <time datetime="2026-11-18">2026.11.18</time>
         <div>

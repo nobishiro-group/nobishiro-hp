@@ -2,33 +2,37 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>営業の属人化診断（15問・約3分）｜株式会社ノビシロ</title>
-<meta name="description" content="15の質問に答えると、営業が社長やエースにどれだけ集中しているかと、「戦略の精度×実行の度合い」の今の状態がわかります。結果はその場で表示され、お名前やメールアドレスは不要です。">
+<meta name="description" content="15の質問に答えると、営業が社長やエースに頼っている度合いと、3つの段階のうち今どこにいるか、目標に向けて先に越える壁が分かる無料の自己診断です。約3分、登録は不要です。">
 <link rel="canonical" href="https://nobishiro-group.com/diagnosis.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="株式会社ノビシロ">
 <meta property="og:title" content="営業の属人化診断（15問・約3分）｜株式会社ノビシロ">
-<meta property="og:description" content="15の質問に答えると、営業が社長やエースにどれだけ集中しているかと、「戦略の精度×実行の度合い」の今の状態がわかります。結果はその場で表示され、お名前やメールアドレスは不要です。">
+<meta property="og:description" content="うちの営業、社長とエース頼みになっていないか。15の質問で、営業の今の段階と、目標に向けて先に越える壁が分かります。">
 <meta property="og:url" content="https://nobishiro-group.com/diagnosis.html">
 <meta property="og:image" content="https://nobishiro-group.com/ogp.png">
-<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index,follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","name":"営業の属人化診断","url":"https://nobishiro-group.com/diagnosis.html","description":"15問・約3分で、営業の今の段階と、目標に向けて先に越える壁が分かる無料の自己診断です。","inLanguage":"ja","publisher":{"@type":"Organization","name":"株式会社ノビシロ","url":"https://nobishiro-group.com/"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://nobishiro-group.com/"},{"@type":"ListItem","position":2,"name":"営業の属人化診断","item":"https://nobishiro-group.com/diagnosis.html"}]}
+]}
+</script>
 <style>
 :root{
-  --navy:#003399; --navy-h:#002277; --white:#FFF; --offwhite:#F5F5F2;
+  --navy:#07348B; --navy-h:#052A70; --white:#FFF; --offwhite:#F5F5F2;
   --orange:#FF5722; --orange-h:#E64A1A;
   --orange-grad:linear-gradient(180deg,#FF6B40 0%,#FF5722 50%,#E64A1A 100%);
-  --navy-grad:linear-gradient(180deg,#1F4FA8 0%,#003399 50%,#002277 100%);
   --ink:#111; --ink-mid:#444; --ink-light:#888; --rule:rgba(0,0,0,.10);
   --font-ja:"Yu Gothic","遊ゴシック体","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;
   --font-en:"Inter","Helvetica Neue",Arial,sans-serif;
-  --font-serif:"Noto Serif JP","Hiragino Mincho ProN",serif;
   --pad-x:clamp(20px,5vw,80px);
-  --max-w:1200px; --read-w:760px;
+  --max-w:1200px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -37,54 +41,47 @@ a{color:inherit;text-decoration:none}
 img{max-width:100%;height:auto;display:block}
 
 /* ---------- header (HP共通) ---------- */
-.site-header{position:fixed;inset:0 0 auto 0;height:96px;background:#fff;z-index:100;border-bottom:1px solid var(--rule)}
+.site-header{position:sticky;top:0;height:96px;background:#fff;z-index:100;border-bottom:1px solid var(--rule)}
 .site-header .in{max-width:var(--max-w);height:100%;margin:0 auto;padding:0 var(--pad-x);display:flex;align-items:center;justify-content:space-between;gap:24px}
 .site-header .logo img{height:84px;width:auto}
 .gnav{display:flex;align-items:center;gap:32px;font-weight:700;font-size:15px}
 .gnav a.lk:hover{color:var(--navy)}
-.pill{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14px;transition:.3s}
-.pill.or{background:var(--orange-grad);color:#fff}
-.pill.or:hover{background:var(--orange-h)}
-.pill.nv{border:1.5px solid var(--navy);color:var(--navy)}
-.pill.nv:hover{background:var(--navy);color:#fff}
+.gnav a.lk.on{color:var(--navy);position:relative}
+.gnav a.lk.on::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:3px;background:var(--orange);transform:skewX(-20deg)}
+.pill{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14px;position:relative;overflow:hidden;isolation:isolate;transition:background .35s cubic-bezier(.22,1,.36,1),transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s cubic-bezier(.22,1,.36,1)}.pill::before{content:'';position:absolute;top:0;left:-120%;width:100%;height:100%;background:linear-gradient(120deg,transparent 0%,rgba(255,255,255,.32) 50%,transparent 100%);transition:left .7s cubic-bezier(.22,1,.36,1);pointer-events:none;z-index:-1}.pill:hover::before{left:120%}.pill:active{transform:translateY(3px);box-shadow:none}@media (prefers-reduced-motion:reduce){.pill,.pill::before{transition:none}.pill:hover,.pill:active{transform:none}}
+.pill.or{background:var(--orange-grad);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 8px 24px rgba(255,87,34,.32),0 2px 6px rgba(255,87,34,.18)}
+.pill.or:hover{background:linear-gradient(180deg,#E64A1A 0%,#C53D14 100%);transform:translateY(2px);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 2px 8px rgba(255,87,34,.22),0 1px 2px rgba(255,87,34,.14)}
+.pill.nv{background:linear-gradient(180deg,#1C4792 0%,#07348B 50%,#052A70 100%);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 8px 24px rgba(7,52,139,.32),0 2px 6px rgba(7,52,139,.18)}
+.pill.nv:hover{background:linear-gradient(180deg,#052A70 0%,#041F55 100%);transform:translateY(2px);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 2px 8px rgba(7,52,139,.22),0 1px 2px rgba(7,52,139,.14)}
 @media (max-width:960px){.gnav .lk,.gnav .pill.nv{display:none}.gnav .pill.or{padding:10px 16px;font-size:13px}.site-header{height:72px}.site-header .logo img{height:60px}}
-
-main{padding-top:96px}
-@media (max-width:960px){main{padding-top:72px}}
 
 /* ---------- breadcrumb ---------- */
 .crumb{max-width:var(--max-w);margin:0 auto;padding:20px var(--pad-x) 0;font-size:12px;color:var(--ink-light)}
 .crumb a:hover{color:var(--navy)}
 .crumb span{margin:0 8px}
 
-/* ---------- article ---------- */
-.article{max-width:var(--read-w);margin:0 auto;padding:48px var(--pad-x) 40px;box-sizing:content-box}
-.lead{font-size:17px;line-height:2;font-weight:500;padding-bottom:40px;border-bottom:1px solid var(--rule)}
-.sec{padding-top:64px}
-.sec-no{font-family:var(--font-en);font-weight:800;font-size:13px;letter-spacing:.14em;color:var(--orange)}
-.sec h2{position:relative;font-weight:900;font-size:clamp(22px,2.6vw,30px);line-height:1.5;margin:8px 0 28px;padding-left:22px}
-.sec h2::before{content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:6px;background:var(--navy);transform:skewX(-14deg)}
-.sec p{margin-bottom:1.3em;font-size:16px}
-.q{display:flex;gap:12px;font-weight:700;color:var(--navy);margin:36px 0 18px;font-size:16px}
-.q::before{content:"Q";font-family:var(--font-en);font-weight:800;font-size:15px;color:#fff;background:var(--navy);width:28px;height:28px;flex:none;display:grid;place-items:center;transform:translateY(-1px)}
-.ans p{padding-left:40px;position:relative}
-.ans p:first-child::before{content:"岡様";position:absolute;left:0;top:.35em;font-size:11px;font-weight:700;color:var(--ink-light);letter-spacing:.04em}
-.pull{margin:44px 0;padding:28px 0 28px 0;border-top:2px solid var(--navy);border-bottom:1px solid var(--rule);font-family:var(--font-serif);font-weight:900;font-size:clamp(20px,2.4vw,26px);line-height:1.7;color:var(--navy)}
-.pull small{display:block;margin-top:10px;font-family:var(--font-ja);font-size:13px;font-weight:500;color:var(--ink-light)}
-.rinen{list-style:none;margin:8px 0 28px;border-left:3px solid var(--orange);padding:6px 0 6px 22px}
-.rinen li{font-weight:700;font-size:16px;padding:6px 0}
-.rinen li span{font-family:var(--font-en);color:var(--orange);font-weight:800;margin-right:12px}
-.data{margin:32px 0 8px;background:var(--offwhite);padding:26px 28px;position:relative}
-.data .lb{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--navy);padding:4px 12px;margin-bottom:14px}
-.data .row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;text-align:center;margin-top:8px}
-.data .from{font-size:15px;color:var(--ink-mid);font-weight:700}
-.data .to{font-size:22px;color:var(--navy);font-weight:900;font-family:var(--font-en)}
-.data .to small,.data .from small{font-family:var(--font-ja);font-size:13px;font-weight:700}
-.data .arr{color:var(--orange);font-size:22px;font-weight:900}
-.data .note{font-size:12px;color:var(--ink-light);margin-top:14px}
+/* ---------- page hero ---------- */
+.phero{position:relative;overflow:hidden;background:var(--offwhite)}
+.phero::before{content:"";position:absolute;right:-10%;top:0;bottom:0;width:46%;background:var(--navy);clip-path:polygon(28% 0,100% 0,100% 100%,0 100%)}
+.phero .in{position:relative;max-width:var(--max-w);margin:0 auto;padding:40px var(--pad-x) 64px}
+.eyebrow{font-family:var(--font-en);font-weight:800;font-size:13px;letter-spacing:.18em;color:var(--orange);display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--orange)}
+.phero h1{font-weight:900;font-size:clamp(34px,4.6vw,56px);line-height:1.25;letter-spacing:.02em}
+.phero p{margin-top:20px;max-width:34em;font-size:16px;color:var(--ink-mid);font-weight:500}
+@media (max-width:860px){
+  .phero::before{width:100%;right:0;top:auto;height:38%;clip-path:polygon(0 40%,100% 0,100% 100%,0 100%)}
+  .phero .in{padding:28px var(--pad-x) 110px}
+  }
+
+/* ---------- 共通：見出し ---------- */
+.wrap{max-width:var(--max-w);margin:0 auto;padding:0 var(--pad-x)}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin:72px 0 24px}
+.sec-head .en{font-family:var(--font-en);font-weight:800;font-size:13px;letter-spacing:.14em;color:var(--orange)}
+.sec-head h2{position:relative;font-weight:900;font-size:clamp(20px,2.2vw,26px);padding-left:20px}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.22em;bottom:.22em;width:6px;background:var(--navy);transform:skewX(-14deg)}
 
 /* ---------- CTA ---------- */
-.cta{position:relative;background:var(--offwhite);overflow:hidden;margin-top:72px}
+.cta{position:relative;background:var(--offwhite);overflow:hidden;margin-top:88px}
 .cta::before{content:"";position:absolute;right:-6%;top:0;bottom:0;width:36%;background:var(--orange);clip-path:polygon(40% 0,100% 0,100% 100%,0 100%);opacity:.95}
 .cta .in{position:relative;max-width:var(--max-w);margin:0 auto;padding:80px var(--pad-x);display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
 .cta h2{font-weight:900;font-size:clamp(22px,2.8vw,34px);line-height:1.5}
@@ -92,75 +89,17 @@ main{padding-top:96px}
 .cta p{margin-top:16px;color:var(--ink-mid);font-size:15px}
 .cta .btns{display:flex;flex-direction:column;gap:14px}
 .cta .pill{justify-content:center;padding:20px 32px;font-size:16px}
-.cta .pill.nv{background:#fff}
+
 @media (max-width:860px){.cta::before{width:100%;right:0;top:auto;height:30%;clip-path:polygon(0 40%,100% 0,100% 100%,0 100%)}.cta .in{grid-template-columns:1fr;padding:64px var(--pad-x) 120px}}
 
 /* ---------- footer (HP共通) ---------- */
-footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 48px}
+footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 48px}
 .ft-top{max-width:var(--max-w);margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.18)}
 .ft-top img{width:260px}
 .ft-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 32px;font-size:14px;font-weight:500}
 .ft-nav a:hover{opacity:.7}
 .copy{text-align:center;font-family:var(--font-en);font-size:12px;opacity:.7;margin-top:32px}
 @media (max-width:600px){.ft-top img{width:200px}}
-
-/* ---------- コラム記事 ---------- */
-.ahero{position:relative;overflow:hidden;background:var(--offwhite)}
-.ahero::before{content:"";position:absolute;right:-10%;top:0;bottom:0;width:30%;background:var(--navy);clip-path:polygon(40% 0,100% 0,100% 100%,0 100%)}
-.ahero .in{position:relative;max-width:var(--read-w);margin:0 auto;padding:40px var(--pad-x) 56px;box-sizing:content-box}
-.eyebrow{font-family:var(--font-en);font-weight:800;font-size:13px;letter-spacing:.18em;color:var(--orange);display:flex;align-items:center;gap:12px;margin-bottom:18px}
-.eyebrow::before{content:"";width:28px;height:2px;background:var(--orange)}
-.ahero h1{font-weight:900;font-size:clamp(26px,3.4vw,40px);line-height:1.5;letter-spacing:.01em;max-width:19em;word-break:auto-phrase}
-.sec h2{word-break:auto-phrase}
-.ameta{margin-top:24px;display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;color:var(--ink-mid);font-weight:500}
-.ameta time{font-family:var(--font-en);font-weight:700;color:var(--navy)}
-@media (max-width:860px){.ahero::before{width:24%;right:-8%}}
-@media (max-width:600px){.ahero::before{width:14%;right:-6%}.ahero .in{padding-right:calc(var(--pad-x) + 8%)}.ameta{flex-direction:column;gap:2px}}
-.answer{border:2px solid var(--navy);padding:26px 28px 24px;position:relative;margin-top:8px}
-.answer .lb{position:absolute;top:-13px;left:20px;background:var(--navy);color:#fff;font-size:12px;font-weight:700;padding:3px 12px}
-.answer p{font-size:17px;font-weight:700;line-height:1.9}
-.loop{list-style:none;margin:28px 0 32px;counter-reset:lp;display:grid;gap:10px}
-.loop li{counter-increment:lp;position:relative;background:var(--offwhite);padding:14px 18px 14px 56px;font-weight:700;font-size:15px}
-.loop li::before{content:counter(lp);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:26px;height:26px;display:grid;place-items:center;background:var(--navy);color:#fff;font-family:var(--font-en);font-size:13px;font-weight:800}
-.loop li:not(:last-child)::after{content:"↓";position:absolute;left:24px;bottom:-15px;color:var(--orange);font-weight:900;font-size:13px;z-index:1}
-.split{margin:28px 0 32px;border-top:2px solid var(--navy)}
-.split .row{display:grid;grid-template-columns:8.5em 13em 1fr;border-bottom:1px solid var(--rule)}
-.split .row span{padding:16px 14px;font-size:15px;line-height:1.7}
-.split .hd span{font-size:12px;font-weight:700;color:var(--ink-light);padding:10px 14px}
-.split .st{font-weight:900;color:var(--navy)}
-.split .st small{display:block;font-size:12px;font-weight:700}
-.split .who{font-weight:700}
-.split .me{background:#FFF3EE}
-.split .me .who{color:var(--orange-h)}
-@media (max-width:600px){.split .hd{display:none}.split .row{grid-template-columns:1fr;padding:12px 0}.split .row span{padding:2px 14px}.split .st small{display:inline;margin-left:4px}}
-.tonote a{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--navy)}
-.tonote a::after{content:"↗";font-family:var(--font-en)}
-.tonote a:hover{text-decoration:underline;text-underline-offset:4px}
-.author{margin-top:72px;display:flex;gap:24px;align-items:flex-start;border-top:2px solid var(--navy);padding-top:28px}
-.author img{width:96px;height:96px;object-fit:cover;border-radius:50%;flex:none}
-.author .lb{font-size:12px;font-weight:700;color:var(--orange)}
-.author .nm{font-weight:900;font-size:18px;margin-top:2px}
-.author .nm small{font-size:13px;font-weight:500;color:var(--ink-mid);margin-left:12px}
-.author .bio{margin-top:8px;font-size:14px;color:var(--ink-mid);line-height:1.9}
-@media (max-width:600px){.author{flex-direction:column;gap:16px}.author .nm small{display:block;margin-left:0}}
-.back{margin-top:48px}
-.back a{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:var(--navy)}
-.back a::before{content:"←";font-family:var(--font-en)}
-.back a:hover{text-decoration:underline;text-underline-offset:4px}
-
-.faq{margin-top:8px}
-.faq .qa{border-top:1px solid var(--rule);padding:22px 0 6px}
-.faq .qa:last-child{border-bottom:1px solid var(--rule)}
-.faq h3{position:relative;font-weight:900;font-size:17px;line-height:1.7;padding-left:2em;margin-bottom:10px}
-.faq h3::before{content:"Q.";position:absolute;left:0;color:var(--navy);font-family:var(--font-en);font-weight:800}
-.faq .qa p{position:relative;padding-left:2em;font-size:16px}
-.faq .qa p::before{content:"A.";position:absolute;left:0;color:var(--orange);font-family:var(--font-en);font-weight:800}
-.related ul{list-style:none;display:grid;gap:10px}
-.related a{display:flex;align-items:center;gap:14px;background:var(--offwhite);padding:16px 18px;font-weight:700;font-size:15px;line-height:1.6}
-.related a:hover{color:var(--navy)}
-.related a::after{content:"→";margin-left:auto;color:var(--orange);font-family:var(--font-en);font-weight:800}
-.related .k{flex:none;font-size:12px;font-weight:700;color:#fff;background:var(--navy);padding:2px 10px}
-@media (max-width:600px){.related a{flex-wrap:wrap;gap:6px 10px}}
 
 /* ---------- header nav（5項目） ---------- */
 .gnav a{white-space:nowrap}
@@ -173,8 +112,13 @@ footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad
   .gnav-sp a{padding:11px 0;flex:none}
   .gnav-sp a.on{color:var(--navy);box-shadow:inset 0 -3px 0 var(--orange)}
 }
-
-/* ---------- 営業の属人化診断 ---------- */
+:root{--read-w:820px}
+.ahero{position:relative;overflow:hidden;background:var(--offwhite)}
+.ahero::before{content:"";position:absolute;right:-10%;top:0;bottom:0;width:30%;background:var(--navy);clip-path:polygon(40% 0,100% 0,100% 100%,0 100%)}
+.ahero .in{position:relative;max-width:var(--read-w);margin:0 auto;padding:40px var(--pad-x) 56px;box-sizing:content-box}
+.ahero h1{font-weight:900;font-size:clamp(26px,3.4vw,40px);line-height:1.5;letter-spacing:.01em;max-width:19em;word-break:auto-phrase}
+@media (max-width:860px){.ahero::before{width:24%;right:-8%}}
+@media (max-width:600px){.ahero::before{width:14%;right:-6%}.ahero .in{padding-right:calc(var(--pad-x) + 8%)}.ameta{flex-direction:column;gap:2px}}
 .dg{max-width:var(--read-w);margin:0 auto;padding:40px var(--pad-x) 24px;box-sizing:content-box}
 .dg-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:18px 40px;border:none;border-radius:999px;background:var(--orange-grad);color:#fff;font-family:var(--font-ja);font-weight:700;font-size:17px;cursor:pointer;transition:.3s}
 .dg-btn:hover{background:var(--orange-h)}
@@ -248,6 +192,7 @@ footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad
 
 /* ---- ヒーロー（ロゴ風の題字） ---- */
 .ahero.dg-hero .in{max-width:1080px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:center;padding:44px var(--pad-x) 64px}
+@media (min-width:861px){.ahero.dg-hero::before{width:12%;right:-6%}}
 .dg-hero .eyebrow{margin-bottom:14px}
 .dg-logo{max-width:none;margin:0;line-height:1;font-size:inherit;letter-spacing:0}
 .dg-logo .pre{display:inline-block;position:relative;color:#fff;font-weight:900;font-size:clamp(17px,1.9vw,22px);padding:7px 16px 8px;margin-bottom:12px;z-index:0}
@@ -295,39 +240,9 @@ footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad
 .dg-pt .bd.col{display:block}
 .dg-pt h3{font-weight:900;font-size:clamp(22px,2.8vw,30px);color:var(--navy);line-height:1.35;margin-bottom:10px}
 .dg-pt p{font-size:15px;line-height:1.85;margin:0}
-.dg-pt .vs{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;font-weight:900;color:var(--navy);text-align:center;min-width:170px}
-.dg-pt .vs i{position:relative;width:4px;height:64px;background:var(--navy)}
-.dg-pt .vs i::before,.dg-pt .vs i::after{content:"";position:absolute;left:50%;margin-left:-8px;border:8px solid transparent}
-.dg-pt .vs i::before{top:-12px;border-bottom:10px solid var(--navy);border-top:0}
-.dg-pt .vs i::after{bottom:-12px;border-top:10px solid var(--navy);border-bottom:0}
-.dg-pt .vs span:first-child{margin-bottom:6px}.dg-pt .vs span:last-child{margin-top:6px}
-.dg-pt .eqn{display:grid;grid-template-columns:1fr auto 1fr auto .7fr;align-items:stretch;gap:10px;margin:6px 0 14px}
-.dg-pt .eqn .c{border:2px solid var(--navy);padding:12px 10px;text-align:center;display:flex;flex-direction:column;justify-content:center}
-.dg-pt .eqn .c b{font-weight:900;font-size:17px;color:var(--navy)}
-.dg-pt .eqn .c small{font-size:12px;color:var(--ink-mid);line-height:1.5;margin-top:4px}
-.dg-pt .eqn .c.res{background:var(--orange);border-color:var(--orange)}
-.dg-pt .eqn .c.res b{color:#fff;font-size:20px}
-.dg-pt .eqn i{font-style:normal;font-weight:900;font-size:24px;color:var(--navy);align-self:center}
 @media (max-width:600px){
   .dg-pt .bd{grid-template-columns:1fr;gap:16px;padding:18px 16px}
-  .dg-pt .vs{flex-direction:row;min-width:0;justify-content:center;gap:10px;font-size:12px}
-  .dg-pt .vs span:first-child,.dg-pt .vs span:last-child{margin:0}
-  .dg-pt .vs{flex-direction:column}
-  .dg-pt .vs i{height:40px}
-  .dg-pt .eqn{grid-template-columns:1fr auto 1fr;row-gap:8px}
-  .dg-pt .eqn i:nth-of-type(2){grid-column:1 / -1;justify-self:center;line-height:1}
-  .dg-pt .eqn .c.res{grid-column:1 / -1;padding:8px}
 }
-.dg-quad{margin:6px 0 8px}
-.dg-quad .yl{text-align:center;font-weight:900;font-size:14px;color:var(--navy);padding:6px 0}
-.dg-quad .cells{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--navy);border:3px solid var(--navy)}
-.dg-quad .cell{background:#fff;padding:14px 14px 16px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.dg-quad .cell .il{width:100%;max-width:220px}
-.dg-quad .cell .il svg{width:100%;height:auto;display:block}
-.dg-quad .cell b{font-weight:900;font-size:17px;color:var(--navy);margin-top:6px;line-height:1.4}
-.dg-quad .cell span{font-size:13px;color:var(--ink-mid);line-height:1.6;margin-top:4px}
-.dg-quad .xl{display:flex;justify-content:space-between;gap:10px;font-weight:900;font-size:14px;color:var(--navy);padding-top:8px}
-@media (max-width:600px){.dg-quad .cell{padding:10px 6px 12px}.dg-quad .cell b{font-size:14px}.dg-quad .cell span{font-size:11px}.dg-quad .xl,.dg-quad .yl{font-size:12px}}
 .dg-startbox{text-align:center;margin:44px 0 8px;padding:32px 16px 28px;background:var(--offwhite)}
 .dg-startbox .ask{font-weight:900;font-size:clamp(20px,2.4vw,26px);color:var(--navy);margin-bottom:20px}
 .dg-note{font-size:13px;color:var(--ink-light);margin-top:18px;line-height:1.8}
@@ -349,10 +264,6 @@ footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad
 @media (max-width:700px){.dg-rhead .bx{grid-template-columns:1fr}.dg-rhead .tx{padding:20px 18px}.dg-rhead .il{padding:14px 40px 0}}
 
 /* ---- 図 ---- */
-.dg-map svg{width:100%;height:auto;display:block;margin:0 auto}
-.dg-map svg.pc{max-width:640px}
-.dg-map svg.sp{display:none;max-width:480px}
-@media (max-width:600px){.dg-map svg.pc{display:none}.dg-map svg.sp{display:block}}
 
 /* ---- 点数の内訳 ---- */
 .dg-axis{border:2px solid var(--navy);margin-bottom:14px}
@@ -388,6 +299,69 @@ footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad
   .dg-axis .op{padding-left:0;text-align:center}
   .dg-axis .res{padding:8px 14px 14px}
 }
+.dg-btn:hover{background:linear-gradient(180deg,#E64A1A 0%,#D9410F 100%);transform:translateY(2px)}
+.dg-btn:disabled{transform:none}
+.dg [hidden]{display:none!important}
+/* はじめの3項目・申込時の3項目 */
+.dg-pre{margin-bottom:26px;border:0;padding:0;min-width:0}
+.dg-pre legend{font-weight:900;font-size:17px;line-height:1.6;margin-bottom:10px;padding:0}
+.dg-pre .req,.dg-pre .opt{margin-left:8px}
+.dg-chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.dg-chips.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dg-chips.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.dg-chips input{position:absolute;opacity:0;width:1px;height:1px}
+.dg-chips span.w{position:relative;display:block}
+.dg-chips label{display:flex;align-items:center;justify-content:center;text-align:center;height:100%;min-height:54px;padding:8px 6px;border:2px solid #C9CFDD;background:#fff;font-weight:700;font-size:15px;line-height:1.45;cursor:pointer;transition:.15s;word-break:auto-phrase}
+.dg-chips label:hover{border-color:var(--navy)}
+.dg-chips input:checked+label{background:var(--navy);border-color:var(--navy);color:#fff}
+.dg-chips input:focus-visible+label{outline:3px solid #FF8A65;outline-offset:2px}
+.dg-form .dg-pre{margin-bottom:20px}
+.dg-form .dg-pre legend{font-size:14px;font-weight:700;margin-bottom:8px}
+.dg-form .dg-chips label{min-height:46px;font-size:13.5px}
+.dg-form .sep{font-weight:900;color:var(--navy);font-size:15px;margin:26px 0 14px;padding-top:20px;border-top:1px solid var(--rule)}
+@media (max-width:700px){.dg-chips{grid-template-columns:repeat(2,minmax(0,1fr))}.dg-chips.c3,.dg-chips.c5{grid-template-columns:1fr}.dg-chips.c3 label,.dg-chips.c5 label{min-height:48px}.dg-form .dg-chips.c5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dg-q .na{margin-top:10px;font-size:14px}
+.dg-q .na label{cursor:pointer;color:var(--ink-mid)}
+.dg-q .na input{margin-right:6px;vertical-align:-1px}
+/* 3つの段階 */
+.dg-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end;margin-bottom:18px}
+.dg-stages .cell{border:2px solid var(--navy);background:#fff}
+.dg-stages .cell .no{background:var(--navy);color:#fff;font-weight:900;font-size:14px;padding:6px 14px}
+.dg-stages .cell .il{padding:14px 18px 0;background:var(--offwhite)}
+.dg-stages .cell .il svg{display:block;width:100%;height:auto}
+.dg-stages .cell b{display:block;font-weight:900;color:var(--navy);font-size:16px;line-height:1.5;padding:12px 14px 14px;word-break:auto-phrase}
+.dg-stages .cell:nth-child(1) b{min-height:4.6em}.dg-stages .cell:nth-child(2) b{min-height:6.1em}.dg-stages .cell:nth-child(3) b{min-height:7.6em}
+@media (max-width:700px){.dg-stages{grid-template-columns:1fr}.dg-stages .cell{display:grid;grid-template-columns:120px 1fr;grid-template-rows:auto 1fr}.dg-stages .cell .no{grid-column:1/3}.dg-stages .cell .il{padding:8px 8px 0}.dg-stages .cell b{min-height:0!important;align-self:center}}
+/* 結果 */
+.dg-stair{border:2px solid var(--navy);border-top:0;padding:26px 22px 14px;background:#fff}
+.dg-stair svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.dg-dest{border:2px solid var(--navy);padding:22px 24px 8px}
+.dg-dest .gl{font-size:14px;font-weight:700;color:var(--ink-mid);margin-bottom:4px}
+.dg-dest .gl b{color:var(--orange-h);font-weight:900}
+.dg-dest h4{font-weight:900;font-size:clamp(19px,2.4vw,23px);line-height:1.5;color:var(--navy);margin-bottom:10px;word-break:auto-phrase}
+.dg-dest .sz{background:var(--offwhite);padding:14px 16px;font-size:15px}
+.dg-score{padding:18px 20px 6px;border:2px solid var(--navy)}
+.dg-score .g{display:grid;grid-template-columns:8em minmax(0,1fr) 5.4em;gap:4px 16px;align-items:center;padding:12px 0 14px;border-top:1px solid var(--rule)}
+.dg-score .g:first-of-type{border-top:0;padding-top:26px}
+.dg-score .lbl{font-weight:900;font-size:15px}
+.dg-score .tr{position:relative;height:16px;background:#E6E8EE}
+.dg-score .tr i{display:block;height:100%;background:var(--navy)}
+.dg-score .tr em{position:absolute;top:-5px;bottom:-5px;left:70%;width:2px;margin-left:-1px;background:var(--orange)}
+.dg-score .tr em span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-style:normal;font-size:11px;font-weight:700;color:var(--orange-h);white-space:nowrap;margin-bottom:2px}
+.dg-score .val{text-align:right;font-size:13px;font-weight:700;white-space:nowrap}
+.dg-score .val b{font-family:var(--font-en);font-size:30px;font-weight:800;color:var(--navy);line-height:1;margin-right:2px}
+.dg-score .to{grid-column:2/4;font-size:13.5px;color:var(--ink-mid)}
+.dg-score .rm{font-size:13.5px;line-height:1.8;color:var(--ink-mid);padding-bottom:10px;margin:0}
+@media (max-width:600px){.dg-score{padding:14px 14px 4px}.dg-score .g{grid-template-columns:minmax(0,1fr) auto}.dg-score .tr{grid-column:1/3;grid-row:2;margin-top:14px}.dg-score .to{grid-column:1/3}.dg-stair{padding:18px 8px 10px}.dg-dest{padding:18px 16px 4px}}
+.dg-done .bk{background:var(--offwhite);padding:20px;margin-top:18px}
+.dg-done .bk b{display:block;color:var(--navy);font-weight:900;font-size:18px;margin-bottom:6px}
+.dg-done .bk .dg-btn{margin-top:14px;text-decoration:none}
+.dg-done:focus{outline:none}
+.dg-done .bk a.dg-btn{color:#fff}
+.dg-rhead .pre span{display:inline-block;margin-left:.3em;padding:1px 12px;background:var(--orange);color:#fff;font-weight:900;font-size:17px}
+@media (max-width:600px){.dg-score .tr{margin-top:24px}.dg-score .g:first-of-type{padding-top:12px}}
+
+@media(max-width:640px){.dg-done .bk a.dg-btn{padding-left:16px;padding-right:16px;font-size:15px;white-space:nowrap}}
 </style>
 <!-- Google tag (gtag.js) - GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0R27R7TYYP"></script>
@@ -425,12 +399,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebPage", "name": "営業の属人化診断", "description": "15の質問に答えると、営業が社長やエースにどれだけ集中しているかと、「戦略の精度×実行の度合い」の今の状態がわかります。結果はその場で表示され、お名前やメールアドレスは不要です。", "url": "https://nobishiro-group.com/diagnosis.html", "inLanguage": "ja", "publisher": {"@type": "Organization", "@id": "https://nobishiro-group.com/#organization", "name": "株式会社ノビシロ", "url": "https://nobishiro-group.com/"}}
-</script>
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://nobishiro-group.com/"}, {"@type": "ListItem", "position": 2, "name": "営業の属人化診断", "item": "https://nobishiro-group.com/diagnosis.html"}]}
-</script>
 </head>
 <body>
 
@@ -449,195 +417,114 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </div>
 </header>
 <nav class="gnav-sp" aria-label="メニュー"><a href="index.html#solution-cta">サービス</a><a href="cases.html">導入事例</a><a href="column.html">コラム</a><a href="news.html">お知らせ</a><a href="company.html">会社概要</a></nav>
-
 <main>
-  <nav class="crumb" aria-label="パンくず"><a href="index.html">ホーム</a><span>&gt;</span>営業の属人化診断</nav>
+<div class="crumb"><a href="index.html">ホーム</a><span>/</span>営業の属人化診断</div>
+<section class="ahero dg-hero">
+<div class="in">
+<div class="tx">
+<div class="eyebrow">DIAGNOSIS</div>
+<h1 class="dg-logo"><span class="pre"><span>営業の</span></span><span class="main"><b>属人化</b>診断</span></h1>
+<p class="dg-logo-en">SALES DEPENDENCY CHECK</p>
+<p class="dg-hcatch">うちの営業、社長とエース頼みになっていないか。<br>15の質問で、営業の今の段階と、先に越える壁が分かります。</p>
+<ul class="dg-stamps"><li class="or">無料</li><li>15問・約3分</li><li>登録不要</li></ul>
+<button type="button" class="dg-go" id="dg-hero-start"><span class="bi"><span class="en">START</span><span class="jp">診断を始める</span><span class="ar" aria-hidden="true">→</span></span></button>
+</div>
+<div class="vis" id="dg-hero-vis" aria-hidden="true"></div>
+</div>
+</section>
 
-  <section class="ahero dg-hero">
-    <div class="in">
-      <div class="tx">
-        <div class="eyebrow">DIAGNOSIS</div>
-        <h1 class="dg-logo"><span class="pre"><span>営業の</span></span><span class="main"><b>属人化</b>診断</span></h1>
-        <p class="dg-logo-en">SALES DEPENDENCY CHECK</p>
-        <p class="dg-hcatch">うちの営業、社長とエース頼みになっていないか。<br>15の質問で、営業の現在地と伸びしろが分かります。</p>
-        <ul class="dg-stamps"><li class="or">無料</li><li>全15問・約3分</li><li>登録不要</li></ul>
-        <button type="button" class="dg-go" id="dg-hero-start"><span class="bi"><span class="en">START</span><span class="jp">診断を始める</span><span class="ar" aria-hidden="true">→</span></span></button>
-      </div>
-      <div class="vis" id="dg-hero-vis" aria-hidden="true"></div>
-    </div>
-  </section>
+<div class="dg" id="dg">
+<section class="dg-intro" id="dg-intro">
+<h2 class="dg-h"><span class="en">3 STAGES</span>営業には、3つの段階があります</h2>
+<p class="dg-lead">15の質問に答えると、貴社の営業が<b>今どの段階にいるか</b>が分かります。どの段階が良い、悪いというものではありません。少人数の会社なら、段階1が自然な状態です。</p>
+<div class="dg-stages" id="dg-stages"></div>
+<p class="dg-lead">必要な段階は、<b>3年後の目標</b>によって変わります。会社を大きくしたいのか、社長が現場を離れたいのか、今の規模で利益を残したいのか。目標に合わせて、先に越える壁と最初の一歩をお伝えします。</p>
 
-  <div class="dg" id="dg">
-    <section class="dg-intro" id="dg-intro">
-      <h2 class="dg-h"><span class="en">WHAT YOU GET</span>この診断で分かること</h2>
-      <p class="dg-lead">15の質問に答えると、自社の営業が今どの状態にあるかを<b>2つの軸</b>で示し、<b>4つのタイプ</b>のどれに近いかが分かります。</p>
+<h2 class="dg-h"><span class="en">WHAT YOU GET</span>この診断で分かること</h2>
+<div class="dg-pt"><div class="hd"><span class="no">POINT<b>1</b></span><span class="ax">今の段階</span></div><div class="bd col"><h3>営業が今、どの段階にいるか</h3><p>属人化の少なさ、戦略の精度、実行の度合いの3つを、100点満点の自己診断の点数で表示します。</p></div></div>
+<div class="dg-pt"><div class="hd"><span class="no">POINT<b>2</b></span><span class="ax">先に越える壁</span></div><div class="bd col"><h3>目標に向けて、どの壁から越えるか</h3><p>3年後の目標と営業の人数をもとに、先に取り組むことの順番をお伝えします。</p></div></div>
+<div class="dg-pt"><div class="hd"><span class="no">POINT<b>3</b></span><span class="ax">最初の一歩</span></div><div class="bd col"><h3>明日から何を始めるか</h3><p>自社だけで始められる最初の一歩を、1つに絞ってお伝えします。</p></div></div>
 
-      <div class="dg-pt">
-        <div class="hd"><span class="no">POINT<b>1</b></span><span class="ax">縦軸</span></div>
-        <div class="bd">
-          <div>
-            <h3>営業の属人化</h3>
-            <p>売上や大事な判断が、社長・エースに集中しているか。それとも全員が一定の水準で売れるか。</p>
-          </div>
-          <div class="vs" aria-hidden="true"><span>全員が一定の水準で売れる</span><i></i><span>社長・エースに集中</span></div>
-        </div>
-      </div>
+<div class="dg-startbox">
+<p class="ask">あなたの会社は、どの段階？</p>
+<button type="button" class="dg-go" id="dg-start"><span class="bi"><span class="en">START</span><span class="jp">診断を始める</span><span class="ar" aria-hidden="true">→</span></span></button>
+<p class="dg-note">はじめに会社のことを3つ伺い、その後に15問です。約3分で終わります。<br>結果はその場で表示され、お名前やメールアドレスは不要です。</p>
+</div>
+</section>
 
-      <div class="dg-pt">
-        <div class="hd"><span class="no">POINT<b>2</b></span><span class="ax">横軸</span></div>
-        <div class="bd col">
-          <h3>戦略の精度 × 実行の度合い</h3>
-          <div class="eqn">
-            <div class="c"><b>戦略の精度</b><small>やることを正しく決めているか</small></div>
-            <i>×</i>
-            <div class="c"><b>実行の度合い</b><small>決めたことをやり切っているか</small></div>
-            <i>＝</i>
-            <div class="c res"><b>成果</b></div>
-          </div>
-          <p>掛け算なので、どちらかが低いと成果は伸びません。</p>
-        </div>
-      </div>
+<section id="dg-quiz" hidden>
+<div class="dg-prog" aria-live="polite">
+<div class="bar"><i id="dg-bar"></i></div>
+<div class="txt"><span id="dg-pct"></span><span id="dg-rem"></span></div>
+</div>
+<div id="dg-page"></div>
+<div class="dg-nav">
+<button type="button" class="back" id="dg-back">← 前へ</button>
+<button type="button" class="dg-btn" id="dg-next" disabled>次へ →</button>
+</div>
+</section>
 
-      <h2 class="dg-h"><span class="en">4 TYPES</span>結果は4つのタイプで表示</h2>
-      <div class="dg-quad">
-        <div class="yl">↑ 全員が一定の水準で売れる</div>
-        <div class="cells">
-          <div class="cell"><div class="il" data-scene="LU"></div><b>全員で頑張る組織</b><span>全員が動いている。ただ成果に変わりきらない</span></div>
-          <div class="cell"><div class="il" data-scene="RU"></div><b>仕組みで伸びる組織</b><span>全員が売れて、決めたことも回っている</span></div>
-          <div class="cell"><div class="il" data-scene="LD"></div><b>社長が支える組織</b><span>社長の頑張りで成り立っている</span></div>
-          <div class="cell"><div class="il" data-scene="RD"></div><b>エースが勝ち続ける組織</b><span>成果は出ている。勝ち方はエースの頭の中</span></div>
-        </div>
-        <div class="yl">↓ 社長・エースに集中</div>
-        <div class="xl"><span>← 戦略×実行が回っていない</span><span>戦略×実行が回っている →</span></div>
-      </div>
+<section class="dg-res" id="dg-result" hidden>
+<div class="dg-rhead">
+<div class="band"><span class="en">RESULT</span>診断結果</div>
+<div class="bx">
+<div class="tx"><p class="pre">貴社の営業は今、<span id="r-stage"></span></p><h2 class="type" id="r-name"></h2><p class="catch" id="r-catch"></p></div>
+<div class="il" id="r-il"></div>
+</div>
+</div>
+<div class="dg-stair" id="r-stair"></div>
+<p class="dg-block" id="r-state" style="margin-top:22px;font-size:16px"></p>
 
-      <div class="dg-startbox">
-        <p class="ask">あなたの会社は、どのタイプ？</p>
-        <button type="button" class="dg-go" id="dg-start"><span class="bi"><span class="en">START</span><span class="jp">診断を始める</span><span class="ar" aria-hidden="true">→</span></span></button>
-        <p class="dg-note">全15問・約3分。結果はその場で表示され、お名前やメールアドレスは不要です。<br>「当てはまる」から「当てはまらない」までの5段階で、今の実態に近いものを選んでください。</p>
-      </div>
-    </section>
+<div class="dg-block"><h3>目標に向けて、次に見るところ</h3>
+<div class="dg-dest"><p class="gl">3年後の目標：<b id="r-goal"></b></p><h4 id="r-dh"></h4><p id="r-dp"></p><p class="sz" id="r-size"></p></div></div>
 
-    <section id="dg-quiz" hidden>
-      <div class="dg-prog" aria-live="polite">
-        <div class="bar"><i id="dg-bar"></i></div>
-        <div class="txt"><span id="dg-pct"></span><span id="dg-rem"></span></div>
-      </div>
-      <div id="dg-page"></div>
-      <div class="dg-nav">
-        <button type="button" class="back" id="dg-back">← 前へ</button>
-        <button type="button" class="dg-btn" id="dg-next" disabled>次へ →</button>
-      </div>
-    </section>
+<div class="dg-block"><h3>自己診断の点数</h3>
+<div class="dg-score" id="r-score"></div></div>
 
-    <section class="dg-res" id="dg-result" hidden>
-      <div class="dg-rhead">
-        <div class="band"><span class="en">RESULT</span>診断結果</div>
-        <div class="bx">
-          <div class="tx">
-            <p class="pre">あなたの会社は</p>
-            <h2 class="type" id="r-type"></h2>
-            <p class="catch" id="r-catch"></p>
-            <ul class="tags" id="r-tags"></ul>
-          </div>
-          <div class="il" id="r-illust" aria-hidden="true"></div>
-        </div>
-      </div>
+<div class="dg-block" id="r-lowbox"><h3>伸びしろが大きい回答</h3>
+<ul class="dg-quotes" id="r-quotes"></ul></div>
 
-      <div class="dg-block">
-        <h3>4つのタイプの中での位置</h3>
-        <div class="dg-map" id="r-map"></div>
-      </div>
+<div class="dg-block"><h3>最初の一歩</h3>
+<p class="dg-step" id="r-step"></p></div>
+<p class="dg-foot">この診断は、ノビシロが営業の支援の中で見てきた場面をもとにした簡易版です。点数はご自身の回答から計算した目安としてご覧ください。</p>
 
-      <div class="dg-block">
-        <h3>点数の内訳（どれも100点満点）</h3>
-        <div class="dg-axis">
-          <div class="hd"><span class="tag">横軸</span><b>成果</b><small>＝ 戦略の精度 × 実行の度合い</small></div>
-          <div class="gs">
-            <div class="g" id="g-s"></div>
-            <div class="op">×</div>
-            <div class="g" id="g-j"></div>
-            <div class="op">＝</div>
-            <div class="g main" id="g-k"></div>
-          </div>
-          <p class="res" id="r-xres"></p>
-        </div>
-        <div class="dg-axis">
-          <div class="hd"><span class="tag">縦軸</span><b>属人化の少なさ</b></div>
-          <div class="gs"><div class="g main" id="g-z"></div></div>
-          <p class="res" id="r-yres"></p>
-        </div>
-        <p class="dg-scnote">横軸と縦軸は別々のものを測っているため、合計点は出していません。2つの点数の組み合わせで、図の位置とタイプが決まります。成果は戦略の精度と実行の度合いの掛け算を100点満点に直したもので、両方が100点のときに100点になります。</p>
-      </div>
+<form class="dg-form" id="dg-form" action="https://formspree.io/f/mvzlpndl" method="POST">
+<h3>結果の詳しいレポートを、メールでお送りします</h3>
+<p class="sub">A4・6ページのPDFです。今の段階で起きやすいこと、15問の回答の内訳、最初の一歩の進め方と書き込み用シート、目標が近い会社様の事例をまとめてお届けします。</p>
+<input type="hidden" name="_subject" id="f-subject" value="[ノビシロHP] 診断レポート希望">
+<input type="hidden" name="_language" value="ja">
+<input type="hidden" name="request_type" value="report">
+<input type="hidden" name="diag_type" id="f-type">
+<input type="hidden" name="score_zokujin" id="f-z">
+<input type="hidden" name="score_senryaku" id="f-s">
+<input type="hidden" name="score_jikko" id="f-j">
+<input type="hidden" name="answers" id="f-ans">
+<input type="hidden" name="source" id="f-src">
+<input type="hidden" name="submitted_at" id="f-at">
+<div class="fg"><label for="f-company">会社名<span class="req">必須</span></label><input type="text" id="f-company" name="company" autocomplete="organization" required></div>
+<div class="fg"><label for="f-name">お名前<span class="req">必須</span></label><input type="text" id="f-name" name="name" autocomplete="name" required></div>
+<div class="fg"><label for="f-email">メールアドレス<span class="req">必須</span></label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
+<p class="sep">レポートに反映するため、3つだけ教えてください</p>
+<div id="f-post"></div>
+<p class="notice">お送りいただいた情報は、レポートのお届けと、当社サービスに関する情報・関連資料のご案内に利用します。詳しくは<a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>をご覧ください。</p>
+<div class="btns"><button type="submit" class="dg-btn" id="f-btn">レポートを受け取る →</button></div>
+<p class="err" id="f-err">送信に失敗しました。お手数ですが、時間をおいて再度お試しいただくか、<a href="mailto:info@nobishiro-group.com">info@nobishiro-group.com</a> まで直接ご連絡ください。</p>
+</form>
 
-      <div class="dg-block">
-        <h3>今の状態</h3>
-        <p id="r-state"></p>
-      </div>
-      <div class="dg-block">
-        <h3>この組織の伸びしろ</h3>
-        <p id="r-nobi"></p>
-      </div>
-      <div class="dg-block">
-        <h3>最初の一歩</h3>
-        <p id="r-steplead"></p>
-        <div class="dg-step" id="r-step"></div>
-      </div>
-      <div class="dg-block" id="r-qbox">
-        <h3>気になった回答</h3>
-        <p>点数を下げている回答のうち、特に低いものです。</p>
-        <ul class="dg-quotes" id="r-quotes"></ul>
-      </div>
-      <p class="dg-foot">この診断は、ノビシロが営業の支援の中で見てきた場面をもとにした簡易版です。点数は目安としてご覧ください。</p>
+<div class="dg-done" id="dg-done" tabindex="-1">
+<h3>お申込みを受け付けました</h3>
+<p>翌営業日までに、土屋からレポートをメールでお送りします。</p>
+<div class="bk"><b>レポートと一緒に、60分の無料診断もご利用ください</b><p id="r-sixty"></p><p>オンライン対応です。売り込みはしません。</p>
+<a class="dg-btn" href="https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/" target="_blank" rel="noopener">60分の無料診断を予約する →</a></div>
+</div>
 
-      <form class="dg-form" id="dg-form" action="https://formspree.io/f/mvzlpndl" method="POST">
-        <h3>結果の詳しいレポートを、メールでお送りします</h3>
-        <p class="sub">回答の内容をもとに、タイプ別の解説と、最初の一歩の進め方をまとめてお届けします。</p>
-        <input type="hidden" name="_subject" id="f-subject" value="[ノビシロHP] 診断レポート希望">
-        <input type="hidden" name="_language" value="ja">
-        <input type="hidden" name="request_type" id="f-rtype" value="report">
-        <input type="hidden" name="diag_type" id="f-type">
-        <input type="hidden" name="score_zokujin" id="f-z">
-        <input type="hidden" name="score_senryaku" id="f-s">
-        <input type="hidden" name="score_jikko" id="f-j">
-        <input type="hidden" name="score_seika" id="f-k">
-        <input type="hidden" name="answers" id="f-ans">
-        <input type="hidden" name="source" id="f-src">
-        <input type="hidden" name="submitted_at" id="f-at">
-        <div class="fg">
-          <label for="f-name">お名前<span class="req">必須</span></label>
-          <input type="text" id="f-name" name="name" autocomplete="name" required>
-        </div>
-        <div class="fg">
-          <label for="f-email">メールアドレス<span class="req">必須</span></label>
-          <input type="email" id="f-email" name="email" autocomplete="email" required>
-        </div>
-        <div class="fg">
-          <label for="f-company">会社名<span class="opt">任意</span></label>
-          <input type="text" id="f-company" name="company" autocomplete="organization">
-        </div>
-        <p class="notice">お送りいただいた情報は、レポートのお届けと、当社サービスに関する情報・関連資料のご案内に利用します。詳しくは<a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>をご覧ください。</p>
-        <div class="btns">
-          <button type="submit" class="dg-btn" data-rtype="report">レポートを受け取る →</button>
-          <button type="submit" class="dg-btn ghost" data-rtype="report_booking">レポート＋60分の無料診断を予約 →</button>
-        </div>
-        <p class="err" id="f-err">送信に失敗しました。お手数ですが、時間をおいて再度お試しいただくか、<a href="mailto:info@nobishiro-group.com">info@nobishiro-group.com</a> まで直接ご連絡ください。</p>
-      </form>
-
-      <div class="dg-done" id="dg-done">
-        <h3>お申込みを受け付けました</h3>
-        <p>ご入力いただいたメールアドレスに、レポートをお送りします。</p>
-        <p id="dg-done-bk" hidden>続けて、60分の無料診断の予約ページに移動します。移動しない場合は<a href="https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/" target="_blank" rel="noopener">こちらから予約</a>してください。</p>
-      </div>
-
-      <div class="dg-retry"><button type="button" id="dg-retry">もう一度診断する</button></div>
-    </section>
-  </div>
-
-  <section class="cta" id="cta">
+<div class="dg-retry"><button type="button" id="dg-retry">もう一度診断する</button></div>
+</section>
+</div>
+<section class="cta" id="cta">
     <div class="in">
       <div>
-        <h2>自社の営業や組織のこと、<br><em>まずは60分の無料診断</em>で。</h2>
+        <h2>営業組織の悩みは、<br><em>まずは60分の無料診断</em>で。</h2>
         <p>貴社の組織のノビシロを一緒に整理します。オンライン対応・契約義務なし。</p>
       </div>
       <div class="btns">
@@ -647,7 +534,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     </div>
   </section>
 </main>
-
 <footer>
   <div class="ft-top">
     <a href="index.html"><img src="logo_white.png" alt="株式会社ノビシロ" width="260" height="74"></a>
@@ -689,10 +575,9 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 })();
 </script>
 <script>
-/* 営業の属人化診断。回答はこの画面の中で集計し、レポート希望のときだけ Formspree に送る */
 (function(){
-  var TIMEREX='https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/';
-  // b: z=属人化 s=戦略の精度 j=実行の度合い / r=1 は逆転項目（当てはまるほど点が下がる）
+/* 診断ページ（diagnosis.html）とレポート（report_template.html）の共通部品。設問・判定・文章・図はここだけを直す。
+   直したら build_page.py でページに、make_report.py でレポートに反映される */
   var Q={
     1:{b:'z',r:1,t:'売上の大きい取引先や大事な商談は、社長かエースが担当している'},
     2:{b:'z',r:1,t:'値引きや受注の最終判断は、社長かエースがいないと止まる'},
@@ -703,7 +588,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     7:{b:'s',t:'失注の理由を「価格」「タイミング」で終わらせず、担当者以外も読める形で記録している'},
     8:{b:'s',t:'どの顧客に、何を、どれくらいの頻度で当たるかを、会社や部署として決めている'},
     9:{b:'s',t:'成果を出している人と他のメンバーの違いを、本人への聞き取りや商談の中身から確かめたことがある'},
-    10:{b:'s',t:'見積を出す前にお客様に聞くこと（予算・時期・決め手など）が決まっている'},
+    10:{b:'s',t:'見積を出す前にお客さまに聞くこと（予算・時期・決め手など）が決まっている'},
     11:{b:'j',t:'決めたルール（例：見積を出したら○日以内に次の約束を入れる）が、号令をかけなくても3か月以上続いている'},
     12:{b:'j',t:'会議では件数だけでなく、どの案件がどの段階で止まっているかを確認している'},
     13:{b:'j',t:'止まっている案件に、担当者から相談される前に上司が気づける'},
@@ -713,34 +598,28 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   var PAGES=[[1,6,11],[3,8,12],[2,7,14],[4,10,13],[5,9,15]];
   var LB=['当てはまらない','あまり当てはまらない','どちらとも言えない','やや当てはまる','当てはまる'];
   var LBH=['当ては<wbr>まらない','あまり<wbr>当ては<wbr>まらない','どちらとも<wbr>言えない','やや<wbr>当てはまる','当てはまる'];
-  var BLK={s:'戦略の精度',j:'実行の度合い'};
-  var STEP={
-    s:'直近3か月の商談を段階ごとに数え、それぞれ何件が次の段階に進んだかを出してみる。',
-    j:'決めたルールを1つ選び、毎週同じ曜日に、守れていない案件を一覧で確かめる。号令ではなく、確認の場をつくる。'
-  };
-  var TYPES={
-    RU:{n:'仕組みで伸びる組織',
-      c:'全員の下限は上がっています。次に伸ばすのは、上限です。',
-      st:'売上や判断が特定の人に偏りすぎず、商談の進め方や数字の確認も仕組みとして回っています。',
-      nb:'ここから伸ばすのは、下限ではなく上限です。一人ひとりの持ち味を活かす余地と、重点を見直す速さに伸びしろがあります。市場や顧客が変わったときに、決めたことを決め直す速さが次の差になります。回っている組織ほど、内側からは見直す点が見えにくくなります。',
-      step:{s:'重点顧客の区分と当たり方を、半年に1回見直す場を先に決めておく。',j:'いちばん続いていないルールを1つ選び、週次会議の確認項目に入れる。'}},
-    RD:{n:'エースが勝ち続ける組織',
-      c:'成果は出ています。ただ、勝ち方が社長やエースの頭の中にあります。',
-      st:'戦略と実行は回っていて、数字も出ています。一方で、大事な商談や判断は社長・エースに集まっていて、その人が抜けると止まりやすい状態です。',
-      nb:'エースのやり方を言葉と手順にして、全員の下限を上げることです。エースが特別なことをしているとは限りません。本人も言葉にしていない「当たり前」を書き出すと、他のメンバーが真似できる部分が見えてきます。',
-      fixed:'エースの最近の受注を1件選び、初回の商談で何を聞いたかを本人に聞き取って書き出す。'},
-    LU:{n:'全員で頑張る組織',
-      c:'全員が動いています。ただ、頑張りが成果に変わりきっていません。',
-      st:'特定の人に頼りきらず、全員が営業に出ています。ただ、戦略の精度と実行の度合いの掛け算のうち、低い側が成果を小さくしています。',
-      nb:'頑張りの量は足りています。伸びしろは、掛け算の低い側にあります。低い側を上げると、同じ頑張りでも成果が変わります。'},
-    LD:{n:'社長が支える組織',
-      c:'営業が社長やエースに集中していて、数字の確認もこれからの状態です。',
-      st:'売上や大事な判断が社長・エースに集まり、戦略と実行もまだ仕組みとして回りきっていません。社長の頑張りで成り立っている状態です。',
-      nb:'4つのタイプの中で、伸びしろがいちばん大きい状態です。最初にやることは、営業の現在地を数字で見ることです。どこで止まっているかが見えると、社長が手放せる部分も見えてきます。'}
+  var BLK={z:'属人化の少なさ',s:'戦略の精度',j:'実行の度合い'};
+  // 回答の内訳で使う、設問ごとの見どころ
+  var QW={
+    1:'大口の取引先や大事な商談を、社長・エース以外も担当できているか',
+    2:'値引きや受注の判断に、社長・エースがいなくても進められる基準があるか',
+    3:'成果を出している人の聞き方が、本人以外の言葉で説明できるところまで共有されているか',
+    4:'提案書・見積・トーク例が共有され、置いてあるだけでなく使われているか',
+    5:'新人が一人立ちするまでの道筋が、同行以外の形でも決まっているか',
+    6:'商談のどの段階で止まっているかを、数字で確かめられるか',
+    7:'失注の理由が、次の商談に活かせる形で残っているか',
+    8:'誰に何を当てるかが、個人任せでなく決まっているか',
+    9:'成果の差の理由を、推測でなく本人や商談の中身から確かめたことがあるか',
+    10:'見積の前に聞くことがそろっていて、担当者で差が出にくいか',
+    11:'決めたルールが、号令なしで続いているか',
+    12:'会議で、件数だけでなく止まっている段階まで確認しているか',
+    13:'止まっている案件に、上司が相談される前に気づけるか',
+    14:'次の予定や行動の記録が、日々更新されているか',
+    15:'重点施策を数字で振り返る場が、月1回以上あるか'
   };
 
-  /* ---- 猫のイラスト（円と三角だけで描いたオリジナルの下絵） ---- */
-  var NV='#003399', OR='#FF5722';
+  // ---- 猫のイラスト ----
+  var NV='#07348B', OR='#FF5722';
   // x,y＝足元の位置、sc＝大きさ。o.up 両手を上げる / o.crown 王冠 / o.sweat 汗 / o.q はてな / o.happy 笑顔 / o.c 体の色
   function cat(x,y,sc,o){
     o=o||{}; var c=o.c||NV, w=c==='#fff', ey=w?NV:'#fff', bl=w?'#DCE3F5':'#fff';
@@ -786,23 +665,619 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     }
     return s+'</svg>';
   }
-  function heroSvg(){
-    var s='<svg viewBox="0 0 340 300" xmlns="http://www.w3.org/2000/svg" font-family="Yu Gothic,Hiragino Kaku Gothic ProN,Noto Sans JP,sans-serif">';
-    s+='<rect x="70" y="10" width="260" height="260" fill="#fff" stroke="'+NV+'" stroke-width="3"/>';
-    s+='<line x1="200" y1="10" x2="200" y2="270" stroke="'+NV+'" stroke-width="1.5"/><line x1="70" y1="140" x2="330" y2="140" stroke="'+NV+'" stroke-width="1.5"/>';
-    var L=[['全員で頑張る',80,34,'start'],['仕組みで伸びる',320,34,'end'],['社長が支える',80,258,'start'],['エースが勝ち続ける',320,258,'end']];
-    L.forEach(function(a){ s+='<text x="'+a[1]+'" y="'+a[2]+'" text-anchor="'+a[3]+'" font-size="13" font-weight="700" fill="#888">'+a[0]+'</text>'; });
-    s+='<circle class="dg-pulse" cx="200" cy="140" r="28" fill="none" stroke="'+OR+'" stroke-width="3"/>';
-    s+='<circle cx="200" cy="140" r="28" fill="'+OR+'"/><text x="200" y="152" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" font-weight="900" fill="#fff">?</text>';
-    s+=cat(40,292,1.3,{});
+  // wide=true：横軸のラベルを枠の左右の外に出す（PC用）。false：枠の中（スマホ用）
+
+  // ---- 診断の前後に選んでもらう6項目。人数の区切りは仮置き（2026-12-30） ----
+  var PRE={
+    emp:{t:'従業員数',q:'従業員は何名ですか',o:[['a','1〜9名'],['b','10〜49名'],['c','50〜99名'],['d','100名〜']]},
+    sales:{t:'営業の人数',q:'そのうち、営業をしている方は何名ですか',o:[['solo','社長のみ'],['few','1〜3名'],['mid','4〜9名'],['many','10名〜']]},
+    goal:{t:'3年後の目標',q:'3年後、いちばん近い目標はどれですか',o:[['grow','会社を大きくしたい'],['free','社長が現場を離れたい'],['keep','今の規模で利益を残したい']]}
+  };
+  var POST={
+    share:{t:'社長・エースの売上割合',q:'社長やエースの方が担当している売上の割合',o:[['a','3割以下'],['b','半分くらい'],['c','7割くらい'],['d','ほぼ全部']]},
+    stop:{t:'一番止まる場面',q:'商談がいちばん止まりやすい場面',o:[['a','アポイント'],['b','初回の面談'],['c','提案'],['d','クロージング'],['e','受注後の継続']]},
+    tried:{t:'これまでに試したこと',q:'これまでに試したこと（いくつでも）',multi:1,o:[['a','研修'],['b','営業管理ツール'],['c','コンサル'],['d','特になし']]}
+  };
+  function lab(set,key,v){
+    var o=set[key].o, vs=String(v||'').split(','), r=[];
+    for(var i=0;i<o.length;i++) if(vs.indexOf(o[i][0])>=0) r.push(o[i][1]);
+    return r.join('、');
+  }
+
+  // ---- 点数と段階 ----
+  var LINE=70;                 // 次の段階の目安。仮置き
+  var NA_OK=[9,12,13];         // 営業が社長のみのときだけ「該当なし」を選べる設問（0で記録）
+  function naOk(id,pre){ return pre.sales==='solo'&&NA_OK.indexOf(id)>=0; }
+  function adj(id,v){ return v?(Q[id].r?6-v:v):0; }          // 0＝該当なし
+  function block(a,b){
+    var s=0,n=0; for(var i=1;i<=15;i++) if(Q[i].b===b&&a[i]){ s+=adj(i,a[i]); n++; }
+    return n?Math.round((s-n)/(4*n)*100):0;
+  }
+  var NEED={grow:3,free:2,keep:1};
+  function judge(a,pre){
+    var z=block(a,'z'), s=block(a,'s'), j=block(a,'j'), solo=pre.sales==='solo';
+    var st=(solo||z<LINE)?1:(Math.min(s,j)<LINE?2:3);
+    return {z:z,s:s,j:j,stage:st,need:NEED[pre.goal],low:s<=j?'s':'j',tie:s===j,hold:[1,2].filter(function(i){ return adj(i,a[i])<=2; }),solo:solo,soloHigh:solo&&z>=LINE,reached:st>=NEED[pre.goal]};
+  }
+  function toLine(v){ return v>=LINE?'目安の'+LINE+'点に届いています':'目安の'+LINE+'点まで、あと'+(LINE-v)+'点'; }
+  function scoreNote(J,pre){
+    if(J.solo) return '営業が社長お一人の場合は、点数にかかわらず段階1としています。'+(J.soloHigh?'売り方や判断を書いて残せているものがあれば、次に入る方へ渡しやすくなります。':'');
+    if(pre.goal==='keep') return '今の規模で利益を残すことが目標なら、すべてを目安の'+LINE+'点まで上げる必要はありません。';
+    return '属人化の少なさが目安に届くと段階2、3つともそろうと段階3です。';
+  }
+  // 伸びしろが大きい回答。点数の低い順。同点なら、今の段階で先に見る区分を優先する
+  function lows(a,J){
+    var f=J.stage===1?'z':J.low, r=[];
+    for(var i=1;i<=15;i++) if(a[i]&&adj(i,a[i])<=3) r.push(i);
+    r.sort(function(x,y){ return adj(x,a[x])-adj(y,a[y])||(Q[y].b===f)-(Q[x].b===f)||x-y; });
+    return r.slice(0,3);
+  }
+  function mailText(a,pre,post){
+    var r=[],k,i;
+    for(k in PRE) r.push('【'+PRE[k].t+'】'+lab(PRE,k,pre[k]));
+    if(post) for(k in POST) r.push('【'+POST[k].t+'】'+(lab(POST,k,post[k])||'未回答'));
+    for(i=1;i<=15;i++) r.push(i+'. '+Q[i].t+'：'+(a[i]?LB[a[i]-1]+'（'+a[i]+'）':'該当なし（-）'));
+    return r.join('\n');
+  }
+
+  // ---- 段階ごとの文章 ----
+  var STAGES={
+    1:{n:'社長・エースが売っている',solo:'社長が売っている',img:'LD',tag:'売上と判断が集まっている',
+      c:'売上と判断が、社長やエースに集まっています。',
+      st:'売上の大きい取引先や大事な判断を、社長やエースが受け持っている状態です。少人数のうちは判断が速く、お客さまの信頼も得やすい形です。一方で、その人が動けないと商談が止まりやすくなります。',
+      cs:'売上と判断が、社長に集まっています。',
+      sts:'商談も判断も、社長お一人で受け持っている状態です。判断が速く、お客さまの信頼も得やすい形です。一方で、社長が動けない期間は、商談も止まります。',
+      nb:'社長やエースの頭の中にある売り方と判断を、言葉にして渡すところに伸びしろがあります。本人も言葉にしていない「当たり前」を書き出すと、他のメンバーが受け取れる部分が見えてきます。',
+      nbs:'社長の頭の中にある売り方を、言葉にして残すところに伸びしろがあります。ご本人も言葉にしていない「当たり前」を書き出すと、次に入る人へ渡せる部分が見えてきます。'},
+    2:{n:'全員が動いているが、やり方がばらばら',img:'LU',tag:'やり方が人によって違う',
+      c:'全員が動いています。ただ、やり方が人によって違います。',
+      st:'特定の人に頼りきらず、全員が営業に出ています。一方で、誰に何を売るか、決めたことを続けられているかに差があり、同じ頑張りでも結果がばらつきやすい状態です。',
+      to:'社長・エースに頼りきらず、全員が動いている',
+      nb:'伸びしろは「{低}」にあります。ここを上げると、同じ頑張りでも成果が変わりやすくなります。'},
+    3:{n:'全員が一定の水準で売れる',img:'RU',tag:'進め方がそろっている',
+      c:'全員の下限は上がっています。次に伸ばすのは、上限です。',
+      st:'売上や判断が特定の人に偏りすぎず、商談の進め方や数字の確認も仕組みとして回っています。',
+      nb:'ここから伸ばすのは、下限ではなく上限です。一人ひとりの持ち味を活かす余地と、重点を見直す速さに伸びしろがあります。回っている組織ほど、内側からは見直す点が見えにくくなります。'}
+  };
+  function stageText(J){
+    var S=STAGES[J.stage], o=J.solo;
+    return {n:o?S.solo:S.n,c:o?S.cs:S.c,st:o?S.sts:S.st,nb:(o?S.nbs:S.nb).replace('「{低}」',J.tie?'「戦略の精度」と「実行の度合い」の両方':'「'+BLK[J.low]+'」'),img:S.img,tag:S.tag};
+  }
+
+  // ---- 目標×段階：どこへ向かうか、先に越える壁 ----
+  var DEST={
+    grow:{
+      1:{h:'先に越えるのは「社長が手放す」壁',p:'人を増やして売上を伸ばすには、段階3が必要です。ただ、今の段階から先に越えるのは、段階1から段階2への壁です。まず売り方を書き出して渡し、任せられる人を増やします。全員のやり方をそろえるのは、その後です。'},
+      2:{h:'越える壁は「やり方をそろえる」',p:'人を増やして売上を伸ばすには、段階3が必要です。人を増やす前にやり方をそろえておくと、新しく入った人も同じ進め方で始められます。そろえないまま増やすと、ばらつきも人数分だけ増えます。'},
+      3:{h:'必要な段階に届いています',p:'会社を大きくするための土台はできています。次に見るのは、人が増えても同じ水準を保てるかどうかと、重点にするお客さまを見直す速さです。'}},
+    free:{
+      1:{h:'越える壁は「社長が手放す」',p:'社長が現場を離れるには、まず段階2が必要です。手放す対象は、商談への同席と、値引きや受注の判断の2つです。金額の小さいものから渡していくと、社長が現場にいる時間を減らせます。'},
+      2:{h:'現場を離れる土台はできています',p:'社長が現場を離れるために必要な段階2に届いています。次に見るのは、社長がいない月でも同じ水準で回るかどうかです。やり方をそろえておくと、離れた後に呼び戻される場面が減ります。'},
+      3:{h:'必要な段階を超えています',p:'営業は、社長が現場にいなくても回りやすい状態です。離れた後に、何の数字をどの場で確かめるかを決めておくと、任せたまま様子が分かります。'}},
+    keep:{
+      1:{h:'今の規模なら、段階1のままでも成り立ちます',p:'今の規模で利益を残すことが目標なら、無理に段階を上げる必要はありません。人を増やさずに利益を残すなら、値引きと失注に伸びしろがあります。気をつけたいのは、社長やエースが動けない期間に売上が止まることです。'},
+      2:{h:'体制は足りています。見るのは値引きと失注',p:'今の規模で利益を残すための体制は、すでに足りています。人を増やさずに利益を残すなら、値引きと失注に伸びしろがあります。やり方がばらばらなままだと、値引きの幅も担当者によって変わります。'},
+      3:{h:'体制は足りています。見るのは値引きと失注',p:'今の規模で利益を残すための体制は、すでに整っています。人を増やさずに利益を残すなら、値引きと失注に伸びしろがあります。進め方がそろっているので、1つ見直すと全員の商談に効きます。'}}
+  };
+  function dest(J,pre){
+    var d=DEST[pre.goal][J.stage];
+    if(J.solo&&pre.goal!=='keep') return pre.goal==='grow'?
+      {h:'先に越えるのは「社長が手放す」壁',p:'人を増やして売上を伸ばすには、段階3が必要です。今は営業が社長お一人なので、まず社長の売り方を書き出し、最初の一人に渡せる形にします。やり方をそろえるのは、その後です。'}:
+      {h:'越える壁は「社長が手放す」',p:'社長が現場を離れるには、まず段階2が必要です。今は営業が社長お一人なので、社長の売り方を書き出しておくことが、誰かに任せるための準備になります。'};
+    if(pre.goal==='free'&&J.stage>1&&J.hold.length) return {h:'段階は届いています。残るのは社長の'+(J.hold.indexOf(2)>=0?'判断':'担当先'),p:'点数の上では、社長が現場を離れるために必要な段階2に届いています。ただ、'+(J.hold.length===2?'売上の大きい取引先と、値引きや受注の判断が、社長かエースに残っています。':J.hold[0]===2?'値引きや受注の判断が、社長かエースに残っています。':'売上の大きい取引先を、社長かエースが担当しています。')+'現場を離れる前に、ここから先に渡していくと、呼び戻される場面を減らせます。'};
+    if(J.solo) return {h:d.h,p:d.p.replace('社長やエース','社長')};
+    return d;
+  }
+
+  // ---- 営業の人数ごとの見方（区切りは仮置き） ----
+  var SIZE={
+    1:{solo:'営業が社長お一人の今は、段階1が自然な状態です。悪い状態ではありません。次の採用の前が、売り方を書き出しやすい時期です。',
+       few:'営業が1〜3名の規模では、段階1は自然な状態です。次の採用や担当替えの前が、準備を始めやすい時期です。',
+       mid:'営業が4〜9名になると、社長やエースの同席と判断が追いつかなくなりやすい規模です。返事待ちで止まっている商談がないかを見てください。',
+       many:'営業が10名以上で段階1の場合、社長やエースの判断待ちで商談が止まっている可能性があります。判断を預かるマネージャーの役割が必要な規模です。'},
+    2:{few:'営業が1〜3名なら、顔を合わせて話すだけでもやり方をそろえられます。紙1枚の取り決めから始められる規模です。',
+       mid:'営業が4〜9名になると、口頭だけではやり方がそろいにくくなります。決めたことを書いて残す効果が出やすい規模です。',
+       many:'営業が10名以上になると、チームごとにやり方が分かれやすくなります。先にマネージャー同士で基準をそろえると、広がりが速くなります。'},
+    3:{few:'営業が1〜3名でこの状態なら、次に入る人も同じ進め方で始められます。',
+       mid:'営業が4〜9名でこの状態なら、次は一人ひとりの持ち味を活かす段階に入れます。',
+       many:'営業が10名以上でこの状態を保つには、見直す場を先に予定へ入れておくことが要になります。'}
+  };
+  function sizeText(J,pre){
+    if(J.solo&&(pre.emp==='c'||pre.emp==='d')) return '従業員数に対して、営業が社長お一人の体制です。社長が動けないときの影響が大きくなりやすいので、進行中の商談が他の人にも分かるようにしておくと安心です。';
+    if(J.solo&&pre.goal==='keep') return '営業が社長お一人の今は、段階1が自然な状態です。悪い状態ではありません。';
+    var t=SIZE[J.stage][pre.sales];
+    if(J.stage<3&&pre.sales==='few'&&(pre.emp==='c'||pre.emp==='d')) t='従業員数に対して営業の人数が少ないため、一人が抜けたときの影響が大きくなりやすい体制です。'+(J.stage===1?'次の採用や担当替えの前が、準備を始めやすい時期です。':'紙1枚の取り決めからでも、やり方をそろえられます。');
+    return t;
+  }
+
+  // ---- 起きやすいこと（レポートP3） ----
+  var RISK={
+   "pres": {
+    "tip": {
+     "h": "段階1の会社で多いこと",
+     "p": "社長が、3つの仕事を一人で抱えています。仕事を取りに行く営業、取った仕事の進行、会社全体の管理です。1つずつならこなせますが、3つが重なると、会社全体の管理が夜や週末にずれ込みます。数字の確認が後回しになるのは、社長の頑張りが足りないからではありません。"
+    },
+    "risk": [
+     {
+      "h": "数字を見る時間が、平日に取れない",
+      "p": "商談と、取った仕事のサポートで平日が埋まり、数字の管理は夜や週末になります。どこで止まっているかが見えないので、社長が手放せる部分も決められません。",
+      "loop": [
+       "社長が商談と進行を抱える",
+       "数字の確認が夜や週末にずれ込む",
+       "どこで止まっているかが見えない",
+       "手放す部分が決められない"
+      ]
+     },
+     {
+      "h": "任せたのに、口を出してしまう",
+      "p": "口を出すたびに、任された人は「結局、社長が決める」と受け取ります。次からは自分で決める前に社長の判断を待つようになり、任せた仕事がまた社長のもとに戻ってきます。"
+     },
+     {
+      "h": "背中で見せても、仕事の中身は伝わらない",
+      "p": "社長がいちばん長く働く姿から伝わるのは、働いている時間です。どこでつまずきやすいか、どう判断すれば早く進むかは、言葉にして渡さないと伝わりません。"
+     }
+    ],
+    "src": "参考：ノビシロのコラム「プレイングマネージャーの社長が、限界の前に手放すもの」「権限委譲できない社長が、最初に渡すもの」「社長が誰よりも働いているのに、次のリーダーが育たないのはなぜか」（2026年11月）"
+   },
+   "ace": {
+    "tip": {
+     "h": "エースが売れる理由として多いもの",
+     "p": "本人は「人当たりがいい」「付き合いが長い」を理由に挙げがちです。実際には、お客さまが最初に話す理由（「この費用を下げたい」「人手が足りない」など）に「なぜ」を3回ほど重ねて本当の課題まで聞き、お客さまが叶えたいことに沿って提案していることが多いです。人柄は、話を聞かせてもらうための入口です。"
+    },
+    "risk": [
+     {
+      "h": "大事な商談に、社長・エースの同席が続く",
+      "p": "同席すれば、決まりそうな案件を落とさずに済みます。ただ、メンバーは最後まで自分でやりきる商談をほとんど経験できず、次の商談でもまた社長・エースが必要になります。",
+      "loop": [
+       "社長・エースが商談に同席する",
+       "メンバーがクロージングの経験を積めない",
+       "次の商談でも、社長・エースが必要になる",
+       "手が空かず、組織が大きくならない"
+      ]
+     },
+     {
+      "h": "勝ち方のコツが、商談ごとの助言で終わる",
+      "p": "商談のたびにコツを伝えても、営業の段階ごとに整理されていないと、チーム全体には広がりません。メンバーが身につけて使える形にもなりにくいです。"
+     },
+     {
+      "h": "「同行して見て覚える」が育成の中心になる",
+      "p": "同行だけだと、メンバーが覚えるのはその商談のポイントです。段階ごとにまとめて渡すと、別の商談でも使えるようになります。"
+     }
+    ],
+    "src": "参考：ノビシロのコラム「社長が営業から抜けられない会社は、商談の同席から手放す」「社長が営業しないと売れない会社は、何から変えるか」（2026年11月）"
+   },
+   "vary": {
+    "tip": {
+     "h": "段階2の会社で多いこと",
+     "p": "全員が動いていても、人によって進め方や記録の残し方が違うと、商談がどの段階で止まっているかを比べにくくなります。どこに手を打てばよいかも、見えにくくなります。成果が伸びないときも、原因が頑張りの量とは限りません。"
+    },
+    "risk": [
+     {
+      "h": "打ち手が「もっと頑張ろう」になる",
+      "p": "売上だけを見ていると、どこで止まっているかが分かりません。打ち手は量を増やすことに寄り、同じやり方のまま件数だけが増えます。",
+      "loop": [
+       "売上だけを見る",
+       "どこで止まっているかが見えない",
+       "打ち手が量を増やすだけになる",
+       "頑張っても成果が変わらない"
+      ]
+     },
+     {
+      "h": "やり方が、人によってばらばらになる",
+      "p": "ヒアリングや提案、切り返しのやり方が人によって違うと、うまくいった人のやり方がほかの人に伝わりません。新しく入った人は何を真似すればよいか分からず、自己流で進めます。"
+     },
+     {
+      "h": "決めたルールやツールが、3か月で使われなくなる",
+      "p": "管理ツールを入れても、何をどう入力するかの型がないと、入力が負担になるだけです。「やらされている」と受け取られ、3か月ほどで使われなくなります。"
+     }
+    ],
+    "src": "参考：ノビシロHP トップページ「エース依存の営業組織が直面する3つの問題」「よくある間違い」（2026年11月）"
+   },
+   "run": {
+    "tip": {
+     "h": "段階3の会社で多いこと",
+     "p": "商談の進め方や数字の確認が回っていて、全員が一定の水準で売れています。うまく回っているほど、「今のやり方のままで良いか」を問い直す場が減っていきます。数字が落ちてから見直すと、打ち手が一歩遅れます。"
+    },
+    "risk": [
+     {
+      "h": "回っているやり方を、見直す場がない",
+      "p": "やり方が決まって回り始めると、見直す理由が見えにくくなります。見直す日を決めていないと、市場や顧客の変化に気づくのが、数字が落ちてからになります。",
+      "loop": [
+       "やり方が決まって回る",
+       "見直す日が決まっていない",
+       "市場や顧客の変化に遅れる",
+       "数字が落ちてから気づく"
+      ]
+     },
+     {
+      "h": "全員を同じやり方にそろえすぎる",
+      "p": "全員の下限を上げる型は、同じことを同じようにやる前提で作ります。そのまま続けると、一人ひとりの持ち味を活かす余地が小さくなり、上限が伸びにくくなります。"
+     },
+     {
+      "h": "ルールが、少しずつ形だけになる",
+      "p": "決めたルールも、守れているかを確かめる場がないと、3か月ほどで形だけになりやすいです。回っている今のうちに、確かめる場を会議の中に置いておきます。"
+     }
+    ],
+    "src": "参考：ノビシロHP トップページ「エース依存の営業組織が直面する3つの問題」「ご支援サービス」（2026年11月）"
+   }
+  };
+  RISK.solo={
+    tip:{h:'社長お一人の営業で多いこと',p:'商談、見積もり、受注後の対応を、社長がすべて受け持っています。売り方は社長の中で完成しているので、書き残す必要を感じにくくなります。書き残していないことに気づくのは、多くの場合、人を採用した後です。'},
+    risk:[
+      {h:'社長が動けない期間に、商談が止まる',p:'受注後の対応が重なった月は、新しい商談に手が回りません。その影響は、数か月後の売上に出ます。',loop:['受注が重なる','新しい商談に手が回らない','数か月後の売上が下がる','また商談に集中する']},
+      {h:'採用した人に、渡すものがない',p:'「横で見て覚えて」から始まると、社長の時間がさらに減ります。何を聞き、どう判断しているかが書いてあれば、最初の一人が早く動き始めます。'},
+      {h:'断られた理由が、社長の記憶だけに残る',p:'失注の理由は、書き残さないと数か月で思い出せなくなります。同じ理由で断られていても、気づきにくくなります。'}],
+    src:'参考：ノビシロが営業の支援の中で見てきた場面をもとにしています'
+  };
+  RISK.keep={
+    tip:{h:'今の規模で利益を残すときに多いこと',p:'売上は安定していても、利益が残りにくい月があります。値引きの理由や失注の理由が記録に残っていないと、どの商談で利益が減ったのかを後から確かめられません。'},
+    risk:[
+      {h:'値引きが、最後の一押しになる',p:'受注を決めるための値引きが続くと、次の見積もりもその金額が基準になります。値引きをした理由を書いていないと、見直すきっかけがありません。',loop:['決めるために値引きする','その金額が次の基準になる','利益が薄くなる','件数で補おうとする']},
+      {h:'失注の理由が「価格」で終わる',p:'「価格で負けた」とだけ記録すると、次に変えられることが見つかりません。聞けていなかったこと、伝わっていなかったことまで書くと、直せる部分が見えてきます。'},
+      {h:'社長やエースが動けない期間に、売上が止まる',p:'今の規模を続ける場合でも、体調や家庭の事情で動けない期間はありえます。大口のお客さまの担当と連絡先、進行中の見積もりが他の人にも分かるようにしておくと、止まる期間を短くできます。'}],
+    src:'参考：ノビシロが営業の支援の中で見てきた場面をもとにしています'
+  };
+  RISK.keepSolo=JSON.parse(JSON.stringify(RISK.keep).replace(/社長やエース/g,'社長'));
+  function risk(J,pre){
+    if(J.solo) return pre.goal==='keep'?RISK.keepSolo:RISK.solo;
+    if(J.stage===1) return pre.goal==='keep'?RISK.keep:(pre.goal==='grow'&&pre.sales!=='few'?RISK.ace:RISK.pres);
+    return J.stage===2?RISK.vary:RISK.run;
+  }
+
+  // ---- 最初の一歩。画面とレポートで同じものを出す ----
+  var FIRST={
+   "ace": {
+    "one": "エースの最近の受注を1件選び、初回の商談で何を聞いたかを本人に聞き取って書き出す。",
+    "lead": "勝ち方を言葉にするところから始めます。エースが特別なことをしているとは限りません。本人も言葉にしていない「当たり前」を書き出すと、他のメンバーが真似できる部分が分かります。",
+    "steps": [
+     {
+      "h": "受注を1件選ぶ",
+      "p": "エースが最近受注した商談を1件選びます。最初から全部の商談を整理しようとせず、1件で十分です。"
+     },
+     {
+      "h": "段階に分けて、エース本人に聞き取る",
+      "p": "初回の面談、課題の整理、提案、見積もりの後、の段階に分け、それぞれでお客さまに何を聞いたかを書き出します。聞き取る側は「なぜ、それを聞いたのか」も合わせて聞きます。"
+     },
+     {
+      "h": "どの商談でも聞いている質問に印をつける",
+      "p": "書き出した質問のうち、エースが毎回聞いているものに印をつけます。「なぜ今、検討しているのか」のような質問です。"
+     },
+     {
+      "h": "最低限聞くことを決めて、メンバーに渡す",
+      "p": "印をつけた中から、どの商談でも最低限聞くものを決めます。それが、メンバーに渡すヒアリングシートの最初の形です。全部を書くと商談が質問攻めになるので、それ以外は「時間があれば聞く」に分けておきます。"
+     }
+    ],
+    "ws": {
+     "h": "書き込み用シート（エースへの聞き取り）",
+     "ck": 1,
+     "cols": [
+      "段階",
+      "お客さまに聞いたこと",
+      "なぜ、それを聞いたか",
+      "毎回聞く"
+     ],
+     "rows": [
+      [
+       "初回の面談",
+       ""
+      ],
+      [
+       "課題の整理",
+       ""
+      ],
+      [
+       "提案",
+       ""
+      ],
+      [
+       "見積もりの後",
+       ""
+      ]
+     ]
+    }
+   },
+   "vary_s": {
+    "lead": "全員が動いているのに成果に変わりきらないときは、まず営業のどこで止まっているかを数字で見ます。止まっている段階が分かると、頑張りを向ける場所が決まります。",
+    "steps": [
+     {
+      "h": "段階を決める",
+      "p": "初回の面談、課題の整理、提案、見積もり、受注、のように、自社の商談の流れを段階に分けます。最初は大まかで構いません。"
+     },
+     {
+      "h": "直近3か月の商談を数える",
+      "p": "それぞれの段階に、何件の商談があったかを数えます。記録がなければ、手帳や見積書の控えから拾える分だけで十分です。"
+     },
+     {
+      "h": "次の段階に進んだ割合を出す",
+      "p": "段階ごとに、何件が次の段階に進んだかを出します。次に進んだ件数を、その段階の件数で割ります。"
+     },
+     {
+      "h": "いちばん落ちている段階を1つ選ぶ",
+      "p": "割合がいちばん低い段階が、最初に手を打つ場所です。全部を一度に直そうとせず、1つの段階から始めます。"
+     }
+    ],
+    "ws": {
+     "h": "書き込み用シート（直近3か月の商談）",
+     "cols": [
+      "段階",
+      "件数",
+      "次に進んだ件数",
+      "割合"
+     ],
+     "rows": [
+      [
+       "初回の面談"
+      ],
+      [
+       "課題の整理"
+      ],
+      [
+       "提案"
+      ],
+      [
+       "見積もり"
+      ]
+     ]
+    },
+    "one": "直近3か月の商談を段階ごとに数え、それぞれ何件が次の段階に進んだかを出してみる。"
+   },
+   "vary_j": {
+    "lead": "戦略の精度より、実行の度合いが低く出ています。決めたことが続かないときは、号令を増やすより、守れているかを確かめる場を先に決めます。全員が動いている組織ほど、確かめる場があると決めたことがそろいます。",
+    "steps": [
+     {
+      "h": "確かめるルールを1つ選ぶ",
+      "p": "今あるルールの中から、案件ごとに守れたかどうかが分かるものを1つ選びます。例えば「見積を出したら○日以内に次の約束を入れる」のようなルールです。"
+     },
+     {
+      "h": "曜日と場を決める",
+      "p": "毎週同じ曜日に確かめます。週1回の定例があれば、その中の確認項目に入れます。"
+     },
+     {
+      "h": "守れていない案件を一覧で見る",
+      "p": "誰ができていないかではなく、どの案件が止まっているかを見ます。担当者から相談される前に、止まっている案件に気づけるようになります。"
+     },
+     {
+      "h": "3か月続ける",
+      "p": "号令をかけなくても続いているかで見ます。それでも守れない案件が続くときは、ルールの言葉が足りないところとして書き直します。"
+     }
+    ],
+    "ws": {
+     "h": "書き込み用シート（毎週の確認）",
+     "cols": [
+      "週",
+      "守れていない案件",
+      "止まっている理由",
+      "確認済"
+     ],
+     "ck": 1,
+     "rows": [
+      [
+       "第1週"
+      ],
+      [
+       "第2週"
+      ],
+      [
+       "第3週"
+      ],
+      [
+       "第4週"
+      ]
+     ]
+    },
+    "one": "決めたルールを1つ選び、毎週同じ曜日に、守れていない案件を一覧で確かめる。"
+   },
+   "run_s": {
+    "lead": "仕組みは回っています。戦略の精度のほうが低く出ているので、重点にしているお客さまの決め方から見直します。見直す日を先に決めておくと、市場や顧客が変わったときに決め直せます。",
+    "steps": [
+     {
+      "h": "今の重点顧客の区分を書き出す",
+      "p": "今、どのお客さまを重点にしているかを、区分ごとに書き出します。業種、規模、取引額など、今使っている分け方のままで構いません。"
+     },
+     {
+      "h": "区分ごとに、直近半年の結果を並べる",
+      "p": "区分ごとに、商談の件数と受注の件数を並べます。手間をかけている区分と、受注につながっている区分がずれていないかを見ます。"
+     },
+     {
+      "h": "当たり方を1つだけ変える",
+      "p": "ずれていた区分があれば、その区分への当たり方を1つだけ変えます。訪問の頻度、最初に出す資料、担当の割り振りなどです。"
+     },
+     {
+      "h": "次に見直す日を、先に予定に入れる",
+      "p": "半年後に同じ表を見直す日を、今のうちに予定に入れます。見直す場が先に決まっていれば、うまく回っている時期でも決め直せます。"
+     }
+    ],
+    "ws": {
+     "h": "書き込み用シート（重点顧客の見直し）",
+     "ck": 1,
+     "cols": [
+      "区分",
+      "商談の件数",
+      "受注の件数",
+      "変える"
+     ],
+     "rows": [
+      [
+       "区分1"
+      ],
+      [
+       "区分2"
+      ],
+      [
+       "区分3"
+      ],
+      [
+       "区分4"
+      ]
+     ]
+    },
+    "one": "重点顧客の区分と当たり方を、半年に1回見直す場を先に決めておく。"
+   },
+   "run_j": {
+    "lead": "仕組みは回っています。実行の度合いのほうが低く出ているので、決めたルールのうち、いちばん続いていないものを1つ選び、週次の会議で確かめます。回っている今のうちに確かめる場を置くと、ルールが形だけになるのを防げます。",
+    "steps": [
+     {
+      "h": "確かめるルールを1つ選ぶ",
+      "p": "今あるルールの中から、案件ごとに守れたかどうかが分かるものを1つ選びます。例えば「見積を出したら○日以内に次の約束を入れる」のようなルールです。"
+     },
+     {
+      "h": "曜日と場を決める",
+      "p": "毎週同じ曜日に確かめます。週1回の定例があれば、その中の確認項目に入れます。"
+     },
+     {
+      "h": "守れていない案件を一覧で見る",
+      "p": "誰ができていないかではなく、どの案件が止まっているかを見ます。担当者から相談される前に、止まっている案件に気づけるようになります。"
+     },
+     {
+      "h": "3か月続ける",
+      "p": "号令をかけなくても続いているかで見ます。それでも守れない案件が続くときは、ルールの言葉が足りないところとして書き直します。"
+     }
+    ],
+    "ws": {
+     "h": "書き込み用シート（毎週の確認）",
+     "cols": [
+      "週",
+      "守れていない案件",
+      "止まっている理由",
+      "確認済"
+     ],
+     "ck": 1,
+     "rows": [
+      [
+       "第1週"
+      ],
+      [
+       "第2週"
+      ],
+      [
+       "第3週"
+      ],
+      [
+       "第4週"
+      ]
+     ]
+    },
+    "one": "いちばん続いていないルールを1つ選び、毎週同じ曜日に、守れていない案件を一覧で確かめる。"
+   }
+  };
+  FIRST.self={
+    one:'社長の最近の受注を1件選び、初回の商談で何を聞いたかを、ご自身で書き出す。',
+    lead:'社長の売り方を、言葉にするところから始めます。ご自身では「当たり前」と思っている質問や判断が、次に入る人にとっていちばん知りたい部分です。',
+    steps:[
+      {h:'受注を1件選ぶ',p:'最近受注した商談を1件選びます。最初から全部の商談を整理しようとせず、1件で十分です。'},
+      {h:'段階に分けて、聞いたことを書き出す',p:'初回の面談、課題の整理、提案、見積もりの後、の段階に分け、それぞれでお客さまに何を聞いたかを書き出します。'},
+      {h:'なぜ聞いたかを、横に書く',p:'理由まで書くと、別のお客さまでも使える質問かどうかが分かります。書きにくいときは、誰かに聞き手になってもらうと進みます。'},
+      {h:'毎回聞いている質問に印をつける',p:'印がついた質問が、ヒアリングシートの最初の形です。次に入る人には、まずここだけを渡します。'}],
+    ws:{h:'書き込み用シート（社長の売り方の書き出し）',ck:1,cols:['段階','お客さまに聞いたこと','なぜ、それを聞いたか','毎回聞く'],rows:[['初回の面談'],['課題の整理'],['提案'],['見積もりの後']]}
+  };
+  FIRST.run_t=JSON.parse(JSON.stringify(FIRST.run_s));
+  FIRST.run_t.lead='仕組みは回っています。次は、重点にしているお客さまの決め方を見直します。見直す日を先に決めておくと、市場や顧客が変わったときに決め直せます。';
+  FIRST.hand={
+    one:'この2週間で、社長やエースが同席した商談と、判断した値引きを書き出し、渡せるものを1つ決める。',
+    lead:'手放す順番を決めるために、まず何を持っているかを書き出します。全部を一度に渡す必要はありません。金額が小さく、判断の理由を言葉にしやすいものから渡します。',
+    steps:[
+      {h:'2週間分を書き出す',p:'社長やエースが同席した商談と、値引きや受注を判断した場面を書き出します。手帳や予定表から拾える分だけで十分です。'},
+      {h:'判断の理由を、横に書く',p:'「なぜ同席したか」「なぜその金額にしたか」を一言で書きます。理由が書けるものは、他の人にも渡せます。'},
+      {h:'渡せるものを1つ選ぶ',p:'いちばん金額が小さく、理由がはっきりしているものを1つ選びます。大口の商談は後回しで構いません。'},
+      {h:'任せる範囲を決めて、1か月続ける',p:'「ここまでは相談なしで決めてよい」という範囲を先に伝えます。結果は週に1回だけ確かめ、途中で口を出さないようにします。'}],
+    ws:{h:'書き込み用シート（同席と判断の書き出し）',ck:1,cols:['場面','判断した内容','なぜ、そう判断したか','渡せる'],rows:[['商談の同席 1'],['商談の同席 2'],['値引きの判断 1'],['値引きの判断 2']]}
+  };
+  FIRST.profit={
+    one:'最近値引きした案件を並べて、なぜ値引きしたかを書き出す。',
+    lead:'人を増やさずに利益を残すために、値引きの理由から見ます。理由が分かると、値引きをしなくても決まった商談と、値引きの前に聞いておくべきだったことが見えてきます。',
+    steps:[
+      {h:'値引きした案件を並べる',p:'直近3か月の受注から、値引きをした案件を並べます。見積書の控えがあれば、最初の金額と決まった金額が分かります。'},
+      {h:'なぜ値引きしたかを書く',p:'お客さまから言われたのか、こちらから出したのかを分けて書きます。こちらから出した値引きは、見直しやすい部分です。'},
+      {h:'値引きの前に聞けたことを探す',p:'予算、比べている相手、急いでいる理由。見積もりの前に聞いていれば値引きせずに済んだかもしれないことを書き足します。'},
+      {h:'次の見積もりで聞くことを1つ決める',p:'いちばん多く出てきたものを1つ選び、次の見積もりの前に必ず聞くことにします。'}],
+    ws:{h:'書き込み用シート（値引きの理由）',ck:1,cols:['案件','なぜ値引きしたか','見積もりの前に聞けたこと','次に聞く'],rows:[['案件1'],['案件2'],['案件3'],['案件4']]}
+  };
+  function first(J,pre){
+    if(pre.goal==='keep') return FIRST.profit;
+    if(J.solo) return FIRST.self;
+    if(J.stage===1) return pre.goal==='grow'?FIRST.ace:FIRST.hand;
+    if(J.stage===3&&J.tie) return FIRST.run_t;
+    return FIRST[(J.stage===2?'vary_':'run_')+J.low];
+  }
+
+  // ---- 目標ごとの事例（HPの導入事例に載せている範囲だけ） ----
+  var KASE={
+    grow:{t:'広告・販促の会社様',p:'エースの方だけが、お客さまが本当に困っていることや、ご依頼の目的まで聞き出せていました。エースの方が聞いていることをヒアリングシートとトークスクリプトにまとめ、他のメンバーも使えるようにしました。',k:'案件化率',from:'20%',to:'30%',term:'支援を始めて2ヶ月',url:'https://nobishiro-group.com/case-ad-agency.html'},
+    free:{t:'株式会社エルシーエス様',p:'幹部のお二人が、組織全体を見て自分で判断できるように、月2回のワークを3ヶ月重ねました。下の数字は、支援後のアンケートで伺った、幹部のお一人が1ヶ月に社長へ判断を仰いだ回数です。',k:'社長に判断を仰ぐ回数',from:'12〜13回',to:'5〜9回',term:'3ヶ月の支援',url:'https://nobishiro-group.com/case-lcs.html'},
+    keep:{t:'製造業の会社様',p:'提案資料は営業メンバーが一人ひとり作っていて、商談の最後は値引きで勝負する形になっていました。提案資料とトークスクリプトをそろえ、値引きに頼らない商談に変わりました。',k:'受注単価',from:'',to:'30%アップ',term:'支援前と比べて',url:'https://nobishiro-group.com/case-manufacturer.html'}
+  };
+
+  // ---- 60分で何を見るか（目標×段階） ----
+  var SIXTY={
+    grow:{1:'誰に、どの順番で商談を渡すと売上を落とさずに人を増やせるかを、直近の商談をもとに一緒に整理します。',
+          2:'人を増やす前に、どの場面のやり方からそろえるとよいかを、直近の商談をもとに一緒に整理します。',
+          3:'人が増えても水準を保てるかどうかを、商談の段階ごとの数字をもとに一緒に確かめます。'},
+    free:{1:'社長が持っている商談と判断のうち、最初に渡せるものを1つ、一緒に選びます。',
+          2:'社長が離れた月に止まりそうな場面を、直近の商談をもとに一緒に洗い出します。',
+          3:'社長が離れた後に、どの数字をどの場で見れば足りるかを、一緒に整理します。'},
+    keep:{1:'直近の値引きと失注をもとに、人を増やさずに利益を残せる場面を一緒に探します。',
+          2:'直近の値引きと失注をもとに、人を増やさずに利益を残せる場面を一緒に探します。',
+          3:'直近の値引きと失注をもとに、人を増やさずに利益を残せる場面を一緒に探します。'}
+  };
+
+  function sixty(J,pre){
+    if(J.solo&&pre.goal!=='keep') return pre.goal==='grow'?'最初の一人に何から渡すかを、社長の直近の商談をもとに一緒に整理します。':'社長の商談と判断のうち、先に書き出しておくものを1つ、一緒に選びます。';
+    return SIXTY[pre.goal][J.stage];
+  }
+  // 60分で分かることの3つ目。営業が社長お一人のときだけ差し替える
+  var SOLO3={h:'社長が動けない期間への“備え”',p:'社長だけが知っていることのうち、先に書き残しておくものを整理します。'};
+
+  // ---- 階段の図。now＝今の段階、need＝目標に必要な段階 ----
+  function stairSvg(now,need){
+    var W=640, X=[0,20,220,420], T=[0,236,176,116], B=292, FF="font-family=\"'Noto Sans JP',sans-serif\"";
+    var L=[0,['社長・エースが','売っている'],['全員が動いているが、','やり方がばらばら'],['全員が一定の','水準で売れる']];
+    var s='<svg viewBox="0 '+(now===3?-34:0)+' 640 '+(now===3?400:366)+'" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="今は段階'+now+'、目標に必要なのは段階'+need+'">';
+    for(var i=1;i<=3;i++){
+      var on=i===now, gl=i===need&&!on;
+      s+='<rect x="'+X[i]+'" y="'+T[i]+'" width="200" height="'+(B-T[i])+'" fill="'+(on?NV:'#DCE3F5')+'"'+(gl?' stroke="'+OR+'" stroke-width="3"':'')+'/>';
+      s+='<text x="'+(X[i]+100)+'" y="'+(T[i]+34)+'" text-anchor="middle" '+FF+' font-size="20" font-weight="900" fill="'+(on?'#fff':NV)+'">段階'+i+'</text>';
+      for(var k=0;k<2;k++) s+='<text x="'+(X[i]+100)+'" y="'+(B+28+k*23)+'" text-anchor="middle" '+FF+' font-size="17" font-weight="'+(on||gl?700:500)+'" fill="'+(on||gl?NV:'#444')+'">'+L[i][k]+'</text>';
+    }
+    function flag(i,t,f){
+      var x=X[i]+100, y=T[i]-(i===now?104:34), w=t.length*19+30;
+      return '<rect x="'+(x-w/2)+'" y="'+(y-24)+'" width="'+w+'" height="34" rx="17" fill="'+f+'"/><text x="'+x+'" y="'+y+'" text-anchor="middle" '+FF+' font-size="18" font-weight="900" fill="#fff">'+t+'</text>'+
+        '<path d="M'+(x-7)+' '+(y+9)+' L'+(x+7)+' '+(y+9)+' L'+x+' '+(y+19)+' Z" fill="'+f+'"/>';
+    }
+    s+=cat(X[now]+92,T[now],1.05,{happy:1,crown:now===1});
+    if(now===need) s+=flag(now,'今ここ・目標',OR);
+    else s+=flag(now,'今ここ',NV)+flag(need,need<now?'目標に必要':'目標',OR);
     return s+'</svg>';
   }
 
-  var $=function(id){return document.getElementById(id);};
-  var ans={}, page=0, last=null;
-  $('dg-hero-vis').innerHTML=heroSvg();
-  document.querySelectorAll('[data-scene]').forEach(function(el){ el.innerHTML=scene(el.getAttribute('data-scene')); });
-  function ev(name,p){ if(typeof gtag==='function') gtag('event',name,p||{}); }
+  // ---- 60分で先に伺うこと（申込み時の3項目から。レポートの6ページ目で使う） ----
+  var ASKSTOP={
+    a:'<b>止まりやすい場面（アポイント）</b>　誰に、どんな切り口で声をかけているかを伺います。',
+    b:'<b>止まりやすい場面（初回の面談）</b>　初回で何を聞き、何を約束して終えているかを伺います。',
+    c:'<b>止まりやすい場面（提案）</b>　提案の前に、お客さまの課題をどこまで確かめているかを伺います。',
+    d:'<b>止まりやすい場面（クロージング）</b>　直近で止まった商談を1〜2件挙げていただき、誰が何に迷っているかを伺います。',
+    e:'<b>止まりやすい場面（受注後の継続）</b>　受注後の連絡を、誰がいつしているかを伺います。'};
+  function asks(pre,post){
+    var r=[],t; post=post||{};
+    if(post.stop) r.push(ASKSTOP[post.stop]);
+    if(post.share){
+      t='<b>社長・エースの売上割合（'+lab(POST,'share',post.share)+'）</b>　';
+      r.push(t+(pre.goal==='keep'?'取引先ごとに、値引きの幅に差があるかを伺います。':pre.sales==='solo'?'社長の仕事のうち、先に人へ渡せるものを伺います。'
+        :post.share==='a'?'他の方の進め方が、どこまでそろっているかを伺います。'
+        :'金額の小さい取引先から順に、渡せるものを伺います。'));
+    }
+    if(post.tried) r.push(post.tried==='d'?'<b>これまでに試したこと（特になし）</b>　最初に手をつける1つを一緒に決めます。'
+      :'<b>これまでに試したこと（'+lab(POST,'tried',post.tried)+'）</b>　続いたことと、続かなかったことを伺います。');
+    return r;
+  }
+  function $(id){ return document.getElementById(id); }
+  function esc(t){ return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+  function ev(n,p){ try{ if(typeof gtag==='function') gtag('event',n,p||{}); }catch(e){} }
+  var ans={}, pre={}, page=-1, J=null;    // page -1＝はじめの3項目
+
+  $('dg-hero-vis').innerHTML=scene('RU');
+  $('dg-stages').innerHTML=[1,2,3].map(function(i){
+    return '<div class="cell"><div class="no">段階'+i+'</div><div class="il" aria-hidden="true">'+scene(STAGES[i].img)+'</div><b>'+STAGES[i].n+'</b></div>';
+  }).join('');
 
   // 流入元（utm_* と参照元）を控えておく。保存できない環境でも診断は動く
   (function(){
@@ -819,172 +1294,128 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     if(!r) r=document.referrer||'(direct)';
     return (u?u+' / ':'')+'referrer='+r;
   }
-
   function toTop(){
     var y=$('dg').getBoundingClientRect().top+window.pageYOffset-(window.innerWidth<=960?128:104);
     window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
   }
-  function answered(){ return Object.keys(ans).length; }
-  function pageDone(){ return PAGES[page].every(function(id){ return ans[id]; }); }
+  function has(id){ return ans[id]!==undefined; }
 
-  function progress(){
-    var pct=Math.round(answered()/15*100), rest=PAGES.length-page-1;
-    $('dg-bar').style.width=pct+'%';
-    $('dg-pct').innerHTML='<b>'+pct+'%</b> 回答済み';
-    $('dg-rem').textContent=rest>0?'残り'+rest+'ページ':'最後のページです';
-    $('dg-next').disabled=!pageDone();
-    $('dg-next').textContent=rest>0?'次へ →':'結果を見る →';
-    $('dg-back').disabled=page===0;
+  // 選択ボタンの組。name は p_ / f_ ＋項目名
+  function chips(set,key,pfx,val,req){
+    var s=set[key], c=s.o.length, h='<fieldset class="dg-pre"><legend>'+s.q+(pfx==='f_'?(req?'<span class="req">必須</span>':'<span class="opt">任意</span>'):'')+'</legend><div class="dg-chips c'+c+'">';
+    s.o.forEach(function(o){
+      var id=pfx+key+'_'+o[0], on=String(val||'').split(',').indexOf(o[0])>=0;
+      h+='<span class="w"><input type="'+(s.multi?'checkbox':'radio')+'" id="'+id+'" name="'+pfx+key+'" value="'+o[0]+'"'+(on?' checked':'')+(req&&!s.multi?' required':'')+'><label for="'+id+'">'+o[1]+'</label></span>';
+    });
+    return h+'</div></fieldset>';
   }
 
+  function progress(){
+    var n=0,i; for(i=1;i<=15;i++) if(has(i)) n++;
+    var pct=Math.round(n/15*100), rest=PAGES.length-page-1, ok;
+    $('dg-bar').style.width=pct+'%';
+    if(page<0){
+      ok=pre.emp&&pre.sales&&pre.goal;
+      $('dg-pct').innerHTML='<b>はじめに</b> 会社のことを3つ'; $('dg-rem').textContent='この後、15問';
+    }else{
+      ok=PAGES[page].every(has);
+      $('dg-pct').innerHTML='<b>'+pct+'%</b> 回答済み';
+      $('dg-rem').textContent=rest>0?'残り'+rest+'ページ':'最後のページです';
+    }
+    $('dg-next').disabled=!ok;
+    $('dg-next').textContent=rest>0?'次へ →':'結果を見る →';
+    $('dg-back').disabled=page<0;
+  }
   function render(){
     var h='';
-    PAGES[page].forEach(function(id,i){
+    if(page<0){ for(var k in PRE) h+=chips(PRE,k,'p_',pre[k]); }
+    else PAGES[page].forEach(function(id,i){
       var no=page*3+i+1, q=Q[id];
       h+='<div class="dg-q"><div class="no">Q.'+(no<10?'0':'')+no+'</div><p class="st" id="qs'+id+'">'+q.t+'</p>';
       h+='<div class="opts" role="radiogroup" aria-labelledby="qs'+id+'">';
       for(var v=1;v<=5;v++){
-        var k='q'+id+'_'+v;
-        h+='<input type="radio" id="'+k+'" name="q'+id+'" value="'+v+'"'+(ans[id]===v?' checked':'')+'>';
-        h+='<label for="'+k+'"><span class="n">'+v+'</span><span class="t">'+LBH[v-1]+'</span></label>';
+        var d='q'+id+'_'+v;
+        h+='<input type="radio" id="'+d+'" name="q'+id+'" value="'+v+'"'+(ans[id]===v?' checked':'')+'>';
+        h+='<label for="'+d+'"><span class="n">'+v+'</span><span class="t">'+LBH[v-1]+'</span></label>';
       }
-      h+='</div></div>';
+      h+='</div>';
+      if(naOk(id,pre)) h+='<p class="na"><label><input type="radio" name="q'+id+'" value="0"'+(ans[id]===0?' checked':'')+'>営業が一人なので該当しない</label></p>';
+      h+='</div>';
     });
     $('dg-page').innerHTML=h;
     progress();
   }
-
   $('dg-page').addEventListener('change',function(e){
-    var m=/^q(\d+)$/.exec(e.target.name||'');
-    if(!m) return;
-    ans[+m[1]]=+e.target.value;
+    var n=e.target.name||'', m=/^q(\d+)$/.exec(n);
+    if(m) ans[+m[1]]=+e.target.value;
+    else if(/^p_/.test(n)){
+      pre[n.slice(2)]=e.target.value;
+      if(pre.sales!=='solo') NA_OK.forEach(function(i){ if(ans[i]===0) delete ans[i]; });
+    }
     progress();
   });
-
   function start(){
     $('dg-intro').hidden=true; $('dg-hero-start').hidden=true; $('dg-quiz').hidden=false;
-    page=0; render(); toTop();
+    page=-1; render(); toTop();
     ev('diagnosis_start');
   }
   $('dg-start').addEventListener('click',start);
   $('dg-hero-start').addEventListener('click',start);
-  $('dg-back').addEventListener('click',function(){ if(page>0){ page--; render(); toTop(); } });
+  $('dg-back').addEventListener('click',function(){ if(page>=0){ page--; render(); toTop(); } });
   $('dg-next').addEventListener('click',function(){
-    if(!pageDone()) return;
-    if(page<PAGES.length-1){ page++; render(); toTop(); }
-    else showResult();
+    if(page<PAGES.length-1){ page++; render(); toTop(); return; }
+    $('dg-quiz').hidden=true; $('dg-result').hidden=false; show(); toTop();
   });
   $('dg-retry').addEventListener('click',function(){
-    ans={}; page=0; last=null;
-    $('dg-form').reset(); $('dg-form').style.display=''; $('dg-done').style.display='none'; $('f-err').style.display='none';
-    $('dg-form').querySelectorAll('button[type=submit]').forEach(function(b){ b.disabled=false; });
-    $('dg-result').hidden=true; $('dg-quiz').hidden=false;
+    ans={}; pre={}; J=null; page=-1;
+    $('dg-result').hidden=true; $('dg-quiz').hidden=false; $('dg-form').hidden=false; $('dg-done').style.display=''; $('f-err').style.display='';
     render(); toTop();
   });
 
-  function adj(id){ return Q[id].r?6-ans[id]:ans[id]; }
-  function block(b){
-    var s=0;
-    for(var id in Q){ if(Q[id].b===b) s+=adj(id); }
-    return Math.round((s-5)/20*100);
-  }
-
-  // wide=true：横軸のラベルを枠の左右の外に出す（PC用）。false：枠の中（スマホ用）
-  function mapSvg(z,k,key,wide){
-    var x=k<49?k/49*50:50+(k-49)/51*50, y=z<70?z/70*50:50+(z-70)/30*50;
-    var X0=wide?120:40,Y0=50,W=400, VW=wide?640:480, C=X0+200, px=X0+x*W/100, py=Y0+W-y*W/100;
-    var q={RU:[C,50,'end',X0+390,78],LU:[X0,50,'start',X0+10,78],RD:[C,250,'end',X0+390,278],LD:[X0,250,'start',X0+10,278]};
-    var s='<svg class="'+(wide?'pc':'sp')+'" viewBox="0 0 '+VW+' 500" role="img" aria-label="診断結果の位置：'+TYPES[key].n+'" xmlns="http://www.w3.org/2000/svg" font-family="Yu Gothic,Hiragino Kaku Gothic ProN,Noto Sans JP,sans-serif">';
-    s+='<rect x="'+X0+'" y="50" width="400" height="400" fill="#F5F5F2"/>';
-    for(var t in q){
-      var a=q[t];
-      if(t===key) s+='<rect x="'+a[0]+'" y="'+a[1]+'" width="200" height="200" fill="#003399" fill-opacity=".09"/>';
-      s+='<text x="'+a[3]+'" y="'+a[4]+'" text-anchor="'+a[2]+'" font-size="17" font-weight="'+(t===key?'900':'700')+'" fill="'+(t===key?'#003399':'#888')+'">'+TYPES[t].n+'</text>';
-    }
-    s+='<line x1="'+C+'" y1="50" x2="'+C+'" y2="450" stroke="#003399" stroke-width="1.5"/><line x1="'+X0+'" y1="250" x2="'+(X0+400)+'" y2="250" stroke="#003399" stroke-width="1.5"/>';
-    s+='<text x="'+C+'" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#111">↑ 全員が一定の水準で売れる</text>';
-    s+='<text x="'+C+'" y="480" text-anchor="middle" font-size="16" font-weight="700" fill="#111">↓ 社長・エースに集中</text>';
-    if(wide){
-      s+='<text x="110" y="244" text-anchor="end" font-size="15" font-weight="700" fill="#111"><tspan x="110">← 戦略×実行が</tspan><tspan x="110" dy="21">回っていない</tspan></text>';
-      s+='<text x="530" y="244" font-size="15" font-weight="700" fill="#111"><tspan x="530">戦略×実行が →</tspan><tspan x="530" dy="21">回っている</tspan></text>';
-    }else{
-      s+='<text x="48" y="242" font-size="14" font-weight="700" fill="#444">戦略×実行が回っていない</text>';
-      s+='<text x="432" y="242" text-anchor="end" font-size="14" font-weight="700" fill="#444">戦略×実行が回っている</text>';
-    }
-    var lx=Math.min(Math.max(px,X0+20),X0+380), ly=py<90?py+34:py-18;
-    s+='<circle cx="'+px+'" cy="'+py+'" r="11" fill="#FF5722" stroke="#fff" stroke-width="3"/>';
-    s+='<text x="'+lx+'" y="'+ly+'" text-anchor="middle" font-size="16" font-weight="900" fill="#E64A1A" stroke="#fff" stroke-width="4" paint-order="stroke">あなたの会社</text>';
-    return s+'</svg>';
-  }
-
-  // 点数のバー。thr を渡すと境目の線を引く
-  function gauge(label,v,thr){
-    var h='<div class="lbl">'+label+'</div><div class="tr"><i style="width:'+v+'%"></i>';
-    if(thr!=null) h+='<em style="left:'+thr+'%"><span>境目'+thr+'</span></em>';
-    return h+'</div><div class="val"><b>'+v+'</b><span>/100点</span></div>';
-  }
-
-  function showResult(){
-    var z=block('z'), s=block('s'), j=block('j'), k=Math.round(s*j/100);
-    var key=(k>=49?'R':'L')+(z>=70?'U':'D'), T=TYPES[key], low=s<=j?'s':'j';
-    var step=T.fixed||(T.step?T.step[low]:STEP[low]);
-    var lead=T.fixed?'勝ち方を言葉にするところから始めます。':
-      (s===j?'戦略の精度と実行の度合いが同じ点数のため、先に戦略の精度から手をつけます。':
-      '今回の結果では、'+BLK[low]+'（'+(low==='s'?s:j)+'点）が'+BLK[low==='s'?'j':'s']+'（'+(low==='s'?j:s)+'点）より低めです。');
-
-    var xr=k>=49?'戦略×実行が回っている':'戦略×実行が回っていない', yr=z>=70?'全員が一定の水準で売れる':'社長・エースに集中';
-    $('r-type').textContent=T.n; $('r-catch').textContent=T.c;
-    $('r-tags').innerHTML='<li><span>縦軸</span>'+yr+'</li><li><span>横軸</span>'+xr+'</li>';
-    $('r-illust').innerHTML=scene(key);
-    $('r-map').innerHTML=mapSvg(z,k,key,true)+mapSvg(z,k,key,false);
-    $('g-s').innerHTML=gauge('戦略の精度',s); $('g-j').innerHTML=gauge('実行の度合い',j);
-    $('g-k').innerHTML=gauge('成果',k,49); $('g-z').innerHTML=gauge('属人化の少なさ',z,70);
-    $('r-xres').innerHTML='成果は<b>'+k+'点</b>（'+s+'×'+j+'÷100）。境目の49点'+(k>=49?'以上なので、図の<b>右側</b>':'未満なので、図の<b>左側</b>')+'（'+xr+'）です。境目の49点は、戦略の精度と実行の度合いがどちらも70点のときの成果です。';
-    $('r-yres').innerHTML='属人化の少なさは<b>'+z+'点</b>。境目の70点'+(z>=70?'以上なので、図の<b>上側</b>':'未満なので、図の<b>下側</b>')+'（'+yr+'）です。点数が高いほど、特定の人に頼らずに売れている状態です。';
-    $('r-state').textContent=T.st; $('r-nobi').textContent=T.nb;
-    $('r-steplead').textContent=lead; $('r-step').textContent=step;
-
-    var low3=Object.keys(Q).map(Number).filter(function(id){ return adj(id)<=2; })
-      .sort(function(a,b){ return adj(a)-adj(b)||a-b; }).slice(0,3);
-    $('r-qbox').hidden=!low3.length;
-    $('r-quotes').innerHTML=low3.map(function(id){
-      return '<li>「'+Q[id].t+'」<span>「'+LB[ans[id]-1]+'」と回答</span></li>';
+  function show(){
+    J=judge(ans,pre);
+    var S=stageText(J), D=dest(J,pre);
+    $('r-stage').textContent='段階'+J.stage;
+    $('r-name').textContent=S.n; $('r-catch').textContent=S.c; $('r-state').textContent=S.st;
+    $('r-il').innerHTML=scene(S.img); $('r-stair').innerHTML=stairSvg(J.stage,J.need);
+    $('r-goal').textContent=lab(PRE,'goal',pre.goal); $('r-dh').textContent=D.h; $('r-dp').textContent=D.p; $('r-size').textContent=sizeText(J,pre);
+    var g=[['z',J.z],['s',J.s],['j',J.j]].map(function(x,i){
+      return '<div class="g"><div class="lbl">'+BLK[x[0]]+'</div><div class="tr"><i style="width:'+x[1]+'%"></i><em>'+(i===0?'<span>次の段階の目安 '+LINE+'点</span>':'')+'</em></div><div class="val"><b>'+x[1]+'</b>点</div><div class="to">'+toLine(x[1])+'</div></div>';
     }).join('');
-
-    last={key:key,name:T.n,z:z,s:s,j:j,k:k};
-    $('f-type').value=T.n; $('f-z').value=z; $('f-s').value=s; $('f-j').value=j; $('f-k').value=k;
-    $('f-ans').value=Object.keys(Q).map(Number).map(function(id){
-      return id+'. '+Q[id].t+'：'+LB[ans[id]-1]+'（'+ans[id]+'）';
-    }).join('\n');
-
-    $('dg-quiz').hidden=true; $('dg-result').hidden=false; toTop();
-    ev('diagnosis_complete',{diag_type:key,score_zokujin:z,score_senryaku:s,score_jikko:j,score_seika:k});
+    $('r-score').innerHTML=g+'<p class="rm">'+scoreNote(J,pre)+'</p>';
+    var L=lows(ans,J);
+    $('r-lowbox').hidden=!L.length;
+    $('r-quotes').innerHTML=L.map(function(i){ return '<li>「'+Q[i].t+'」<br><small>回答：'+LB[ans[i]-1]+'</small></li>'; }).join('');
+    $('r-step').textContent=first(J,pre).one;
+    $('r-sixty').textContent=sixty(J,pre);
+    $('f-post').innerHTML=chips(POST,'share','f_',J.solo?'d':'',1)+chips(POST,'stop','f_','',1)+chips(POST,'tried','f_','');
+    ev('diagnosis_complete',{diag_type:'段階'+J.stage,diag_goal:pre.goal,diag_sales:pre.sales,score_zokujin:J.z,score_senryaku:J.s,score_jikko:J.j});
   }
+  // 「特になし」と他の選択肢は同時に選べない
+  $('f-post').addEventListener('change',function(e){
+    if(e.target.name!=='f_tried'||!e.target.checked) return;
+    [].forEach.call(document.getElementsByName('f_tried'),function(x){ if(x!==e.target&&(x.value==='d'||e.target.value==='d')) x.checked=false; });
+  });
 
   $('dg-form').addEventListener('submit',function(e){
     e.preventDefault();
-    var f=this, btn=e.submitter, rt=(btn&&btn.getAttribute('data-rtype'))||'report';
-    if(!last) return;
-    $('f-rtype').value=rt;
-    $('f-subject').value='[ノビシロHP] 診断レポート希望'+(rt==='report_booking'?'＋予約':'')+'（'+last.name+'）';
-    $('f-src').value=source();
+    var f=e.target, btn=$('f-btn'), post={};
+    if(btn.disabled) return;
+    for(var k in POST) post[k]=[].filter.call(document.getElementsByName('f_'+k),function(x){ return x.checked; }).map(function(x){ return x.value; }).join(',');
+    var type='段階'+J.stage+'／'+lab(PRE,'goal',pre.goal);
+    $('f-subject').value='[ノビシロHP] 診断レポート希望（'+type+'）';
+    $('f-type').value=type; $('f-z').value=J.z; $('f-s').value=J.s; $('f-j').value=J.j;
+    $('f-ans').value=mailText(ans,pre,post); $('f-src').value=source();
     $('f-at').value=new Date(Date.now()+9*3600e3).toISOString().replace('T',' ').slice(0,16)+' JST';
-    $('f-err').style.display='none';
-    var bs=f.querySelectorAll('button[type=submit]');
-    bs.forEach(function(b){ b.disabled=true; });
-    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
-      .then(function(r){
-        if(!r.ok) throw new Error('status '+r.status);
-        ev('diagnosis_lead',{request_type:rt,diag_type:last.key});
-        f.style.display='none'; $('dg-done').style.display='block';
-        $('dg-done-bk').hidden=rt!=='report_booking';
-        if(rt==='report_booking') setTimeout(function(){ location.href=TIMEREX; },1500);
-      })
-      .catch(function(err){
-        if(window.console) console.error('Formspree error:',err);
-        $('f-err').style.display='block';
-        bs.forEach(function(b){ b.disabled=false; });
-      });
+    var fd=new FormData(f); for(k in POST) fd.delete('f_'+k);     // 選択の記号は送らず、answers の日本語だけを送る
+    btn.disabled=true; btn.textContent='送信しています'; $('f-err').style.display='none';
+    fetch(f.action,{method:'POST',body:fd,headers:{Accept:'application/json'}}).then(function(r){
+      if(!r.ok) throw 0;
+      ev('diagnosis_lead',{request_type:'report',diag_type:'段階'+J.stage,diag_goal:pre.goal});
+      f.hidden=true; $('dg-done').style.display='block'; $('dg-done').focus({preventScroll:true});
+      $('dg-done').scrollIntoView({block:'center',behavior:'smooth'});
+    }).catch(function(){ $('f-err').style.display='block'; })
+    .then(function(){ btn.disabled=false; btn.textContent='レポートを受け取る →'; });
   });
 })();
 </script>

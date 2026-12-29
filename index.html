@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>株式会社ノビシロ｜営業の仕組みづくり支援</title>
-<meta name="description" content="営業組織の属人化を、型と仕組みで超える。社長とエースに売上が集中する営業組織を専門に、エースの勝ちパターンを言語化・型化し、6ヶ月で「10人中10人が売れる」自走組織をつくる支援を行っています。">
+<meta name="description" content="営業組織の属人化を型と仕組みで超える。社長とエースに売上が集中する営業組織を専門に、エースの勝ちパターンを言語化・型化し、6ヶ月で「10人中10人が売れる」自走組織をつくる支援を行っています。">
 
 <!-- Canonical URL -->
 <link rel="canonical" href="https://nobishiro-group.com/">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="株式会社ノビシロ">
 <meta property="og:title" content="株式会社ノビシロ｜営業の仕組みづくり支援">
-<meta property="og:description" content="営業組織の属人化を、型と仕組みで超える。社長とエースに売上が集中する営業組織を専門に、6ヶ月で「10人中10人が売れる」自走組織を構築。">
+<meta property="og:description" content="営業組織の属人化を型と仕組みで超える。社長とエースに売上が集中する営業組織を専門に、6ヶ月で「10人中10人が売れる」自走組織を構築。">
 <meta property="og:url" content="https://nobishiro-group.com/">
 <meta property="og:image" content="https://nobishiro-group.com/ogp.png">
 <meta property="og:image:width" content="1090">
@@ -23,7 +23,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="株式会社ノビシロ｜営業の仕組みづくり支援">
-<meta name="twitter:description" content="営業組織の属人化を、型と仕組みで超える。社長とエースに売上が集中する営業組織専門、6ヶ月で自走組織を構築。">
+<meta name="twitter:description" content="営業組織の属人化を型と仕組みで超える。社長とエースに売上が集中する営業組織専門、6ヶ月で自走組織を構築。">
 <meta name="twitter:image" content="https://nobishiro-group.com/ogp.png">
 
 <!-- 構造化データ：Organization -->
@@ -50,7 +50,7 @@
     "postalCode": "273-0005",
     "addressCountry": "JP"
   },
-  "description": "営業組織の属人化を、型と仕組みで超える。社長とエースに売上が集中する営業組織を専門に、エースの勝ちパターンを言語化・型化し、6ヶ月で「10人中10人が売れる」自走組織をつくる支援を行っています。"
+  "description": "営業組織の属人化を型と仕組みで超える。社長とエースに売上が集中する営業組織を専門に、エースの勝ちパターンを言語化・型化し、6ヶ月で「10人中10人が売れる」自走組織をつくる支援を行っています。"
 }
 </script>
 
@@ -157,6 +157,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article-motion.css">
 <style>
 /* ============================================================
    RESET & ROOT
@@ -164,8 +165,8 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
   /* ===== BRAND TOKENS — ノビシロ レギュレーション準拠 ===== */
-  --navy:     #003399;       /* Royal Navy (Primary) */
-  --navy-h:   #002277;       /* Navy Hover */
+  --navy:     #07348B;       /* Royal Navy (Primary) */
+  --navy-h:   #052A70;       /* Navy Hover */
   --black:    #000000;       /* K100 (was #111111 Rich Black — 視認性のため純黒に変更) */
   --white:    #FFFFFF;       /* Pure White */
   --offwhite: #F5F5F2;       /* Off White */
@@ -175,10 +176,10 @@
   --orange-grad-hover:  linear-gradient(180deg, #E64A1A 0%, #C53D14 100%);
   --orange-shadow:      0 1px 0 rgba(255,255,255,.18) inset, 0 8px 24px rgba(255,87,34,.32), 0 2px 6px rgba(255,87,34,.18);
   --orange-shadow-hover:0 1px 0 rgba(255,255,255,.08) inset, 0 2px 8px rgba(255,87,34,.22), 0 1px 2px rgba(255,87,34,.14);
-  --navy-grad:          linear-gradient(180deg, #1F4FA8 0%, #003399 50%, #002277 100%);
-  --navy-grad-hover:    linear-gradient(180deg, #002277 0%, #001E68 100%);
-  --navy-shadow:        0 1px 0 rgba(255,255,255,.18) inset, 0 8px 24px rgba(0,51,153,.32), 0 2px 6px rgba(0,51,153,.18);
-  --navy-shadow-hover:  0 1px 0 rgba(255,255,255,.08) inset, 0 2px 8px rgba(0,51,153,.22), 0 1px 2px rgba(0,51,153,.14);
+  --navy-grad:          linear-gradient(180deg, #1C4792 0%, #07348B 50%, #052A70 100%);
+  --navy-grad-hover:    linear-gradient(180deg, #052A70 0%, #041F55 100%);
+  --navy-shadow:        0 1px 0 rgba(255,255,255,.18) inset, 0 8px 24px rgba(7,52,139,.32), 0 2px 6px rgba(7,52,139,.18);
+  --navy-shadow-hover:  0 1px 0 rgba(255,255,255,.08) inset, 0 2px 8px rgba(7,52,139,.22), 0 1px 2px rgba(7,52,139,.14);
   /* ===== Legacy aliases — backward compatibility ===== */
   --bg:       var(--white);
   --bg-sub:   var(--offwhite);
@@ -250,7 +251,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 #hdr.scrolled {
   height: 72px;
   background: rgba(255,255,255,.82);
-  border-bottom: 1px solid rgba(0,51,153,.1);
+  border-bottom: 1px solid rgba(7,52,139,.1);
 }
 #hdr.scrolled .logo img { height: 60px; }
 /* お問い合わせセクション到達時：薄く（被り防止） */
@@ -387,7 +388,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 /* モバイルメニュー（半透明・後ろのコンテンツが透けて見える） */
 .mobile-menu {
   position: fixed; inset: 0;
-  background: rgba(0, 51, 153, 0.78);
+  background: rgba(7, 52, 139, 0.78);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   z-index: 240;
@@ -453,7 +454,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   padding: 96px var(--pad-x) 0;
   overflow: hidden;
   position: relative;
-  background: linear-gradient(45deg, #001E5C 0%, #003399 50%, #0F4FA8 80%, #1F5FBC 100%);
+  background: linear-gradient(45deg, #052A70 0%, #07348B 50%, #1C4792 80%, #2A58A6 100%);
   color: #fff;
 }
 .hero-bg-lines {
@@ -1791,7 +1792,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 /* ============================================================
    FOOTER
 ============================================================ */
-footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var(--pad-x) 48px; }
+footer { background: #07348B; color:#fff; padding: clamp(60px,6vw,100px) var(--pad-x) 48px; }
 .footer-top {
   max-width:var(--max-w); margin:0 auto;
   display: flex; flex-direction: column; align-items: center;
@@ -2010,8 +2011,8 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
 }
 /* Placeholder when SVG not yet downloaded */
 .problem-illust.placeholder {
-  background: rgba(0,51,153,.04);
-  border: 1px dashed rgba(0,51,153,.2);
+  background: rgba(7,52,139,.04);
+  border: 1px dashed rgba(7,52,139,.2);
   font-size: 14px;
   color: var(--ink-light);
   letter-spacing: .04em;
@@ -2102,8 +2103,8 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
 /* === エビデンスデータ表示（属人化＝中核課題、付加価値額の比較） === */
 .why-data-block {
   background: transparent;
-  border-top: 1px solid rgba(0,51,153,.18);
-  border-bottom: 1px solid rgba(0,51,153,.18);
+  border-top: 1px solid rgba(7,52,139,.18);
+  border-bottom: 1px solid rgba(7,52,139,.18);
   padding: 28px 4px 24px;
   margin-bottom: 28px;
 }
@@ -2159,7 +2160,7 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
 }
 .why-bar-track {
   height: 14px;
-  background: rgba(0,51,153,.08);
+  background: rgba(7,52,139,.08);
   border-radius: 999px;
   overflow: hidden;
   position: relative;
@@ -2175,7 +2176,7 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
 }
 .why-bar-low {
   width: 36%;
-  background: rgba(0,51,153,.28);
+  background: rgba(7,52,139,.28);
 }
 .why-bar-value {
   font-family: var(--font-en);
@@ -2280,7 +2281,7 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
   height: 48px;
   border-radius: 50%;
   background: rgba(255,255,255,.92);
-  border: 1px solid rgba(0,51,153,.15);
+  border: 1px solid rgba(7,52,139,.15);
   color: var(--navy);
   display: flex; align-items: center; justify-content: center;
   cursor: pointer;
@@ -2300,7 +2301,7 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
 #back-to-top:hover {
   background: var(--navy);
   color: #fff;
-  box-shadow: 0 8px 24px rgba(0,51,153,.18);
+  box-shadow: 0 8px 24px rgba(7,52,139,.18);
 }
 #back-to-top svg {
   width: 18px; height: 18px;
@@ -2312,6 +2313,33 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
 @media (max-width: 768px) {
   #back-to-top { bottom: 20px; right: 20px; width: 44px; height: 44px; }
 }
+
+/* === スマホ下の予約帯（12/6）。ファーストビューを過ぎたら出し、申込み欄・お問い合わせ・フッターが見えている間は隠す === */
+#sp_bar { display: none; }
+@media (max-width: 960px) {
+  #sp_bar {
+    display: block;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 140;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255,255,255,.94);
+    border-top: 1px solid rgba(7,52,139,.10);
+    box-shadow: 0 -6px 20px rgba(7,52,139,.08);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    transform: translateY(110%); visibility: hidden;
+    transition: transform .35s var(--ease), visibility .35s;
+  }
+  #sp_bar.show { transform: translateY(0); visibility: visible; }
+  #sp_bar a {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    max-width: 480px; margin: 0 auto; height: 50px; border-radius: 999px;
+    background: var(--orange-grad); box-shadow: var(--orange-shadow);
+    color: #fff; font-weight: 700; font-size: 15px; letter-spacing: .06em; text-decoration: none;
+  }
+  body.sp-bar-on #back-to-top { bottom: calc(86px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) { #sp_bar { transition: none; } }
+/* 申込み欄の右側が出てくる前（右から寄ってくる演出）に画面の外へはみ出し、スマホで横にぶれるのを止める */
+.cta-section { overflow-x: clip; }
 
 /* === eyebrowテキストサイズを大きく（v_sucmof内の各セクション見出し） === */
 .sucmof-sec-head .eyebrow,
@@ -2390,8 +2418,8 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
   width: auto; height: auto;
 }
 .mistake-illust.placeholder {
-  background: rgba(0,51,153,.04);
-  border: 1px dashed rgba(0,51,153,.2);
+  background: rgba(7,52,139,.04);
+  border: 1px dashed rgba(7,52,139,.2);
   font-size: 14px;
   color: var(--ink-light);
   letter-spacing: .04em;
@@ -2735,7 +2763,7 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
 }
 .service-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 32px rgba(0,51,153,.10);
+  box-shadow: 0 8px 32px rgba(7,52,139,.10);
 }
 .service-card-illust {
   height: 180px;
@@ -2749,8 +2777,8 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
 }
 .service-card-illust.placeholder {
   width: 100%;
-  background: rgba(0,51,153,.04);
-  border: 1px dashed rgba(0,51,153,.2);
+  background: rgba(7,52,139,.04);
+  border: 1px dashed rgba(7,52,139,.2);
   font-size: 14px;
   color: var(--ink-light);
   letter-spacing: .04em;
@@ -2803,8 +2831,8 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
 }
 .reason-card-illust.placeholder {
   width: 100%;
-  background: rgba(0,51,153,.04);
-  border: 1px dashed rgba(0,51,153,.2);
+  background: rgba(7,52,139,.04);
+  border: 1px dashed rgba(7,52,139,.2);
   font-size: 14px;
   color: var(--ink-light);
   letter-spacing: .04em;
@@ -2867,7 +2895,7 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
   margin: 0 auto 22px;
   width: 96px; height: 96px;
   color: var(--navy);
-  background: rgba(0,51,153,.04);
+  background: rgba(7,52,139,.04);
   border-radius: 50%;
 }
 .flow-card-illust svg {
@@ -3031,7 +3059,7 @@ footer { background: var(--navy); color:#fff; padding: clamp(60px,6vw,100px) var
 /* === NEWS（お知らせ・掲載情報／独立セクション） === */
 .news-list { max-width: 880px; margin: 0 auto; border-top: 1px solid var(--rule); }
 .news-item { display: block; padding: 26px 6px; border-bottom: 1px solid var(--rule); transition: background .3s; }
-a.news-item:hover { background: rgba(0,51,153,.04); }
+a.news-item:hover { background: rgba(7,52,139,.04); }
 a.news-item:hover .news-title { color: var(--navy); }
 .news-meta { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
 .news-date { font-family: var(--font-en); font-weight: 500; font-size: 13px; color: var(--ink-light); letter-spacing: .04em; }
@@ -3042,6 +3070,323 @@ a.news-item:hover .news-title { color: var(--navy); }
 .news-more a { font-size: 15px; font-weight: 700; color: var(--navy); display: inline-flex; align-items: center; gap: 8px; transition: opacity .3s; }
 .news-more a:hover { opacity: .7; }
 .news-more svg { width: 22px; height: 19px; }
+
+/* ============================================================
+   トップの見直し（12/6）：見出しの型・数字の帯・事例の並び・問題の統合
+============================================================ */
+/* --- 見出しの型（会社概要ページと同じ：オレンジの英字ラベル＋背景のうすい英字） --- */
+.sucmof-sec:has(.sec-tag), .profile-top { overflow-x: clip; }
+.sec-tag { position: relative; text-align: left; }
+.sec-tag::before {
+  content: attr(data-en); position: absolute; right: -.04em; top: 50%; transform: translateY(-50%);
+  font-family: var(--font-en); font-weight: 900; font-size: clamp(56px, 11vw, 168px); line-height: 1;
+  letter-spacing: -.03em; white-space: nowrap; color: rgba(7,52,139,.06); pointer-events: none; z-index: 0;
+}
+.sec-tag > * { position: relative; z-index: 1; }
+.sec-tag .mvv-tag { margin-bottom: 18px; }
+.mvv-tag .en {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--font-en); font-weight: 800; font-size: 13px; letter-spacing: .24em; color: var(--orange);
+}
+.mvv-tag .en::before { content: ""; width: 28px; height: 3px; background: var(--orange); transform: skewX(-20deg); }
+.sec-tag .sec-h2 { color: var(--ink); }
+.sec-tag .sec-lead { margin: 20px 0 0 !important; max-width: 760px !important; }
+.sucmof-sec-head.sec-tag { margin-bottom: clamp(40px, 5vw, 64px); }
+.profile-head.sec-tag { margin-bottom: 48px !important; }
+.faq .sec-tag, .news-sec .sec-tag { max-width: 920px; margin-left: auto; margin-right: auto; }
+
+/* --- 数字の帯（.kpi を4つ横並びに） --- */
+.achievements { padding-top: clamp(64px, 7vw, 100px); padding-bottom: clamp(40px, 4vw, 56px); }
+.kpi-strip { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); margin: 0; }
+.kpi-strip .kpi-item { padding: 26px 24px 30px; }
+.kpi-strip .kpi-item + .kpi-item { border-top: none; border-left: 1px solid var(--rule); }
+.kpi-strip .kpi-ttl { font-size: 14px; margin-bottom: 14px; gap: 10px; }
+.kpi-strip .kpi-row { grid-template-columns: auto 30px auto; justify-content: start; gap: 12px; }
+.kpi-strip .kpi-b .v { font-size: 24px; }
+.kpi-strip .kpi-a .v { font-size: 46px; }
+.kpi-strip .kpi-arr { align-self: end; margin: 0 0 9px; }
+.achievements .achievements-note { margin-top: 12px; }
+@media (max-width: 1060px) {
+  .kpi-strip { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .kpi-strip .kpi-item:nth-child(3) { border-left: none; }
+  .kpi-strip .kpi-item:nth-child(n+3) { border-top: 1px solid var(--rule); }
+}
+@media (max-width: 600px) {
+  .kpi-strip { grid-template-columns: 1fr; }
+  .kpi-strip .kpi-item { padding: 16px 20px 18px; display: grid; grid-template-columns: 66px minmax(0,1fr); align-items: end; gap: 0 8px; }
+  .kpi-strip .kpi-item + .kpi-item { border-left: none; border-top: 1px solid var(--rule); }
+  .kpi-strip .kpi-ttl { margin: 0 0 4px; font-size: 13px; flex-direction: column; gap: 2px; align-self: center; }
+  .kpi-strip .kpi-row { grid-template-columns: 70px 30px auto; justify-content: start; gap: 9px; }
+  .kpi-strip .kpi-b { text-align: right; }
+  .kpi-strip .kpi-arr { margin-bottom: 5px; }
+  .kpi-strip .kpi-b .v { font-size: 19px; }
+  .kpi-strip .kpi-a .v { font-size: 34px; }
+  .kpi-strip .kpi-row .kpi-tag { font-size: 10px; margin-bottom: 4px; }
+}
+
+/* --- 導入事例（PCは4列、スマホは横スワイプ） --- */
+.achievements + .top-case { padding-top: clamp(48px, 5vw, 72px); }
+.tc-rail { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 28px; }
+.tc-c { display: flex; flex-direction: column; border-top: 2px solid var(--navy); padding-top: 20px; color: inherit; text-decoration: none; }
+.tc-ph { aspect-ratio: 16/10; overflow: hidden; background: #E8ECF6; clip-path: polygon(6% 0,100% 0,94% 100%,0 100%); }
+.tc-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tc-c .tc-co { font-size: 13px; margin: 14px 0 6px; line-height: 1.6; }
+.tc-t { font-family: var(--font-ja); font-weight: 900; font-size: 16px; line-height: 1.7; transition: color .3s; }
+.tc-c:hover .tc-t { color: var(--navy); }
+.tc-c .tc-more { margin-top: auto; padding-top: 16px; font-size: 14px; }
+.tc-c:hover .tc-more::after { width: 52px; }
+.tc-hint { display: none; }
+.top-case .tc-list-link { max-width: none; margin-top: 36px; }
+@media (max-width: 1100px) { .tc-rail { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 44px 28px; } }
+@media (max-width: 760px) {
+  .tc-rail {
+    display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+    margin: 0 calc(var(--pad-x) * -1); padding: 0 var(--pad-x) 6px; scroll-padding: 0 var(--pad-x);
+    scrollbar-width: none;
+  }
+  .tc-rail::-webkit-scrollbar { display: none; }
+  .tc-c { flex: 0 0 82%; scroll-snap-align: start; }
+  .tc-hint { display: block; margin-top: 14px; font-size: 12px; color: var(--ink-light); text-align: right; }
+  .top-case .tc-list-link { margin-top: 20px; }
+}
+
+/* --- 問題提示（3つの問題・根本原因・よくある間違いを1つに） --- */
+.three-problems .problems-grid { margin-top: 0; gap: 20px; }
+.three-problems .problem-card { padding: 28px 26px 30px; }
+.three-problems .problem-cat { font-size: 14px; margin-bottom: 8px; }
+.three-problems .problem-main { min-height: 0; margin-bottom: 14px; font-size: clamp(17px, 1.6vw, 20px); }
+.three-problems .problem-illust { height: 104px; margin-bottom: 16px; }
+.three-problems .problem-list { gap: 8px; }
+.three-problems .problem-list li { font-size: 15px; min-height: 0; line-height: 1.65; }
+.pb-why, .pb-mis { margin-top: clamp(40px, 5vw, 56px); }
+.pb-why { background: #fff; border-top: 3px solid var(--navy); padding: 30px clamp(20px, 3vw, 40px) 26px; }
+.pb-lb { font-size: 13px; font-weight: 700; color: var(--ink-light); letter-spacing: .08em; margin-bottom: 6px; }
+.pb-h3 { font-family: var(--font-ja); font-weight: 900; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.5; color: var(--ink); }
+.pb-h3 .accent { color: var(--navy); }
+.pb-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 20px; border-top: 1px solid var(--rule); }
+.pb-fact { padding: 20px 0 0; }
+.pb-fact + .pb-fact { border-left: 1px solid var(--rule); padding-left: clamp(20px, 3vw, 40px); }
+.pb-fact:first-child { padding-right: clamp(20px, 3vw, 40px); }
+.pb-num { font-family: var(--font-en); font-weight: 800; font-size: 40px; line-height: 1.1; color: var(--navy); }
+.pb-num small { font-family: var(--font-ja); font-size: 15px; font-weight: 700; color: var(--ink); margin-left: 6px; }
+.pb-tx { font-size: 15px; line-height: 1.7; color: var(--ink-mid); margin-top: 4px; }
+.pb-tx strong { color: var(--ink); }
+.pb-tx-top { margin: 0 0 8px; font-size: 13px; }
+.pb-cmp { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 8px 0; border-bottom: 1px dashed var(--rule); font-size: 14px; color: var(--ink-mid); }
+.pb-cmp b { flex: none; font-size: 15px; color: var(--ink-light); }
+.pb-cmp b.up { color: var(--navy); font-size: 17px; }
+.pb-cmp strong { color: var(--ink); }
+.pb-src { margin-top: 10px; font-size: 11px; line-height: 1.7; color: var(--ink-light); }
+.pb-src a { color: var(--ink-light); text-decoration: underline; }
+.pb-lead { margin-top: 6px; font-size: 15px; color: var(--ink-mid); }
+.pb-mis-list { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
+.pb-mis-list li { background: #fff; padding: 20px 22px 22px; border-left: 3px solid var(--navy); }
+.pb-mis-list .no { display: block; font-family: var(--font-en); font-weight: 800; font-size: 12px; letter-spacing: .16em; color: var(--orange); margin-bottom: 6px; }
+.pb-mis-list b { display: block; font-size: 16px; line-height: 1.55; color: var(--ink); }
+.pb-mis-list p { margin-top: 8px; font-size: 14px; line-height: 1.75; color: var(--ink-mid); }
+@media (max-width: 960px) {
+  .pb-facts { grid-template-columns: 1fr; }
+  .pb-fact + .pb-fact { border-left: none; padding-left: 0; border-top: 1px solid var(--rule); margin-top: 18px; }
+  .pb-fact:first-child { padding-right: 0; }
+  .pb-mis-list { grid-template-columns: 1fr; gap: 12px; }
+}
+@media (max-width: 600px) {
+  .three-problems .problem-card { padding: 22px 20px 24px; text-align: left; display: grid; grid-template-columns: 1fr 88px; gap: 0 12px; }
+  .three-problems .problem-cat, .three-problems .problem-main, .three-problems .problem-list { grid-column: 1 / -1; }
+  .three-problems .problem-cat { grid-column: 1; grid-row: 1; }
+  .three-problems .problem-main { grid-column: 1; grid-row: 2; align-self: start; }
+  .three-problems .problem-illust { grid-column: 2; grid-row: 1 / 3; height: 80px; margin: 0; padding: 0; }
+  .three-problems .problem-list { grid-row: 3; margin-top: 12px; }
+}
+
+/* ============================================================
+   スマホで短く（12/6）：4ステップは縦のタイムライン、選ばれる理由は横スワイプ、導入の流れは小さなリスト
+============================================================ */
+@media (max-width: 768px) {
+  /* --- 4つのステップ：1枚の白い箱に、番号と線でつないだタイムライン --- */
+  .steps-row {
+    background: #fff; border-radius: 8px; box-shadow: 0 2px 16px rgba(0,0,0,.04);
+    padding: 26px 20px 4px;
+  }
+  .step-arrow, .step-card-icon { display: none; }
+  .step-card {
+    display: grid; grid-template-columns: 52px minmax(0,1fr); column-gap: 14px;
+    background: none; box-shadow: none; border-radius: 0; padding: 0 0 24px;
+  }
+  .step-card::before {
+    content: ""; position: absolute; left: 25px; top: 46px; bottom: 8px; width: 2px;
+    background: rgba(7,52,139,.16);
+  }
+  .step-card:last-child::before { display: none; }
+  .step-card-num { grid-column: 1; grid-row: 1 / span 3; font-size: 38px; text-align: center; margin: 0; padding-top: 2px; }
+  .step-card-period { grid-column: 2; border-top: none; padding-top: 0; margin-bottom: 6px; font-size: 12px; }
+  .step-card-title { grid-column: 2; min-height: 0; font-size: 18px; margin: 0 0 4px; }
+  .step-card-desc { grid-column: 2; font-size: 14px; line-height: 1.7; }
+
+  /* --- 導入までの流れ：1枚の白い箱に、アイコン＋見出し＋1行の横並びリスト --- */
+  .flow-row {
+    counter-reset: flow;
+    background: #fff; border-radius: 8px; box-shadow: 0 2px 16px rgba(0,0,0,.04);
+    padding: 4px 20px;
+  }
+  .flow-arrow { display: none; }
+  .flow-card {
+    display: grid; grid-template-columns: 52px minmax(0,1fr); column-gap: 14px; align-items: center;
+    text-align: left; background: none; box-shadow: none; border-radius: 0; padding: 18px 0;
+  }
+  .flow-card ~ .flow-card { border-top: 1px solid var(--rule); }
+  .flow-card-illust { grid-row: 1 / span 2; width: 52px; height: 52px; margin: 0; align-self: start; }
+  .flow-card-illust svg { width: 32px; height: 32px; }
+  .flow-card-title { display: block; min-height: 0; font-size: 16px; margin: 0 0 3px; }
+  .flow-card-title br { display: none; }
+  .flow-card-title::before {
+    counter-increment: flow; content: "STEP " counter(flow); display: block; margin-bottom: 2px;
+    font-family: var(--font-en); font-weight: 800; font-size: 11px; letter-spacing: .16em; color: var(--orange);
+  }
+  .flow-card-desc { font-size: 13px; }
+}
+@media (max-width: 760px) {
+  /* --- 選ばれる理由：お客さまの変化と同じ横スワイプ --- */
+  .reasons-grid {
+    display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+    margin: 0 calc(var(--pad-x) * -1); padding: 0 var(--pad-x) 6px; scroll-padding: 0 var(--pad-x);
+    scrollbar-width: none;
+  }
+  .reasons-grid::-webkit-scrollbar { display: none; }
+  .reason-card { flex: 0 0 88%; scroll-snap-align: start; padding: 28px 18px 30px; gap: 14px; }
+  .reasons-grid .reason-card.rv { opacity: 1; transform: none; transition: none; }
+  .reason-card-illust { height: 140px; }
+  .reason-card-title { min-height: 0; font-size: 17px; }
+  .reason-card-text { font-size: 15px; line-height: 1.85; }
+}
+
+/* ============================================================
+   メディア出演・掲載の1行（12/6）：ファーストビュー直下。写真は小さく1枚、押すとJ:COM出演のお知らせへ
+============================================================ */
+.media-strip { background:#fff; border-bottom:1px solid var(--rule); padding:0 var(--pad-x); }
+.media-strip-inner { max-width:var(--max-w); margin:0 auto; padding:36px 0; display:grid; grid-template-columns:minmax(0,340px) minmax(0,1fr); gap:40px; align-items:center; }
+.media-strip-photo { display:block; aspect-ratio:16/9; border-radius:6px; overflow:hidden; box-shadow:0 4px 20px rgba(0,0,0,.10); }
+.media-strip-photo img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .4s; }
+.media-strip-photo:hover img { transform:scale(1.03); }
+.media-strip-body { min-width:0; }
+.media-strip-label { margin:0 0 16px; font-size:15px; font-weight:700; color:var(--ink); display:flex; align-items:baseline; gap:12px; }
+.media-strip-label .en { font-family:var(--font-en); font-size:12px; font-weight:800; letter-spacing:.2em; color:var(--orange); }
+.media-strip-list { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
+.media-strip-list li + li { border-left:1px solid var(--rule); }
+.media-strip-list a { display:flex; flex-direction:column; gap:6px; height:100%; padding:4px 22px; color:inherit; text-decoration:none; }
+.media-strip-list li:first-child a { padding-left:0; }
+.media-strip-list li:last-child a { padding-right:0; }
+.ms-meta { display:flex; align-items:center; gap:10px; }
+.ms-date { font-family:var(--font-en); font-size:12px; color:var(--ink-light); }
+.ms-name { font-size:17px; font-weight:800; color:var(--navy); line-height:1.5; }
+.ms-name .ext { font-family:var(--font-en); font-size:12px; font-weight:500; color:var(--ink-light); margin-left:6px; }
+.ms-title { font-size:13px; line-height:1.7; color:var(--ink-light); }
+.media-strip-list a:hover .ms-name { text-decoration:underline; text-underline-offset:4px; }
+@media (max-width: 960px) {
+  .media-strip-inner { grid-template-columns:minmax(0,1fr); gap:22px; padding:28px 0; }
+  .media-strip-photo { max-width:520px; }
+}
+@media (max-width: 768px) {
+  .media-strip-inner { padding:24px 0 20px; gap:18px; }
+  .media-strip-label { margin-bottom:6px; }
+  .media-strip-list { grid-template-columns:minmax(0,1fr); }
+  .media-strip-list li + li { border-left:none; border-top:1px solid var(--rule); }
+  .media-strip-list a, .media-strip-list li:first-child a, .media-strip-list li:last-child a { padding:12px 0; gap:3px; }
+  .ms-name { font-size:16px; }
+  .ms-title { font-size:12.5px; }
+}
+
+/* ============================================================
+   ヒーロー：伸びしろの線（12/6 v2）
+   左下で束になった線（いまの組織）が、右へ行くほど広がりながら上へ伸びる。
+   1本だけでなく全員が伸びる＝10人中10人。線が向かう右上の余白がノビシロ。
+   図の注釈は付けない。動きは線が左から右へ1回現れるだけ
+============================================================ */
+.hero.hero-nb {
+  height: calc(100svh - 76px);
+  min-height: 600px; max-height: 920px;
+  align-items: stretch; text-align: left;
+  padding: 96px var(--pad-x) 0;
+  background:
+    radial-gradient(55% 75% at 92% 4%, rgba(86,140,235,.42) 0%, rgba(86,140,235,0) 70%),
+    radial-gradient(45% 55% at 0% 100%, rgba(2,16,52,.55) 0%, rgba(2,16,52,0) 70%),
+    linear-gradient(165deg, #0A3A94 0%, #07348B 38%, #052A70 100%);
+  isolation: isolate;
+}
+/* 紙のようなざらつき（のっぺり感を消す） */
+.hero.hero-nb::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: .07; mix-blend-mode: overlay;
+}
+.hero-nb .hero-text {
+  width: 100%; max-width: var(--max-w); margin: 0 auto;
+  align-items: flex-start; justify-content: center;
+  padding: 0 0 4vh; flex: 1; z-index: 3;
+}
+.hero-nb .hero-text > * { max-width: 620px; }
+.hero-nb .hero-kicker {
+  position: relative; display: block;
+  font-size: clamp(14px, 1.1vw, 15.5px); font-weight: 500; line-height: 1.9;
+  color: rgba(255,255,255,.82); letter-spacing: .04em;
+  padding: 0 0 0 52px; margin-bottom: 30px; border: none;
+}
+.hero-nb .hero-kicker::before {
+  content: ""; position: absolute; left: 0; top: .95em; width: 36px; height: 1px;
+  background: var(--orange);
+}
+.hero-nb .hero-kicker .accent { font-size: 1.2em; }
+.hero-nb .hero-h1 { font-size: clamp(44px, 6vw, 88px); margin-bottom: 28px; text-shadow: 0 2px 30px rgba(2,16,52,.35); }
+.hero-nb .hero-sub { margin: 0 0 40px; font-size: clamp(17px, 1.4vw, 20px); }
+/* 線：ヒーロー全面。文字の下は薄く、右へ行くほどはっきり */
+.hero-nb-lines {
+  position: absolute; z-index: 2; pointer-events: none;
+  left: 0; right: 0; top: 96px; bottom: 0;
+  -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,.35) 0%, rgba(0,0,0,.6) 35%, #000 60%);
+          mask-image: linear-gradient(to right, rgba(0,0,0,.35) 0%, rgba(0,0,0,.6) 35%, #000 60%);
+}
+.hero-nb-lines svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.hero-nb-lines path { vector-effect: non-scaling-stroke; }
+.nb-lead-glow { vector-effect: none !important; }
+.hero-nb-lines svg { clip-path: inset(0 100% 0 0); animation: nb-wipe 2.4s cubic-bezier(.65,0,.2,1) .25s forwards; }
+@keyframes nb-wipe { to { clip-path: inset(0 0 0 0); } }
+/* 理念：線がこれから伸びていく余白（束の上・扇の手前）に縦書きで置く */
+.hero-nb-phil {
+  position: absolute; z-index: 3; top: 16%; left: 61%;
+  writing-mode: vertical-rl; margin: 0;
+  display: flex; gap: 14px; align-items: flex-start;
+  font-family: var(--font-ja); font-weight: 700; color: rgba(255,255,255,.88);
+  font-size: clamp(20px, 1.75vw, 26px); letter-spacing: .26em; line-height: 1;
+  text-shadow: 0 0 18px rgba(2,16,52,.6);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-nb-lines svg { animation: none; clip-path: none; }
+}
+@media (max-width: 1240px) and (min-width: 961px) {
+  .hero-nb-phil { left: 55%; top: 15%; }
+  .hero-nb-lines { -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,.25) 0%, rgba(0,0,0,.45) 45%, #000 70%); mask-image: linear-gradient(to right, rgba(0,0,0,.25) 0%, rgba(0,0,0,.45) 45%, #000 70%); }
+}
+/* スマホ・タブレット：文字 → 線（下に帯で）→ 理念を横書きで線の右下に */
+@media (max-width: 960px) {
+  .hero.hero-nb { height: auto; min-height: 0; max-height: none; padding: 92px var(--pad-x) 0; }
+  .hero-nb .hero-text { display: flex; flex-direction: column; padding: 24px 0 0; flex: none; }
+  .hero-nb .hero-kicker { font-size: 13px; padding-left: 34px; margin-bottom: 20px; }
+  .hero-nb .hero-kicker::before { width: 22px; }
+  .hero-nb .hero-h1 { font-size: clamp(38px, 10.5vw, 56px); margin-bottom: 16px; }
+  .hero-nb .hero-sub { font-size: 15px; margin-bottom: 28px; }
+  .hero-nb .hero-cta-row { margin: 0; }
+  .hero-nb-lines {
+    position: relative; top: auto; left: auto; right: auto; bottom: auto;
+    height: clamp(190px, 44vw, 330px); margin: 8px calc(var(--pad-x) * -1) 0;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 30%); mask-image: linear-gradient(to bottom, transparent 0, #000 30%);
+  }
+  /* 理念：PCと同じく、束の上で線がこれから伸びていく左側の余白に置く */
+  .hero-nb-phil {
+    top: auto; right: auto; left: var(--pad-x); bottom: calc(clamp(190px, 44vw, 330px) * .42);
+    writing-mode: horizontal-tb; flex-direction: column; align-items: flex-start; gap: 8px;
+    font-size: clamp(17px, 4.6vw, 24px); letter-spacing: .1em;
+  }
+}
 </style>
 
 <!-- Google tag (gtag.js) - GA4 -->
@@ -3150,20 +3495,12 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </nav>
 </div>
 
-<section class="hero" id="top">
-  <div class="hero-bg-lines" aria-hidden="true">
-    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-      <path d="M-100,820 Q300,720 650,520 T1550,140" stroke="rgba(255,255,255,.10)" stroke-width="1.4" fill="none"/>
-      <path d="M-100,880 Q400,780 750,580 T1550,210" stroke="rgba(255,255,255,.07)" stroke-width="1.2" fill="none"/>
-      <path d="M-100,720 Q250,660 550,460 T1550,80" stroke="rgba(255,255,255,.05)" stroke-width="1" fill="none"/>
-      <path d="M-100,950 Q500,860 850,640 T1550,280" stroke="rgba(255,255,255,.04)" stroke-width="1" fill="none"/>
-    </svg>
-  </div>
-  <div class="hero-text rv">
-    <div class="hero-kicker">
+<section class="hero hero-nb" id="top">
+  <div class="hero-text">
+    <p class="hero-kicker">
       売上の7割を、社長とエース1〜2名で作っている<br>
       「<span class="accent">エース依存</span>」の営業組織専門
-    </div>
+    </p>
     <h1 class="hero-h1">
       <span class="accent">属人化</span><span class="hira-sm">を</span><br>
       <span class="fwd">型</span><span class="hira-sm">と</span><span class="fwd">仕組み</span><span class="hira-sm">で</span><br>
@@ -3177,15 +3514,180 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <a href="#cta" class="hero-btn">無料診断を予約する <span>→</span></a>
     </div>
   </div>
+  <!-- 伸びしろの線（12/6 v2）：束になった線が広がりながら伸びる。全員が伸びる＝10人中10人。数字・注釈は付けない -->
+  <div class="hero-nb-lines" aria-hidden="true">
+    <svg viewBox="0 0 1000 600" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs><filter id="nbGlow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+      <g class="nb-strands" fill="none" stroke="#fff" stroke-width="1">
+        <path d="M-10,565.0 L494.7,565.0 C793.6,565.0 917.2,441.3 1010,424.4" stroke-opacity="0.11"/>
+        <path d="M-10,564.4 L481.5,564.4 C788.1,564.4 914.9,425.2 1010,406.2" stroke-opacity="0.11"/>
+        <path d="M-10,563.8 L475.5,563.8 C785.5,563.8 913.8,403.3 1010,381.4" stroke-opacity="0.10"/>
+        <path d="M-10,563.1 L481.1,563.1 C787.9,563.1 914.8,375.6 1010,350.0" stroke-opacity="0.12"/>
+        <path d="M-10,562.5 L475.2,562.5 C785.4,562.5 913.7,364.7 1010,337.7" stroke-opacity="0.14"/>
+        <path d="M-10,561.9 L463.6,561.9 C780.5,561.9 911.6,340.4 1010,310.2" stroke-opacity="0.23"/>
+        <path d="M-10,561.2 L468.6,561.2 C782.6,561.2 912.5,315.6 1010,282.1" stroke-opacity="0.25"/>
+        <path d="M-10,560.6 L447.0,560.6 C773.5,560.6 908.7,300.6 1010,265.1" stroke-opacity="0.21"/>
+        <path d="M-10,560.0 L444.3,560.0 C772.4,560.0 908.2,268.6 1010,228.9" stroke-opacity="0.23"/>
+        <path d="M-10,559.4 L458.9,559.4 C778.5,559.4 910.8,248.0 1010,205.5" stroke-opacity="0.28"/>
+        <path d="M-10,558.8 L447.9,558.8 C773.9,558.8 908.8,229.2 1010,184.2" stroke-opacity="0.29"/>
+        <path d="M-10,558.1 L425.0,558.1 C764.3,558.1 904.7,203.2 1010,154.8" stroke-opacity="0.28"/>
+        <path d="M-10,557.5 L437.9,557.5 C769.7,557.5 907.0,186.9 1010,136.3" stroke-opacity="0.31"/>
+        <path d="M-10,556.9 L429.4,556.9 C766.2,556.9 905.5,165.7 1010,112.4" stroke-opacity="0.33"/>
+        <path d="M-10,556.2 L430.1,556.2 C766.4,556.2 905.6,147.7 1010,91.9" stroke-opacity="0.34"/>
+        <path d="M-10,555.6 L417.9,555.6 C761.3,555.6 903.4,123.7 1010,64.8" stroke-opacity="0.41"/>
+        <path d="M-10,555.0 L416.9,555.0 C760.9,555.0 903.2,98.8 1010,36.6" stroke-opacity="0.44"/>
+      </g>
+      <path class="nb-lead-glow" d="M-10,555 L400,555 C753.8,555 900.2,78.9 1010,14" fill="none" stroke="#FF5722" stroke-width="10" stroke-opacity=".45" filter="url(#nbGlow)"/>
+      <path class="nb-lead" d="M-10,555 L400,555 C753.8,555 900.2,78.9 1010,14" fill="none" stroke="#FF5722" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <p class="hero-nb-phil">「ノビシロ」のない組織は、ない。</p>
 </section>
 
 <!-- ====================================================
-     02. 3つの課題提示 ／ サクモフ式カード型
+     01a. メディア出演・掲載（ファーストビュー直下の1行。J:COMの写真は使用の了解あり）
+==================================================== -->
+<aside class="media-strip" aria-label="メディア出演・掲載">
+  <div class="media-strip-inner">
+    <a class="media-strip-photo" href="news-20260828-chibaste.html"><img src="news-20260828-chibaste.webp" width="828" height="457" alt="J:COM「ちばステLIVE！」に生出演する株式会社ノビシロ代表の土屋" decoding="async"></a>
+    <div class="media-strip-body">
+      <p class="media-strip-label"><span class="en">MEDIA</span>メディア出演・掲載</p>
+      <ul class="media-strip-list">
+        <li><a href="news-20260828-chibaste.html">
+          <span class="ms-meta"><span class="news-cat">テレビ出演</span><span class="ms-date">2026.08</span></span>
+          <span class="ms-name">J:COM「ちばステLIVE！」</span>
+          <span class="ms-title">生放送に出演し「売れる組織をつくるために必要なこと」をお話ししました</span>
+        </a></li>
+        <li><a href="https://the-next-generation.jp/2026/09/04/%e3%80%8c%e3%83%8e%e3%83%93%e3%82%b7%e3%83%ad%e3%80%8d%e3%81%ae%e3%81%aa%e3%81%84%e4%ba%ba%e3%81%af%e3%80%81%e3%81%84%e3%81%aa%e3%81%84/" target="_blank" rel="noopener">
+          <span class="ms-meta"><span class="news-cat">メディア掲載</span><span class="ms-date">2026.09</span></span>
+          <span class="ms-name">THE NEXT GENERATION<span class="ext">↗</span></span>
+          <span class="ms-title">経営者インタビュー「『ノビシロ』のない人は、いない」</span>
+        </a></li>
+        <li><a href="https://kigyo-meikan.com/archives/tsuchiya_tomohiko/" target="_blank" rel="noopener">
+          <span class="ms-meta"><span class="news-cat">メディア掲載</span><span class="ms-date">2026.11</span></span>
+          <span class="ms-name">企業名鑑<span class="ext">↗</span></span>
+          <span class="ms-title">取材記事「エース頼みの営業を、組織の力に変える」</span>
+        </a></li>
+      </ul>
+    </div>
+  </div>
+</aside>
+
+<!-- ====================================================
+     01b. プロジェクト事例の数字（ファーストビューの直後に置く）
+==================================================== -->
+<section class="achievements sucmof-sec" id="achievements">
+  <div class="sucmof-inner">
+    <div class="sucmof-sec-head sec-tag rv" data-en="RESULTS">
+      <div class="mvv-tag"><span class="en">RESULTS</span></div>
+      <h2 class="sec-h2"><span class="accent">"売<span class="hira-sm">れる</span>組織"</span><span class="hira-sm">を</span>構築<span class="hira-sm">してきた</span><br>プロジェクト事例</h2>
+      <p class="sec-lead">業界・規模を問わず、属人化に向き合い<br>"自走する売れる組織"を構築してきました</p>
+    </div>
+    <div class="kpi kpi-strip" role="group" aria-label="プロジェクト事例の数字の変化">
+      <div class="kpi-item">
+        <p class="kpi-ttl"><span class="no">01</span>BtoB営業</p>
+        <div class="kpi-row">
+          <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">700<small>万円</small></span></div>
+          <span class="kpi-arr" aria-hidden="true"></span>
+          <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">6<small>億円</small></span></div>
+        </div>
+      </div>
+      <div class="kpi-item">
+        <p class="kpi-ttl"><span class="no">02</span>BtoC営業</p>
+        <div class="kpi-row">
+          <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">6<small>億円</small></span></div>
+          <span class="kpi-arr" aria-hidden="true"></span>
+          <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">36<small>億円</small></span></div>
+        </div>
+      </div>
+      <div class="kpi-item">
+        <p class="kpi-ttl"><span class="no">03</span>BtoB営業</p>
+        <div class="kpi-row">
+          <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">8<small>億円</small></span></div>
+          <span class="kpi-arr" aria-hidden="true"></span>
+          <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">16<small>億円</small></span></div>
+        </div>
+      </div>
+      <div class="kpi-item">
+        <p class="kpi-ttl"><span class="no">04</span>BtoB営業</p>
+        <div class="kpi-row">
+          <div class="kpi-b"><span class="kpi-tag">BEFORE</span><span class="v">2千<small>万円</small></span></div>
+          <span class="kpi-arr" aria-hidden="true"></span>
+          <div class="kpi-a"><span class="kpi-tag">AFTER</span><span class="v">2<small>億円</small></span></div>
+        </div>
+      </div>
+    </div>
+    <p class="achievements-note">※過去実施事例（〜2025年）</p>
+  </div>
+</section>
+
+<!-- ====================================================
+     01c. 導入事例（ノビシロ設立後の支援。上の「プロジェクト事例」とは分けて載せる）
+==================================================== -->
+<section class="top-case sucmof-sec" id="case">
+  <div class="sucmof-inner">
+    <div class="sucmof-sec-head sec-tag rv" data-en="CASES">
+      <div class="mvv-tag"><span class="en">CASES</span></div>
+      <h2 class="sec-h2">ノビシロ<span class="hira-sm">と</span>取<span class="hira-sm">り</span>組<span class="hira-sm">んだ</span><br>お客さま<span class="hira-sm">の</span>変化</h2>
+      <p class="sec-lead">ご支援したお客さまに<br class="tc-br">ご依頼の背景と、取り組み後の変化を伺いました</p>
+    </div>
+    <div class="tc-rail" role="list">
+      <a class="tc-c" role="listitem" href="case-lami.html">
+        <div class="tc-ph"><img src="case-lami-kishida-yohei.webp" alt="株式会社ラミーコーポレーション 代表取締役 岸田 洋平 様" width="1200" height="800" loading="lazy" decoding="async" style="object-position:40% 30%"></div>
+        <p class="tc-co">株式会社ラミーコーポレーション　代表取締役　<b>岸田 洋平 様</b></p>
+        <h3 class="tc-t">「今までの自分が正しい」を一度疑ってみる。営業の基本を見直す2時間で、リーダーが自ら動き出した</h3>
+        <span class="tc-more">事例を読む</span>
+      </a>
+      <a class="tc-c" role="listitem" href="case-aioi.html">
+        <div class="tc-ph"><img src="case-aioi-hero.webp" alt="株式会社アイオイ・システム 丸山 貴之 様、江田 雄輝 様と、株式会社ノビシロ 今関" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 40%"></div>
+        <p class="tc-co">株式会社アイオイ・システム　部長　<b>丸山 貴之 様</b></p>
+        <h3 class="tc-t">ルールも管理も個人任せだった営業部が、チームで案件を追いかける営業部へ。半年で、お客さまへの「踏み込み方」が変わった</h3>
+        <span class="tc-more">事例を読む</span>
+      </a>
+      <a class="tc-c" role="listitem" href="case-lcs.html">
+        <div class="tc-ph"><img src="case-lcs-oka-yusuke.webp" alt="株式会社エルシーエス 代表取締役 岡 裕輔 様" width="1200" height="692" loading="lazy" decoding="async" style="object-position:60% 30%"></div>
+        <p class="tc-co">株式会社エルシーエス　代表取締役　<b>岡 裕輔 様</b></p>
+        <h3 class="tc-t">社長が一人で背負う組織から、幹部が自ら判断する組織へ。3ヶ月の幹部育成で、社長に「自分の時間」が戻った</h3>
+        <span class="tc-more">事例を読む</span>
+      </a>
+      <a class="tc-c" role="listitem" href="case-ad-agency.html">
+        <div class="tc-ph"><img src="case-ad-agency.svg" alt="営業メンバー全員が同じヒアリングシートを使い、案件化率が上がったイメージ図" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <p class="tc-co">広告・販促の会社　<b>代表者様</b></p>
+        <h3 class="tc-t">「御用聞き」の営業から抜け出し、案件化率1.5倍。ヒアリングシートとトークスクリプトの型化</h3>
+        <span class="tc-more">事例を読む</span>
+      </a>
+      <a class="tc-c" role="listitem" href="case-manufacturer.html">
+        <div class="tc-ph"><img src="case-manufacturer.svg" alt="営業メンバー全員が同じ提案資料を使い、受注単価が30%上がったイメージ図" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <p class="tc-co">製造業の会社　<b>代表者様</b></p>
+        <h3 class="tc-t">「最後は値引き」の営業から抜け出し、受注単価30%UP。提案資料とトークスクリプトの型化</h3>
+        <span class="tc-more">事例を読む</span>
+      </a>
+      <a class="tc-c" role="listitem" href="case-car-dealer.html">
+        <div class="tc-ph"><img src="case-car-dealer.svg" alt="店舗スタッフがヒアリングし、店長と役割を分けて商談を進めるイメージ図" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <p class="tc-co">自動車販売の会社　<b>店長様</b></p>
+        <h3 class="tc-t">車両知識のないスタッフでも、役割分担で成約率10%向上。ヒアリングシートと店長との分業制</h3>
+        <span class="tc-more">事例を読む</span>
+      </a>
+    </div>
+    <p class="tc-hint" aria-hidden="true">横にスワイプして、ほかの事例を見る</p>
+    <div class="news-more tc-list-link rv">
+      <a href="cases.html">導入事例の一覧を見る
+        <svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="24" y2="12"/>
+          <polyline points="18,6 24,12 18,18"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     02. 問題提示（3つの問題・根本原因・よくある間違いを1つに統合）
 ==================================================== -->
 <section class="three-problems sucmof-sec" id="problems">
   <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">ノビシロが解決できる問題</div>
+    <div class="sucmof-sec-head sec-tag rv" data-en="PROBLEMS">
+      <div class="mvv-tag"><span class="en">PROBLEMS</span></div>
       <h2 class="sec-h2"><span class="accent" style="color:var(--navy);">エース依存<span class="hira-sm">の</span>営業組織</span><span class="hira-sm">が</span><br>直面<span class="hira-sm">する</span>3<span class="hira-sm">つの</span>問題</h2>
     </div>
     <div class="problems-grid">
@@ -3228,120 +3730,40 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         </ul>
       </article>
     </div>
-  </div>
-</section>
 
-<!-- ====================================================
-     03. なぜ型化が必要？ ／ 事実2点（横並び）+ グラフ + 論
-==================================================== -->
-<section class="why-needed sucmof-sec" id="why">
-  <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">根本原因</div>
-      <h2 class="sec-h2">3<span class="hira-sm">つの</span>問題<span class="hira-sm">の</span>根本<span class="hira-sm">は</span><br><span class="accent" style="color:var(--navy);">属人化</span><span class="hira-sm">です</span></h2>
-      <p class="sec-lead" style="max-width:760px;margin:24px auto 0;">
-        さきほどの3つの問題（型／仕組み／感情）<br>
-        これらはすべて、ひとつの根本原因<br class="sp-only">「属人化」に行き着きます
-      </p>
-    </div>
-
-    <!-- 事実2点（横並び・各項目はエビデンスデータで構成） -->
-    <div class="why-facts">
-      <div class="why-fact rv">
-        <div class="why-fact-body">
-          <h3 class="why-fact-title">属人化対策は、もはや<br>中小企業経営の<span class="accent">標準</span>に</h3>
-
-          <!-- データハイライト：取り組み済み企業の割合 -->
-          <div class="why-data-block">
-            <div class="why-data-stat">
-              <span class="why-data-num">5〜6割</span>
-              <span class="why-data-unit">の中小企業</span>
-            </div>
-            <p class="why-data-caption">が、すでに業務の属人化対策に <strong>取り組み済み</strong>。<br>※ 未着手の企業は約4〜5割。取り組まないことが、<strong>競合との差を広げる</strong>リスクに。</p>
-          </div>
-
-          <p class="why-fact-desc">
-            ノウハウが特定の個人に依存し、組織知化されない状態は、経営の透明性と組織の継続性を脅かす<strong>中核課題</strong>。"取り組まないこと"自体がリスクとなる時代に。
-          </p>
-          <p class="why-fact-source">
-            出典：<a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_1_2.html" target="_blank" rel="noopener">中小企業白書 2025年版 第2-1-18図「組織運営の透明化への取組状況」</a>
-          </p>
+    <!-- 根本原因（中小企業白書の事実2点） -->
+    <div class="pb-why rv" id="why">
+      <p class="pb-lb">根本原因</p>
+      <h3 class="pb-h3">3つの問題の根本は、<span class="accent">属人化</span>です</h3>
+      <div class="pb-facts">
+        <div class="pb-fact">
+          <p class="pb-num">5〜6割<small>の中小企業</small></p>
+          <p class="pb-tx">が、すでに業務の属人化対策に<strong>取り組み済み</strong></p>
+          <p class="pb-src">出典：<a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_1_2.html" target="_blank" rel="noopener">中小企業白書 2025年版 第2-1-18図「組織運営の透明化への取組状況」</a></p>
         </div>
-      </div>
-      <div class="why-fact rv">
-        <div class="why-fact-body">
-          <h3 class="why-fact-title">属人化を防ぐ企業は<br>付加価値額が<span class="accent">明確に伸びている</span></h3>
-
-          <!-- データハイライト：付加価値額の比較バー -->
-          <div class="why-data-block">
-            <div class="why-data-bars">
-              <div class="why-bar-row">
-                <div class="why-bar-label">属人化対策に<strong>取り組んでいる</strong>企業</div>
-                <div class="why-bar-track"><div class="why-bar-fill why-bar-high"></div></div>
-                <div class="why-bar-value why-bar-value-pos">プラス成長</div>
-              </div>
-              <div class="why-bar-row">
-                <div class="why-bar-label">属人化対策に取り組んでいない企業</div>
-                <div class="why-bar-track"><div class="why-bar-fill why-bar-low"></div></div>
-                <div class="why-bar-value why-bar-value-neg">横ばい〜停滞</div>
-              </div>
-            </div>
-            <p class="why-data-caption">付加価値額の変化率（中央値）の比較</p>
-          </div>
-
-          <p class="why-fact-desc">
-            業務の属人化を防ぐ取組をしている事業者は、ボトルネック工程の削減や業務標準化による効率アップを通じて、<strong>付加価値額の伸びにつながる</strong>傾向が確認されています。
-            <span class="why-fact-note">※ 付加価値額＝売上から仕入れを差し引いた、企業が新たに生み出す経済価値。売上の伸びと利益体質の改善を表します。</span>
-          </p>
-          <p class="why-fact-source">
-            出典：<a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_1_2.html" target="_blank" rel="noopener">中小企業白書 2025年版 第2-1-22図「付加価値額の変化率（取組状況別、中央値）」</a>
-          </p>
+        <div class="pb-fact">
+          <p class="pb-tx pb-tx-top">付加価値額の変化率（中央値）の比較</p>
+          <div class="pb-cmp"><span>属人化対策に<strong>取り組んでいる</strong>企業</span><b class="up">プラス成長</b></div>
+          <div class="pb-cmp"><span>属人化対策に取り組んでいない企業</span><b>横ばい〜停滞</b></div>
+          <p class="pb-src">※ 付加価値額＝売上から仕入れを差し引いた、企業が新たに生み出す経済価値<br>出典：<a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_1_2.html" target="_blank" rel="noopener">中小企業白書 2025年版 第2-1-22図「付加価値額の変化率（取組状況別、中央値）」</a></p>
         </div>
       </div>
     </div>
 
+    <!-- よくある間違い -->
+    <div class="pb-mis rv" id="mistakes">
+      <p class="pb-lb">よくある失敗</p>
+      <h3 class="pb-h3">多くの経営者が<span class="accent">"良かれ"</span>と思って犯す、よくある間違い</h3>
+      <p class="pb-lead">そのいずれも、属人化をかえって"深める"結果に終わります</p>
+      <ol class="pb-mis-list">
+        <li><span class="no">01</span><b>社長が全商談に同席し、トッププレイヤーを兼務し続ける</b><p>売上は一時的に安定するが、社長自身がボトルネック化。組織が属人化から抜け出せない。</p></li>
+        <li><span class="no">02</span><b>エースの背中を見せるOJTで若手を育成する</b><p>教える人によってバラつき、育成がエース1人の稼働と属人性に依存し続ける。</p></li>
+        <li><span class="no">03</span><b>SFA・営業管理ツールを導入して"仕組み化"した気になる</b><p>箱だけ整っても、入力する"型"がないため現場は疲弊し、3ヶ月で形骸化する。</p></li>
+      </ol>
+    </div>
   </div>
 </section>
 
-<!-- ====================================================
-     03b. よくある間違い ／ 自社単独では解けない
-==================================================== -->
-<section class="mistakes-empathy sucmof-sec" id="mistakes">
-  <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">よくある失敗</div>
-      <h2 class="sec-h2">多<span class="hira-sm">くの</span>経営者<span class="hira-sm">が</span><br><span class="accent" style="color:var(--navy);">"良<span class="hira-sm">かれ</span>"</span><span class="hira-sm">と思って</span>犯<span class="hira-sm">す</span><br><span class="hira-sm">よくある</span>間違<span class="hira-sm">い</span></h2>
-      <p class="sec-lead" style="max-width:760px;margin:24px auto 0;">属人化を超えようとして<br>同じ打ち手に走るものの<br>そのいずれも、属人化をかえって"深める"結果に終わります</p>
-    </div>
-
-    <div class="mistakes-grid">
-      <article class="mistake-card rv">
-        <h3 class="mistake-main">社長が全商談に同席し、<br>トッププレイヤーを兼務し続ける</h3>
-        <div class="mistake-illust">
-          <img src="illustrations/mistake-1-follow-the-leader.svg" alt="社長が先頭でひっぱる属人化のイメージ" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('placeholder')">
-        </div>
-        <p class="mistake-desc">売上は一時的に安定するが、社長自身がボトルネック化。組織が属人化から抜け出せない。</p>
-      </article>
-
-      <article class="mistake-card rv">
-        <h3 class="mistake-main">エースの背中を見せる<br>OJTで若手を育成する</h3>
-        <div class="mistake-illust">
-          <img src="illustrations/mistake-2-teacher-student.svg" alt="先輩が後輩に教えるOJTのイメージ" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('placeholder')">
-        </div>
-        <p class="mistake-desc">教える人によってバラつき、育成がエース1人の稼働と属人性に依存し続ける。</p>
-      </article>
-
-      <article class="mistake-card rv">
-        <h3 class="mistake-main">SFA・営業管理ツールを導入して<br>"仕組み化"した気になる</h3>
-        <div class="mistake-illust">
-          <img src="illustrations/mistake-3-digital-tools.svg" alt="ツール導入で仕組み化した気になるイメージ" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('placeholder')">
-        </div>
-        <p class="mistake-desc">箱だけ整っても、入力する"型"がないため現場は疲弊し、3ヶ月で形骸化する。</p>
-      </article>
-    </div>
-
-  </div>
-</section>
 
 <!-- ====================================================
      03c. ソリューション + 中間CTA ／ ネイビー全ベタの統合ブロック
@@ -3392,8 +3814,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 ==================================================== -->
 <section class="our-service sucmof-sec" id="method">
   <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">ご支援サービス</div>
+    <div class="sucmof-sec-head sec-tag rv" data-en="METHOD">
+      <div class="mvv-tag"><span class="en">METHOD</span></div>
       <h2 class="sec-h2">6ヶ月<span class="hira-sm">で</span><span class="accent">"自走組織"</span><span class="hira-sm">を</span>完成<span class="hira-sm">させる</span><br>4<span class="hira-sm">つの</span>ステップ</h2>
       <p class="sec-lead" style="max-width:760px;margin:24px auto 0;">
         現在地の可視化 → 型化 → 現場の定着 →<br class="sp-only"> マネジメントの仕組み化まで<br>
@@ -3476,114 +3898,15 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </div>
 </section>
 
-<!-- ====================================================
-     05.5 導入事例（ノビシロ設立後の支援。過去実施事例とは分けて載せる）
-==================================================== -->
-<section class="top-case sucmof-sec" id="case">
-  <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">導入事例</div>
-      <h2 class="sec-h2">ノビシロ<span class="hira-sm">と</span>取<span class="hira-sm">り</span>組<span class="hira-sm">んだ</span><br>お客様<span class="hira-sm">の</span>変化</h2>
-      <p class="sec-lead" style="max-width:760px;margin:24px auto 0;">ご支援したお客様に<br class="tc-br">ご依頼の背景と、取り組み後の変化を伺いました</p>
-    </div>
-    <a class="tc-card rv" href="case-lcs.html">
-      <div class="tc-photo">
-        <img src="case-lcs-oka-yusuke.webp" alt="株式会社エルシーエス 代表取締役 岡 裕輔 様" width="1200" height="692" loading="lazy" decoding="async">
-      </div>
-      <div class="tc-body">
-        <p class="tc-co">株式会社エルシーエス　代表取締役　<b>岡 裕輔 様</b></p>
-        <h3 class="tc-ttl">社長が一人で背負う組織から、幹部が自ら判断する組織へ。3ヶ月の幹部育成で、社長に「自分の時間」が戻った</h3>
-        <p class="tc-ex">横浜と東京・六本木を拠点に、ソフトウェア開発とDX支援を手がける株式会社エルシーエス様。社長が一人で組織を背負っていた状態から、幹部2名の方とともに3ヶ月の幹部育成に取り組みました。</p>
-        <div class="tc-result">
-          <div class="tc-lb">社長に判断を仰ぐ回数（1ヶ月あたり）<small>事後アンケートより</small></div>
-          <div class="tc-row"><span class="tc-from">12〜13<small>回</small></span><span class="tc-arr">→</span><span class="tc-to">5〜9<small>回</small></span></div>
-          <div class="tc-row"><span class="tc-from">10<small>回程度</small></span><span class="tc-arr">→</span><span class="tc-to">0〜4<small>回</small></span></div>
-        </div>
-        <span class="tc-more">事例を読む</span>
-      </div>
-    </a>
-    <div class="news-more tc-list-link rv">
-      <a href="cases.html">導入事例の一覧を見る
-        <svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="3" y1="12" x2="24" y2="12"/>
-          <polyline points="18,6 24,12 18,18"/>
-        </svg>
-      </a>
-    </div>
-  </div>
-</section>
 
-<!-- ====================================================
-     06. 当社実績
-==================================================== -->
-<section class="achievements sucmof-sec" id="achievements">
-  <div class="sucmof-inner">
-    <div class="achievements-head rv">
-      <div class="eyebrow">プロジェクト事例</div>
-      <h2 class="sec-h2"><span class="accent">"売<span class="hira-sm">れる</span>組織"</span><span class="hira-sm">を</span>構築<span class="hira-sm">してきた</span><br>プロジェクト事例</h2>
-      <p class="sec-lead" style="max-width:760px;margin:24px auto 0;">業界・規模を問わず、属人化に向き合い<br>"自走する売れる組織"を構築してきました</p>
-    </div>
-    <div class="achievements-grid rv">
-      <div class="ach-item">
-        <svg class="ach-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="6" y1="36" x2="36" y2="36"/>
-          <line x1="10" y1="36" x2="10" y2="28"/>
-          <line x1="18" y1="36" x2="18" y2="22"/>
-          <line x1="26" y1="36" x2="26" y2="14"/>
-          <line x1="34" y1="36" x2="34" y2="6"/>
-          <polyline points="28,12 34,4 40,12" transform="translate(-6 0)"/>
-        </svg>
-        <div class="ach-num">700万<span class="ach-unit">円</span> → 6億<span class="ach-unit">円</span></div>
-        <div class="ach-label">（BtoB営業）</div>
-      </div>
-      <div class="ach-item">
-        <svg class="ach-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="6" y1="36" x2="36" y2="36"/>
-          <line x1="10" y1="36" x2="10" y2="28"/>
-          <line x1="18" y1="36" x2="18" y2="22"/>
-          <line x1="26" y1="36" x2="26" y2="14"/>
-          <line x1="34" y1="36" x2="34" y2="6"/>
-          <polyline points="28,12 34,4 40,12" transform="translate(-6 0)"/>
-        </svg>
-        <div class="ach-num">6億<span class="ach-unit">円</span> → 36億<span class="ach-unit">円</span></div>
-        <div class="ach-label">（BtoC営業）</div>
-      </div>
-      <div class="ach-item">
-        <svg class="ach-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="6" y1="36" x2="36" y2="36"/>
-          <line x1="10" y1="36" x2="10" y2="28"/>
-          <line x1="18" y1="36" x2="18" y2="22"/>
-          <line x1="26" y1="36" x2="26" y2="14"/>
-          <line x1="34" y1="36" x2="34" y2="6"/>
-          <polyline points="28,12 34,4 40,12" transform="translate(-6 0)"/>
-        </svg>
-        <div class="ach-num">8億<span class="ach-unit">円</span> → 16億<span class="ach-unit">円</span></div>
-        <div class="ach-label">（BtoB営業）</div>
-      </div>
-      <div class="ach-item">
-        <svg class="ach-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="6" y1="36" x2="36" y2="36"/>
-          <line x1="10" y1="36" x2="10" y2="28"/>
-          <line x1="18" y1="36" x2="18" y2="22"/>
-          <line x1="26" y1="36" x2="26" y2="14"/>
-          <line x1="34" y1="36" x2="34" y2="6"/>
-          <polyline points="28,12 34,4 40,12" transform="translate(-6 0)"/>
-        </svg>
-        <div class="ach-num">2千万<span class="ach-unit">円</span> → 2億<span class="ach-unit">円</span></div>
-        <div class="ach-label">（BtoB営業）</div>
-      </div>
-    </div>
-    <p class="achievements-note rv">※過去実施事例（〜2025年）</p>
-  </div>
-</section>
 
 <!-- ====================================================
      07. 選ばれる3つの理由 ／ サクモフ式3カードカード横並び
 ==================================================== -->
 <section class="three-reasons sucmof-sec" id="reasons">
   <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">選ばれる理由</div>
+    <div class="sucmof-sec-head sec-tag rv" data-en="REASONS">
+      <div class="mvv-tag"><span class="en">REASONS</span></div>
       <h2 class="sec-h2">なぜ、<span class="accent">ノビシロが選ばれる</span>のか</h2>
     </div>
     <div class="reasons-grid">
@@ -3615,6 +3938,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         </p>
       </article>
     </div>
+    <p class="tc-hint" aria-hidden="true">横にスワイプして、ほかの理由を見る</p>
   </div>
 </section>
 
@@ -3623,7 +3947,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 ==================================================== -->
 <section class="intro-flow sucmof-sec" id="flow">
   <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
+    <div class="sucmof-sec-head sec-tag rv" data-en="FLOW">
+      <div class="mvv-tag"><span class="en">FLOW</span></div>
       <h2 class="sec-h2">導入までの流れ</h2>
     </div>
 
@@ -3713,9 +4038,9 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 ==================================================== -->
 <section class="faq sucmof-sec" id="faq">
   <div class="faq-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <div class="eyebrow" style="justify-content:center;">よくある質問</div>
-      <h2 class="sec-h2">FAQ</h2>
+    <div class="sucmof-sec-head sec-tag rv" data-en="FAQ">
+      <div class="mvv-tag"><span class="en">FAQ</span></div>
+      <h2 class="sec-h2">よくある質問</h2>
     </div>
 
     <div class="faq-list">
@@ -3775,6 +4100,63 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         </div>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================
+     役員紹介（12/6 FAQの後・申込みの前へ移動）
+==================================================== -->
+<section class="profile profile-top sec" id="profile">
+  <div class="profile-inner">
+    <div class="profile-head sec-tag rv" data-en="MANAGEMENT">
+      <div class="mvv-tag"><span class="en">MANAGEMENT</span></div>
+      <h2 class="sec-h2">役員紹介</h2>
+    </div>
+
+    <!-- 土屋 -->
+    <div class="founder-block rv">
+      <div class="founder-photo">
+        <img src="tsuchiya-tomohiko-nobishiro-ceo.webp" alt="株式会社ノビシロ 代表取締役 土屋朋彦" width="1080" height="1080" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <div class="founder-role-en">CEO</div>
+        <h3 class="founder-name">土屋 朋彦</h3>
+        <div class="founder-name-en">Tsuchiya Tomohiko</div>
+        <div class="founder-title">代表取締役</div>
+        <div class="founder-cert">プロモーショナル・マーケター／SELプラクティショナー</div>
+        <div class="founder-origin">千葉県出身</div>
+        <div class="founder-sns"><a href="https://www.linkedin.com/in/%E6%9C%8B%E5%BD%A6-%E5%9C%9F%E5%B1%8B-b54152406/" class="founder-linkedin" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のLinkedInプロフィール"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"/></svg></a><a href="https://x.com/nobishiro_t" class="founder-linkedin founder-sns-x" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のX（旧Twitter）"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><path fill="#fff" transform="translate(5 5) scale(.5833)" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://note.com/nobishiro_ceo" class="founder-linkedin founder-sns-note" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のnote"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><text x="12" y="15.2" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="800" fill="#fff" letter-spacing="-.2">note</text></svg></a></div>
+        <div class="story-stage">
+          <p class="story-stage-text">TOPPAN株式会社にて約14年間、大手企業の販促プロモーション支援と法人営業に従事。社長やエースの売り方を言葉にして、全員が使える形にする支援に取り組んでいます。</p>
+          <p class="story-stage-text founder-text-spaced">「正論」を伝えて終わりにせず、社長と共に泥臭く現場へ入り、<strong>10人中10人が売れる「自走組織」</strong>を構築します。</p>
+        </div>
+        
+      </div>
+    </div>
+
+    <!-- 今関 -->
+    <div class="founder-block rv">
+      <div class="founder-photo">
+        <img src="imazeki-takafumi-nobishiro-coo.webp" alt="株式会社ノビシロ 取締役 今関貴文" width="1080" height="1080" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <div class="founder-role-en">COO</div>
+        <h3 class="founder-name">今関 貴文</h3>
+        <div class="founder-name-en">Imazeki Takafumi</div>
+        <div class="founder-title">取締役</div>
+        <div class="founder-cert">SELプラクティショナー</div>
+        <div class="founder-origin">千葉県出身</div>
+        <a href="https://www.linkedin.com/in/takafumi-imazeki/" class="founder-linkedin" target="_blank" rel="noopener noreferrer" aria-label="今関貴文のLinkedInプロフィール"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"/></svg></a>
+        <div class="story-stage">
+          <p class="story-stage-text">株式会社ガリバーインターナショナル（現 株式会社IDOM）で8年、SUV専門ブランドの立ち上げや営業マネージャーを担当。その後株式会社リクルートで6年、HR領域の営業戦略立案を担当。</p>
+          <p class="story-stage-text founder-text-spaced">「型は、現場が動いて初めて意味を持つ」。現場の腹落ち感を醸成し、現場と一緒に汗をかく当事者として、<strong>「10人中10人が売れる組織」</strong>を作ります。</p>
+        </div>
+        
+      </div>
+    </div>
+    <div class="profile-more rv">
+      <a href="company.html#profile">役員の経歴と会社概要を見る <span>→</span></a>
     </div>
   </div>
 </section>
@@ -3868,70 +4250,34 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </div>
 </section>
 
-<section class="profile profile-top sec" id="profile">
-  <div class="profile-inner">
-    <div class="profile-head rv" style="text-align:center;margin-bottom:64px;">
-      <div class="eyebrow" style="justify-content:center;">代表者の紹介</div>
-    </div>
-
-    <!-- 土屋 -->
-    <div class="founder-block rv">
-      <div class="founder-photo">
-        <img src="tsuchiya-tomohiko-nobishiro-ceo.webp" alt="株式会社ノビシロ 代表取締役 土屋朋彦" width="1080" height="1080" loading="lazy" decoding="async">
-      </div>
-      <div>
-        <div class="founder-role-en">CEO</div>
-        <h3 class="founder-name">土屋 朋彦</h3>
-        <div class="founder-name-en">Tsuchiya Tomohiko</div>
-        <div class="founder-title">代表取締役</div>
-        <div class="founder-cert">プロモーショナル・マーケター／SELプラクティショナー</div>
-        <div class="founder-origin">千葉県出身</div>
-        <div class="founder-sns"><a href="https://www.linkedin.com/in/%E6%9C%8B%E5%BD%A6-%E5%9C%9F%E5%B1%8B-b54152406/" class="founder-linkedin" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のLinkedInプロフィール"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"/></svg></a><a href="https://x.com/nobishiro_t" class="founder-linkedin founder-sns-x" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のX（旧Twitter）"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><path fill="#fff" transform="translate(5 5) scale(.5833)" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://note.com/nobishiro_ceo" class="founder-linkedin founder-sns-note" target="_blank" rel="noopener noreferrer" aria-label="土屋朋彦のnote"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><text x="12" y="15.2" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="800" fill="#fff" letter-spacing="-.2">note</text></svg></a></div>
-        <div class="story-stage">
-          <p class="story-stage-text">TOPPAN株式会社にて約14年間、大手企業の販促プロモーション支援と法人営業に従事。社長やエースの売り方を言葉にして、全員が使える形にする支援に取り組んでいます。</p>
-          <p class="story-stage-text founder-text-spaced">「正論」を伝えて終わりにせず、社長と共に泥臭く現場へ入り、<strong>10人中10人が売れる「自走組織」</strong>を構築します。</p>
-        </div>
-        
-      </div>
-    </div>
-
-    <!-- 今関 -->
-    <div class="founder-block rv">
-      <div class="founder-photo">
-        <img src="imazeki-takafumi-nobishiro-coo.webp" alt="株式会社ノビシロ 取締役 今関貴文" width="1080" height="1080" loading="lazy" decoding="async">
-      </div>
-      <div>
-        <div class="founder-role-en">COO</div>
-        <h3 class="founder-name">今関 貴文</h3>
-        <div class="founder-name-en">Imazeki Takafumi</div>
-        <div class="founder-title">取締役</div>
-        <div class="founder-cert">SELプラクティショナー</div>
-        <div class="founder-origin">千葉県出身</div>
-        <a href="https://www.linkedin.com/in/takafumi-imazeki/" class="founder-linkedin" target="_blank" rel="noopener noreferrer" aria-label="今関貴文のLinkedInプロフィール"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0H5C2.239 0 0 2.239 0 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5V5c0-2.761-2.238-5-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"/></svg></a>
-        <div class="story-stage">
-          <p class="story-stage-text">株式会社ガリバーインターナショナル（現 株式会社IDOM）で8年、SUV専門ブランドの立ち上げや営業マネージャーを担当。その後株式会社リクルートで6年、HR領域の営業戦略立案を担当。</p>
-          <p class="story-stage-text founder-text-spaced">「型は、現場が動いて初めて意味を持つ」。現場の腹落ち感を醸成し、現場と一緒に汗をかく当事者として、<strong>「10人中10人が売れる組織」</strong>を作ります。</p>
-        </div>
-        
-      </div>
-    </div>
-    <div class="profile-more rv">
-      <a href="company.html#profile">代表者の経歴と会社概要を見る <span>→</span></a>
-    </div>
-  </div>
-</section>
 <!-- ====================================================
      10.5 NEWS（お知らせ・掲載情報）
 ==================================================== -->
 <section class="news-sec sucmof-sec" id="news">
   <div class="sucmof-inner">
-    <div class="sucmof-sec-head rv" style="text-align:center;">
-      <span class="eyebrow" style="justify-content:center;">NEWS</span>
+    <div class="sucmof-sec-head sec-tag rv" data-en="NEWS">
+      <div class="mvv-tag"><span class="en">NEWS</span></div>
       <h2 class="sec-h2">お知らせ・掲載情報</h2>
     </div>
     <div class="news-list rv">
 
       <!-- お知らせは会社の出来事（メディア掲載・テレビ出演・プレスリリース等）だけを載せる。note・コラムの記事は載せない -->
+
+      <a class="news-item" href="https://www.zeroworks.biz/zukan/nobishiro-tsuchiya/" target="_blank" rel="noopener">
+        <div class="news-meta">
+          <span class="news-date">2026.12.25</span>
+          <span class="news-cat">メディア掲載</span>
+        </div>
+        <div class="news-title">インタビュー記事「『ノビシロ』のない組織は、ない。」が掲載されました<span class="ext">Z図鑑 ↗</span></div>
+      </a>
+
+      <a class="news-item" href="https://www.coco-sugo.com/post/nobishiro-group" target="_blank" rel="noopener">
+        <div class="news-meta">
+          <span class="news-date">2026.12.19</span>
+          <span class="news-cat">メディア掲載</span>
+        </div>
+        <div class="news-title">インタビュー記事「社長やエースの『売れる理由』を、誰でも使える型に。」が掲載されました<span class="ext">Key to Pride ↗</span></div>
+      </a>
 
       <a class="news-item" href="https://prtimes.jp/main/html/rd/p/000000002.000182887.html" target="_blank" rel="noopener">
         <div class="news-meta">
@@ -3939,22 +4285,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
           <span class="news-cat">プレスリリース</span>
         </div>
         <div class="news-title">「営業の型作り12週プログラム」の一般募集を開始しました<span class="ext">PR TIMES ↗</span></div>
-      </a>
-
-      <a class="news-item" href="https://kigyo-meikan.com/archives/tsuchiya_tomohiko/" target="_blank" rel="noopener">
-        <div class="news-meta">
-          <span class="news-date">2026.11.13</span>
-          <span class="news-cat">メディア掲載</span>
-        </div>
-        <div class="news-title">取材記事「エース頼みの営業を、組織の力に変える」が掲載されました<span class="ext">企業名鑑 ↗</span></div>
-      </a>
-
-      <a class="news-item" href="https://the-next-generation.jp/2026/09/04/%e3%80%8c%e3%83%8e%e3%83%93%e3%82%b7%e3%83%ad%e3%80%8d%e3%81%ae%e3%81%aa%e3%81%84%e4%ba%ba%e3%81%af%e3%80%81%e3%81%84%e3%81%aa%e3%81%84/" target="_blank" rel="noopener">
-        <div class="news-meta">
-          <span class="news-date">2026.09.04</span>
-          <span class="news-cat">メディア掲載</span>
-        </div>
-        <div class="news-title">経営者インタビュー「『ノビシロ』のない人は、いない」が掲載されました<span class="ext">THE NEXT GENERATION ↗</span></div>
       </a>
 
     </div>
@@ -4020,6 +4350,32 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       ticking = true;
     }
   });
+})();
+</script>
+
+<!-- スマホ下の予約帯（12/6） -->
+<div id="sp_bar" aria-hidden="true"><a href="#cta" tabindex="-1">無料診断を予約する <span>→</span></a></div>
+<script>
+(function(){
+  var bar=document.getElementById('sp_bar');
+  if(!bar || !('IntersectionObserver' in window)) return;
+  var link=bar.querySelector('a');
+  var hero=document.getElementById('top');
+  var hide=['cta','contact'].map(function(id){return document.getElementById(id);}).concat([document.querySelector('footer')]).filter(Boolean);
+  var state={hero:true};
+  function update(){
+    var on=!state.hero && !hide.some(function(el){return state[el.id||'footer'];});
+    bar.classList.toggle('show',on);
+    bar.setAttribute('aria-hidden',on?'false':'true');
+    link.tabIndex=on?0:-1;
+    document.body.classList.toggle('sp-bar-on',on);
+  }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ state[e.target===hero?'hero':(e.target.id||'footer')]=e.isIntersecting; });
+    update();
+  });
+  if(hero) io.observe(hero);
+  hide.forEach(function(el){io.observe(el);});
 })();
 </script>
 
@@ -4173,6 +4529,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   }
   function where(a){
     if(a.closest('#mobileMenu')) return 'mobile_menu';
+    if(a.closest('#sp_bar')) return 'sp_bar';
     var box=a.closest('header[id], section[id], footer');
     if(!box) return 'other';
     return box.id || box.tagName.toLowerCase();
@@ -4203,5 +4560,6 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   });
 })();
 </script>
+<script src="article-motion.js" defer></script>
 </body>
 </html>

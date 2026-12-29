@@ -13,13 +13,14 @@
 <meta property="og:url" content="https://nobishiro-group.com/column.html">
 <meta property="og:image" content="https://nobishiro-group.com/ogp.png">
 <meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index,follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#003399; --navy-h:#002277; --white:#FFF; --offwhite:#F5F5F2;
+  --navy:#07348B; --navy-h:#052A70; --white:#FFF; --offwhite:#F5F5F2;
   --orange:#FF5722; --orange-h:#E64A1A;
   --orange-grad:linear-gradient(180deg,#FF6B40 0%,#FF5722 50%,#E64A1A 100%);
   --ink:#111; --ink-mid:#444; --ink-light:#888; --rule:rgba(0,0,0,.10);
@@ -44,11 +45,11 @@ img{max-width:100%;height:auto;display:block}
 .gnav a.lk:hover{color:var(--navy)}
 .gnav a.lk.on{color:var(--navy);position:relative}
 .gnav a.lk.on::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:3px;background:var(--orange);transform:skewX(-20deg)}
-.pill{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14px;transition:.3s}
-.pill.or{background:var(--orange-grad);color:#fff}
-.pill.or:hover{background:var(--orange-h)}
-.pill.nv{border:1.5px solid var(--navy);color:var(--navy)}
-.pill.nv:hover{background:var(--navy);color:#fff}
+.pill{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14px;position:relative;overflow:hidden;isolation:isolate;transition:background .35s cubic-bezier(.22,1,.36,1),transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s cubic-bezier(.22,1,.36,1)}.pill::before{content:'';position:absolute;top:0;left:-120%;width:100%;height:100%;background:linear-gradient(120deg,transparent 0%,rgba(255,255,255,.32) 50%,transparent 100%);transition:left .7s cubic-bezier(.22,1,.36,1);pointer-events:none;z-index:-1}.pill:hover::before{left:120%}.pill:active{transform:translateY(3px);box-shadow:none}@media (prefers-reduced-motion:reduce){.pill,.pill::before{transition:none}.pill:hover,.pill:active{transform:none}}
+.pill.or{background:var(--orange-grad);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 8px 24px rgba(255,87,34,.32),0 2px 6px rgba(255,87,34,.18)}
+.pill.or:hover{background:linear-gradient(180deg,#E64A1A 0%,#C53D14 100%);transform:translateY(2px);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 2px 8px rgba(255,87,34,.22),0 1px 2px rgba(255,87,34,.14)}
+.pill.nv{background:linear-gradient(180deg,#1C4792 0%,#07348B 50%,#052A70 100%);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 8px 24px rgba(7,52,139,.32),0 2px 6px rgba(7,52,139,.18)}
+.pill.nv:hover{background:linear-gradient(180deg,#052A70 0%,#041F55 100%);transform:translateY(2px);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 2px 8px rgba(7,52,139,.22),0 1px 2px rgba(7,52,139,.14)}
 @media (max-width:960px){.gnav .lk,.gnav .pill.nv{display:none}.gnav .pill.or{padding:10px 16px;font-size:13px}.site-header{height:72px}.site-header .logo img{height:60px}}
 
 /* ---------- breadcrumb ---------- */
@@ -133,11 +134,11 @@ img{max-width:100%;height:auto;display:block}
 .cta p{margin-top:16px;color:var(--ink-mid);font-size:15px}
 .cta .btns{display:flex;flex-direction:column;gap:14px}
 .cta .pill{justify-content:center;padding:20px 32px;font-size:16px}
-.cta .pill.nv{background:#fff}
+
 @media (max-width:860px){.cta::before{width:100%;right:0;top:auto;height:30%;clip-path:polygon(0 40%,100% 0,100% 100%,0 100%)}.cta .in{grid-template-columns:1fr;padding:64px var(--pad-x) 120px}}
 
 /* ---------- footer (HP共通) ---------- */
-footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 48px}
+footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 48px}
 .ft-top{max-width:var(--max-w);margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.18)}
 .ft-top img{width:260px}
 .ft-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 32px;font-size:14px;font-weight:500}
@@ -146,18 +147,16 @@ footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad
 @media (max-width:600px){.ft-top img{width:200px}}
 
 /* ---------- note ---------- */
-.notebox{margin-top:8px;border-top:2px solid var(--navy);padding-top:28px}
-.notebox .lead2{font-size:14px;color:var(--ink-mid);line-height:1.9;margin-bottom:28px}
-.nlist{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 28px}
-.ncard{display:block}
-.ncard .ph{aspect-ratio:1280/670;overflow:hidden;background:var(--offwhite)}
-.ncard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.ncard:hover .ph img{transform:scale(1.03)}
-.ncard .meta{display:flex;gap:12px;align-items:center;margin-top:14px;font-size:12px;color:var(--ink-light);font-family:var(--font-en);font-weight:600}
+.notebox{margin-top:8px;background:var(--offwhite,#F3F6FB);padding:28px 32px 24px}
+.notebox .lead2{font-size:14px;color:var(--ink-mid);line-height:1.9;margin-bottom:12px}
+/* noteは画像を出さず、日付とタイトルだけの一覧にする（上のコラム一覧と同じものが2段続いて見えないように。2026-12-08） */
+.nlist{display:block;border-top:1px solid var(--rule)}
+.ncard{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule)}
+.ncard .meta{display:flex;gap:12px;align-items:center;font-size:12px;color:var(--ink-light);font-family:var(--font-en);font-weight:600;white-space:nowrap}
 .ncard .meta .src{font-family:var(--font-ja);font-weight:700;color:var(--navy);border:1px solid var(--navy);padding:1px 8px}
-.ncard .ttl{font-weight:900;font-size:16px;line-height:1.65;margin-top:8px;transition:color .3s}
-.ncard:hover .ttl{color:var(--navy)}
-.nmore{margin-top:36px}
+.ncard .ttl{font-weight:700;font-size:15px;line-height:1.7;transition:color .3s}
+.ncard:hover .ttl{color:var(--navy);text-decoration:underline;text-underline-offset:4px}
+.nmore{margin-top:24px}
 .nsns{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;font-size:14px;font-weight:700}
 .nsns .lb{color:var(--ink-mid);margin-right:4px}
 .nsns a{display:inline-flex;align-items:center;gap:8px;color:var(--navy);padding:4px 0}
@@ -166,8 +165,7 @@ footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad
 .nmore a{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:var(--navy)}
 .nmore a::after{content:"↗";font-family:var(--font-en)}
 .nmore a:hover{text-decoration:underline;text-underline-offset:4px}
-@media (max-width:860px){.nlist{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.nlist{grid-template-columns:1fr}}
+@media (max-width:600px){.notebox{padding:20px 18px}.ncard{grid-template-columns:1fr}}
 
 /* ---------- HPオリジナルのコラム一覧 ---------- */
 .clist{border-top:2px solid var(--navy)}
@@ -179,6 +177,39 @@ footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad
 .citem:hover .ttl{color:var(--navy)}
 .citem:hover .go{transform:translateX(4px)}
 @media (max-width:600px){.citem{grid-template-columns:1fr auto;padding:22px 2px}.citem time{grid-column:1/-1}.citem .ttl{font-size:16px}}
+/* 新着5本より前の記事：最初は畳んでおき、開いたら日付とタイトルだけの1行で並べる */
+.clist .citem:nth-of-type(n+6){padding:16px 4px}
+.clist .citem:nth-of-type(n+6) .ex{display:none}
+.clist .citem:nth-of-type(n+6) .ttl{font-size:16px;font-weight:700}
+.clist .citem.is-hide{display:none}
+/* 一覧のサムネイル（column-thumbs/。テーマ4種：連載／商談の現場から／社長の手放し方／人を育てる） */
+.citem{grid-template-columns:240px 1fr auto;grid-template-rows:auto auto;column-gap:28px;row-gap:6px}
+.citem .th{grid-column:1;grid-row:1/3;display:block;aspect-ratio:1200/630;overflow:hidden;border:1px solid var(--rule);background:#eef2f8}
+.citem .th img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.citem:hover .th img{transform:scale(1.03)}
+.citem time{grid-column:2;grid-row:1;align-self:end}
+.citem > div{grid-column:2;grid-row:2;align-self:start}
+.citem .go{grid-column:3;grid-row:1/3}
+.clist .citem:nth-of-type(n+6){grid-template-columns:150px 1fr auto}
+@media (prefers-reduced-motion:reduce){.citem .th img{transition:none}.citem:hover .th img{transform:none}}
+@media (max-width:600px){
+  .citem{grid-template-columns:1fr auto;row-gap:10px}
+  .citem .th{grid-column:1/-1;grid-row:1}
+  .citem time{grid-column:1/-1;grid-row:2;align-self:start}
+  .citem > div{grid-column:1;grid-row:3}
+  .citem .go{grid-column:2;grid-row:3}
+  .clist .citem:nth-of-type(n+6){grid-template-columns:112px 1fr;row-gap:4px;column-gap:14px}
+  .clist .citem:nth-of-type(n+6) .th{grid-column:1;grid-row:1/3}
+  .clist .citem:nth-of-type(n+6) time{grid-column:2;grid-row:1;align-self:end}
+  .clist .citem:nth-of-type(n+6) > div{grid-column:2;grid-row:2}
+  .clist .citem:nth-of-type(n+6) .go{display:none}
+}
+.cmore{display:flex;justify-content:center;margin-top:32px}
+.cmore[hidden]{display:none}
+.cmore button{display:inline-flex;align-items:center;gap:12px;padding:15px 34px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:inherit;font-weight:700;font-size:15px;cursor:pointer;transition:background .3s,color .3s}
+.cmore button::after{content:"↓";font-family:var(--font-en);font-weight:800}
+.cmore button:hover{background:var(--navy);color:#fff}
+@media (max-width:600px){.clist .citem:nth-of-type(n+6){padding:14px 2px}.clist .citem:nth-of-type(n+6) .ttl{font-size:15px}.cmore button{width:100%;justify-content:center}}
 
 /* ---------- header nav（5項目） ---------- */
 .gnav a{white-space:nowrap}
@@ -191,6 +222,10 @@ footer{background:var(--navy);color:#fff;padding:clamp(60px,6vw,100px) var(--pad
   .gnav-sp a{padding:11px 0;flex:none}
   .gnav-sp a.on{color:var(--navy);box-shadow:inset 0 -3px 0 var(--orange)}
 }
+/* テーマのまとめページ（新着の上に置く。.clist はJSが拾うので別クラスにする） */
+.hublist{border-top:2px solid var(--navy)}
+.citem .hl{grid-column:2;grid-row:1;align-self:end;font-weight:700;font-size:13px;color:var(--orange);letter-spacing:.04em}
+@media (max-width:600px){.citem .hl{grid-column:1/-1;grid-row:2;align-self:start}}
 </style>
 <!-- Google tag (gtag.js) - GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0R27R7TYYP"></script>
@@ -259,26 +294,230 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </section>
 
   <div class="wrap">
+    <div class="sec-head"><span class="en">THEME</span><h2>テーマでまとめて読む</h2></div>
+    <div class="hublist">
+      <a class="citem" href="column-president-handoff.html">
+        <span class="th"><img src="column-thumbs/column-president-handoff.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <span class="hl">まとめ　社長の手放し方（5本）</span>
+        <div>
+          <p class="ttl">社長が営業を手放す順番　何から任せればいいか</p>
+          <p class="ex">社長が営業から抜けられない会社は、何から手放せばいいのか。今の時間の書き出しから、最初に渡す判断まで、5本のコラムを手放す順番に並べました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+    </div>
     <div class="sec-head"><span class="en">COLUMN</span><h2>新着のコラム</h2></div>
     <div class="clist">
-      <!-- HPオリジナルの新しい記事は、この下の先頭に a.citem を1つ足す。手順はリポジトリの CLAUDE.md -->
+      <!-- HPオリジナルの新しい記事は、この下の先頭に a.citem を1つ足す。6本目から先は自動で「すべてのコラムを見る」の中に入る。手順はリポジトリの CLAUDE.md -->
+      <a class="citem" href="column-give-info.html">
+        <span class="th"><img src="column-thumbs/column-give-info.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-28">2026.12.28</time>
+        <div>
+          <p class="ttl">既存顧客への提案のきっかけは、売り込みでなく「役立つ情報」でつくる</p>
+          <p class="ex">取引のあるお客さまに、新しい提案を切り出せない。売り込みのきっかけを探す前に、お客さまの仕事に使える情報を渡し続ける。続け方の手順と実例をまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-ideal-scene.html">
+        <span class="th"><img src="column-thumbs/column-ideal-scene.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-25">2026.12.25</time>
+        <div>
+          <p class="ttl">「目標はいくらですか」では理想は出てこない。ヒアリングで理想は場面から聞く</p>
+          <p class="ex">お客さまの理想が出てこないのは、聞き方が数字から入っているからかもしれません。場面で聞き、数字で聞き返し、今のままで届くかを聞く。理想を聞く3つの順番をまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-ask-timing.html">
+        <span class="th"><img src="column-thumbs/column-ask-timing.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-23">2026.12.23</time>
+        <div>
+          <p class="ttl">商談が「また次回」で終わるのは、一言足りないから。決裁者と導入時期の聞き方</p>
+          <p class="ex">面談が「また次回」で終わるのは、話がうまくいかなかったからではありません。決める時期と決める人を聞かないまま、面談を終えているからです。面談の中で一言で聞く手順をまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-meeting-time.html">
+        <span class="th"><img src="column-thumbs/column-meeting-time.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-22">2026.12.22</time>
+        <div>
+          <p class="ttl">30分の商談、自社の説明は聞いたあとの5分でいい。聞ききれない会社の時間配分</p>
+          <p class="ex">商談で聞ききれないのは、質問が足りないからではありません。どこで何分使うかを決めていないからです。30分の商談の時間配分表を、そのまま使える形でまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-input-habit.html">
+        <span class="th"><img src="column-thumbs/column-input-habit.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-21">2026.12.21</time>
+        <div>
+          <p class="ttl">営業の入力が続かない会社が、号令をやめて入力の継続率80%以上を保てた理由</p>
+          <p class="ex">入力が止まるのは、本人の意識が低いからではありません。入れても使われない、入れなくても誰も何も言わない状態だからです。号令の代わりに、毎週の確認の場を置く手順をまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-mail-then-call.html">
+        <span class="th"><img src="column-thumbs/column-mail-then-call.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-19">2026.12.19</time>
+        <div>
+          <p class="ttl">電話をかけても話が進まない会社は、メールを1本入れてから電話する</p>
+          <p class="ex">関係の浅いお客さまに確かめたいことがあるとき、メールだけでも電話だけでも話は進みません。メールを1本入れてから電話をかける手順を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-win-pattern.html">
+        <span class="th"><img src="column-thumbs/column-win-pattern.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-18">2026.12.18</time>
+        <div>
+          <p class="ttl">営業の勝ちパターンは、売り文句でなく「お客さまが決めたときの言葉」で書く</p>
+          <p class="ex">自己紹介、ヒアリング、提案を一つずつ磨いても、毎回同じようには売れません。お客さまが「この人に頼もう」と決めた場面と言葉で勝ちパターンを書き、営業プロセスを1枚に並べる方法を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-referral.html">
+        <span class="th"><img src="column-thumbs/column-referral.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-17">2026.12.17</time>
+        <div>
+          <p class="ttl">紹介が増えない会社は、頼む場面と言葉を先に決め、紹介のあとに必ず報告する</p>
+          <p class="ex">満足しているお客さまでも、頼まれ方があいまいだと紹介は起きません。紹介を頼む場面と言葉を先に決め、紹介のあとに必ず報告する方法を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-after-follow.html">
+        <span class="th"><img src="column-thumbs/column-after-follow.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-16">2026.12.16</time>
+        <div>
+          <p class="ttl">契約したお客さまが離れていく会社は、フォローを「何が起きたら、何をする」で決める</p>
+          <p class="ex">お客さまは、不満で離れるより、連絡がないまま忘れて離れていきます。フォローのきっかけを日付でなく場面で決め、「使ってみて、どうですか」を用件にする方法を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-objection.html">
+        <span class="th"><img src="column-thumbs/column-objection.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-15">2026.12.15</time>
+        <div>
+          <p class="ttl">断られるとすぐ引いてしまう会社は、断りの言葉ごとに聞く一言を先に決めておく</p>
+          <p class="ex">断りの言葉は、自分への否定ではなく、聞き残したことの知らせです。受ける、1つ聞く、一点に返す、次の約束をする。断りの言葉ごとに聞く一言を先に決める方法を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-proposal-redo.html">
+        <span class="th"><img src="column-thumbs/column-proposal-redo.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-14">2026.12.14</time>
+        <div>
+          <p class="ttl">提案が一回きりの勝負になっている会社は、出す前に「ずれていたら作り直します」と言う</p>
+          <p class="ex">提案は、一回きりの大勝負ではありません。先に作り直しを約束し、止まってずれを確かめる。作り直せる提案書の作り方を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-proposal-order.html">
+        <span class="th"><img src="column-thumbs/column-proposal-order.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-13">2026.12.13</time>
+        <div>
+          <p class="ttl">提案が商品の説明で終わる会社は、ヒアリングの表に「解決策」の列を1本足す</p>
+          <p class="ex">カタログを開く前に、お客さまがヒアリングで話した言葉を言い直す。提案を4つの順番で組み立てる方法を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-hearing-sheet.html">
+        <span class="th"><img src="column-thumbs/column-hearing-sheet.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-12">2026.12.12</time>
+        <div>
+          <p class="ttl">ヒアリングの聞き漏らしが減らない会社は、シートを「見せる1枚」と「見せない1枚」に分ける</p>
+          <p class="ex">質問の文が並んだシートは、読み上げになりがちです。手元の台本と、お客さまに見せる項目の面に分ける手順を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-hearing-score.html">
+        <span class="th"><img src="column-thumbs/column-hearing-score.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-11">2026.12.11</time>
+        <div>
+          <p class="ttl">お客さまの課題が見えてこない会社は、「100点満点で何点か」を数字の前と後で2回聞く</p>
+          <p class="ex">点数を聞いても、何についての点数かを区切らないと答えは返ってきません。数字を確かめる前と後で2回聞く手順を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-hearing-questions.html">
+        <span class="th"><img src="column-thumbs/column-hearing-questions.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-10">2026.12.10</time>
+        <div>
+          <p class="ttl">初回面談で困りごとが出てこない会社は、状況・問題・影響の順に質問を組み直す</p>
+          <p class="ex">初回面談で聞いている質問を数えたら、状況9、問題1、影響0でした。前の答えを受けて次を聞く形に組み直した例を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-introduction-40sec.html">
+        <span class="th"><img src="column-thumbs/column-introduction-40sec.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-09">2026.12.09</time>
+        <div>
+          <p class="ttl">自己紹介で反応が返ってこない会社は、削る前に並べ直して40秒で終える</p>
+          <p class="ex">245字あった30秒の自己紹介は、削らずに並べ直すと187字になりました。順番を決め、頭に一言を置いただけで、相手から声が返ってきた例を、ノビシロの支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-self-introduction.html">
+        <span class="th"><img src="column-thumbs/column-self-introduction.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-08">2026.12.08</time>
+        <div>
+          <p class="ttl">同業との違いが伝わらない会社は、自己紹介から「伴走」「寄り添う」を消して中身を書く</p>
+          <p class="ex">「伴走」「寄り添う」は、同業の全員が言える言葉です。全員が同じ言葉を使うと、聞いた側に残る比べ方は値段だけになります。消した場所に何を書くかを、代表・土屋の支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-sales-scenes.html">
+        <span class="th"><img src="column-thumbs/column-sales-scenes.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-07">2026.12.07</time>
+        <div>
+          <p class="ttl">営業のどこが悪いのか分からない会社は、6つの場面に分けて「言葉」があるかを見る</p>
+          <p class="ex">「全体的に弱い」と感じたまま打つ手は、効いたかどうかも分かりません。営業を6つの場面に分け、お客さまに言う言葉があるかで現在地を見る。代表・土屋の支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-discount.html">
+        <span class="th"><img src="column-thumbs/column-discount.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-12-06">2026.12.06</time>
+        <div>
+          <p class="ttl">営業がすぐ値引きする会社は、「高い」の理由を3つに聞き分ける</p>
+          <p class="ex">「高い」と言われて値引きしても、理由が払う時期なら商談は進みません。金額・効果・時期のどれなのかを聞き分け、中身の話を先に終える。代表・土屋の支援の現場からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-estimate-followup.html">
+        <span class="th"><img src="column-thumbs/column-estimate-followup.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-11-28">2026.11.28</time>
+        <div>
+          <p class="ttl">「検討します」で案件が止まる会社は、見積もりと一緒に次の連絡日を決める</p>
+          <p class="ex">「検討します」は断りではなく、お客さまの検討が始まった合図。見積もりを出したら次の連絡日と次にやることを必ず入れ、毎週の営業会議で確かめる。代表・土屋の支援事例からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="citem" href="column-inexperienced-sales.html">
+        <span class="th"><img src="column-thumbs/column-inexperienced-sales.webp" alt="" width="720" height="378" loading="lazy"></span>
+        <time datetime="2026-11-23">2026.11.23</time>
+        <div>
+          <p class="ttl">営業未経験のスタッフの育て方は、知識より先に役割を絞る</p>
+          <p class="ex">知識をつけてから売る、の順番を変える。前の仕事で身についた強みを生かせる場面に役割を絞り、知識が必要な場面は店長や社長が商談に同席して受け持つ。取締役・今関が担当した自動車販売の事例からまとめました。</p>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
       <a class="citem" href="column-delegation.html">
+        <span class="th"><img src="column-thumbs/column-delegation.webp" alt="" width="720" height="378" loading="lazy"></span>
         <time datetime="2026-11-20">2026.11.20</time>
         <div>
           <p class="ttl">権限委譲できない社長が、最初に渡すもの</p>
-          <p class="ex">任せた後に口を出してしまう理由は、お客様に迷惑をかけたくないから。最初に渡すのは、お客様をいちばん知っている担当者の判断。口を出す場面を先に伝え、口を出すときは答えを言わずに問いかける。代表・土屋の前職での経験と支援事例からまとめました。</p>
+          <p class="ex">任せた後に口を出してしまう理由は、お客さまに迷惑をかけたくないから。最初に渡すのは、お客さまをいちばん知っている担当者の判断。口を出す場面を先に伝え、口を出すときは答えを言わずに問いかける。代表・土屋の前職での経験と支援事例からまとめました。</p>
         </div>
         <span class="go" aria-hidden="true">→</span>
       </a>
       <a class="citem" href="column-president-sales.html">
+        <span class="th"><img src="column-thumbs/column-president-sales.webp" alt="" width="720" height="378" loading="lazy"></span>
         <time datetime="2026-11-19">2026.11.19</time>
         <div>
           <p class="ttl">社長が営業しないと売れない会社は、何から変えるか</p>
-          <p class="ex">社長が売れる理由は、人柄や話のうまさではないことが多い。お客様がまだ口にしていない課題を聞き出す質問を、商談の段階ごとにまとめてメンバーに渡す。代表・土屋の前職での経験と支援事例からまとめました。</p>
+          <p class="ex">社長が売れる理由は、人柄や話のうまさではないことが多い。お客さまがまだ口にしていない課題を聞き出す質問を、商談の段階ごとにまとめてメンバーに渡す。代表・土屋の前職での経験と支援事例からまとめました。</p>
         </div>
         <span class="go" aria-hidden="true">→</span>
       </a>
       <a class="citem" href="column-playing-manager.html">
+        <span class="th"><img src="column-thumbs/column-playing-manager.webp" alt="" width="720" height="378" loading="lazy"></span>
         <time datetime="2026-11-18">2026.11.18</time>
         <div>
           <p class="ttl">プレイングマネージャーの社長が、限界の前に手放すもの</p>
@@ -287,6 +526,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <span class="go" aria-hidden="true">→</span>
       </a>
       <a class="citem" href="column-put-into-words.html">
+        <span class="th"><img src="column-thumbs/column-put-into-words.webp" alt="" width="720" height="378" loading="lazy"></span>
         <time datetime="2026-11-17">2026.11.17</time>
         <div>
           <p class="ttl">社長が誰よりも働いているのに、次のリーダーが育たないのはなぜか</p>
@@ -295,6 +535,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <span class="go" aria-hidden="true">→</span>
       </a>
       <a class="citem" href="column-delegate-closing.html">
+        <span class="th"><img src="column-thumbs/column-delegate-closing.webp" alt="" width="720" height="378" loading="lazy"></span>
         <time datetime="2026-11-15">2026.11.15</time>
         <div>
           <p class="ttl">社長が営業から抜けられない会社は、商談の同席から手放す</p>
@@ -303,27 +544,49 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <span class="go" aria-hidden="true">→</span>
       </a>
     </div>
+    <div class="cmore" hidden><button type="button">コラムをもっと見る</button></div>
 
 
     <div class="sec-head"><span class="en">NOTE</span><h2>noteでも書いています</h2></div>
     <div class="notebox">
       <p class="lead2">外部サイトのnoteに、マガジン「ノビシロのない組織は、ない。」を書いています。記事はnoteのページで開きます。</p>
       <div class="nlist">
-        <!-- note の新しい記事は、この下の先頭に a.ncard を1つ足す（3件まで。4件目からは一番古いものを消す） -->
-        <a class="ncard" href="https://note.com/nobishiro_ceo/n/n9130f978719a" target="_blank" rel="noopener">
-          <div class="ph"><img src="https://assets.st-note.com/production/uploads/images/336399534/rectangle_large_type_2_0bcd91fe1b15cf331ece46bd78614afc.png?width=800" alt="" width="800" height="419" loading="lazy"></div>
-          <div class="meta"><span class="src">note ↗</span><span>2026.11.15</span></div>
-          <p class="ttl">最初は私たちも同じでした｜辞めたメンバーに「土屋さんのように、毎日あんなに頑張れない」と言われた</p>
+        <!-- note の新しい記事は、この下の先頭に a.ncard を1つ足す（9件まで。10件目からは一番古いものを消す） -->
+        <a class="ncard" href="https://note.com/nobishiro_ceo/n/nf8fd44079aa8" target="_blank" rel="noopener">
+          <div class="meta"><span class="src">note ↗</span><span>2026.12.28</span></div>
+          <p class="ttl">売り込む前に、役立つ情報を渡し続ける</p>
         </a>
-        <a class="ncard" href="https://note.com/nobishiro_ceo/n/n11c8901f47cf" target="_blank" rel="noopener">
-          <div class="ph"><img src="https://assets.st-note.com/production/uploads/images/336153787/rectangle_large_type_2_38fb2ad47be2c9517633b14d88e514bb.png?width=800" alt="" width="800" height="419" loading="lazy"></div>
-          <div class="meta"><span class="src">note ↗</span><span>2026.11.14</span></div>
-          <p class="ttl">最初は私たちも同じでした｜全部のクロージングに出るのをやめたら、数字が伸びた</p>
+        <a class="ncard" href="https://note.com/nobishiro_ceo/n/n1c227324fb59" target="_blank" rel="noopener">
+          <div class="meta"><span class="src">note ↗</span><span>2026.12.27</span></div>
+          <p class="ttl">発信の目標に、フォロワー数を置かなかった</p>
         </a>
-        <a class="ncard" href="https://note.com/nobishiro_ceo/n/ne30e76d0a9a4" target="_blank" rel="noopener">
-          <div class="ph"><img src="https://assets.st-note.com/production/uploads/images/334795689/rectangle_large_type_2_d1016dec98cce4e8134ef0bfb00c94eb.png?width=800" alt="" width="800" height="419" loading="lazy"></div>
-          <div class="meta"><span class="src">note ↗</span><span>2026.11.11</span></div>
-          <p class="ttl">「営業って、めちゃくちゃ楽しいですね！！」と後輩が言った日。私が営業の支援に力を注ぐ理由</p>
+        <a class="ncard" href="https://note.com/nobishiro_ceo/n/nf42a5c0efa70" target="_blank" rel="noopener">
+          <div class="meta"><span class="src">note ↗</span><span>2026.12.26</span></div>
+          <p class="ttl">申し込みの前に、やらない方がいい理由を先に伝える</p>
+        </a>
+        <a class="ncard" href="https://note.com/nobishiro_ceo/n/n9bebfc0e6dc8" target="_blank" rel="noopener">
+          <div class="meta"><span class="src">note ↗</span><span>2026.12.25</span></div>
+          <p class="ttl">理想は、数字より先に場面で聞く</p>
+        </a>
+        <a class="ncard" href="https://note.com/nobishiro_ceo/n/n2b0354765e62" target="_blank" rel="noopener">
+          <div class="meta"><span class="src">note ↗</span><span>2026.12.24</span></div>
+          <p class="ttl">理想の欄には、相手が言った数字も書く</p>
+        </a>
+        <a class="ncard" href="https://note.com/nobishiro_ceo/n/n0d68ba8c3322" target="_blank" rel="noopener">
+          <div class="meta"><span class="src">note ↗</span><span>2026.12.23</span></div>
+          <p class="ttl">面談の中で、決める時期と決める人を一言で聞く</p>
+        </a>
+        <a class="ncard" href="https://note.com/nobishiro_ceo/n/neac0578d1a55" target="_blank" rel="noopener">
+          <div class="meta"><span class="src">note ↗</span><span>2026.12.22</span></div>
+          <p class="ttl">質問を12問用意して、聞けたのは半分だった</p>
+        </a>
+        <a class="ncard" href="https://note.com/nobishiro_ceo/n/n06eb9e5cf0f9" target="_blank" rel="noopener">
+          <div class="meta"><span class="src">note ↗</span><span>2026.12.21</span></div>
+          <p class="ttl">号令で上がった入力は、言われなくなると元に戻る</p>
+        </a>
+        <a class="ncard" href="https://note.com/nobishiro_ceo/n/nc610efb76af4" target="_blank" rel="noopener">
+          <div class="meta"><span class="src">note ↗</span><span>2026.12.19</span></div>
+          <p class="ttl">電話の前に、メールを1本入れておく</p>
         </a>
       </div>
       <p class="nmore"><a href="https://note.com/nobishiro_ceo/m/md3ba0e19a8c2" target="_blank" rel="noopener">マガジン「ノビシロのない組織は、ない。」をnoteで見る</a></p>
@@ -354,6 +617,28 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   </div>
   <p class="copy">© 2025-2026 Nobishiro Inc.</p>
 </footer>
+<script>
+/* コラム一覧：新着5本だけ見せて、残りは「コラムをもっと見る」で同じページの中に10本ずつ開く。JSが動かない時は全部見える */
+(function(){
+  var list=document.querySelector('.clist'), box=document.querySelector('.cmore');
+  if(!list||!box) return;
+  var items=list.querySelectorAll('.citem'), FIRST=5, STEP=10, shown=FIRST;
+  if(items.length<=FIRST) return;
+  var btn=box.querySelector('button');
+  function render(){
+    for(var i=0;i<items.length;i++){ items[i].classList.toggle('is-hide', i>=shown); }
+    var rest=items.length-shown;
+    if(rest>0){ box.hidden=false; }
+    else { box.hidden=true; }
+  }
+  btn.addEventListener('click',function(){
+    var first=items[shown];
+    shown+=STEP; render();
+    if(first) first.focus({preventScroll:true});
+  });
+  render();
+})();
+</script>
 <script>
 /* CTAクリック計測（GA4イベント cta_click）。index.html と同じ仕組み */
 (function(){
