@@ -439,11 +439,11 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 <h2 class="dg-h"><span class="en">3 STAGES</span>営業には、3つの段階があります</h2>
 <p class="dg-lead">15の質問に答えると、貴社の営業が<b>今どの段階にいるか</b>が分かります。どの段階が良い、悪いというものではありません。少人数の会社なら、段階1が自然な状態です。</p>
 <div class="dg-stages" id="dg-stages"></div>
-<p class="dg-lead">必要な段階は、<b>3年後の目標</b>によって変わります。会社を大きくしたいのか、営業を任せて現場を離れたいのか、今のメンバーのまま売上と利益を増やしたいのか。目標に合わせて、先に越える壁と最初の一歩をお伝えします。</p>
+<p class="dg-lead">必要な段階は、<b>これからの目標</b>によって変わります。会社を大きくしたいのか、営業を任せて現場を離れたいのか、今のメンバーのまま売上と利益を増やしたいのか。目標に合わせて、先に越える壁と最初の一歩をお伝えします。</p>
 
 <h2 class="dg-h"><span class="en">WHAT YOU GET</span>この診断で分かること</h2>
 <div class="dg-pt"><div class="hd"><span class="no">POINT<b>1</b></span><span class="ax">今の段階</span></div><div class="bd col"><h3>営業が今、どの段階にいるか</h3><p>属人化の少なさ、戦略の精度、実行の度合いの3つを、100点満点の自己診断の点数で表示します。</p></div></div>
-<div class="dg-pt"><div class="hd"><span class="no">POINT<b>2</b></span><span class="ax">先に越える壁</span></div><div class="bd col"><h3>目標に向けて、どの壁から越えるか</h3><p>3年後の目標と営業の人数をもとに、先に取り組むことの順番をお伝えします。</p></div></div>
+<div class="dg-pt"><div class="hd"><span class="no">POINT<b>2</b></span><span class="ax">先に越える壁</span></div><div class="bd col"><h3>目標に向けて、どの壁から越えるか</h3><p>これからの目標と営業の人数をもとに、先に取り組むことの順番をお伝えします。</p></div></div>
 <div class="dg-pt"><div class="hd"><span class="no">POINT<b>3</b></span><span class="ax">最初の一歩</span></div><div class="bd col"><h3>明日から何を始めるか</h3><p>自社だけで始められる最初の一歩を、1つに絞ってお伝えします。</p></div></div>
 
 <div class="dg-startbox">
@@ -477,7 +477,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 <p class="dg-block" id="r-state" style="margin-top:22px;font-size:16px"></p>
 
 <div class="dg-block"><h3>目標に向けて、次に見るところ</h3>
-<div class="dg-dest"><p class="gl">3年後の目標：<b id="r-goal"></b></p><h4 id="r-dh"></h4><p id="r-dp"></p><p class="sz" id="r-size"></p></div></div>
+<div class="dg-dest"><p class="gl">これからの目標：<b id="r-goal"></b></p><h4 id="r-dh"></h4><p id="r-dp"></p><p class="sz" id="r-size"></p></div></div>
 
 <div class="dg-block"><h3>自己診断の点数</h3>
 <div class="dg-score" id="r-score"></div></div>
@@ -672,7 +672,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   var PRE={
     role:{t:'立場',q:'ご回答いただく方の立場を教えてください',o:[['boss','社長・代表'],['lead','役員・営業の責任者'],['other','その他']]},
     sales:{t:'営業の人数',q:'営業をしている方は何名ですか',o:[['solo','社長のみ'],['few','1〜3名'],['mid','4〜9名'],['many','10〜29名'],['large','30名以上']]},
-    goal:{t:'3年後の目標',q:'3年後、いちばん近い目標はどれですか',o:[['grow','売上も人も増やして、会社を大きくしたい'],['free','営業を任せて、自分は現場を離れたい'],['keep','今のメンバーのまま、売上と利益を増やしたい']]}
+    goal:{t:'これからの目標',q:'これから目指したい姿に、いちばん近いものはどれですか',o:[['grow','売上も人も増やして、会社を大きくしたい'],['free','営業を任せて、自分は現場を離れたい'],['keep','今のメンバーのまま、売上と利益を増やしたい']]}
   };
   var GOAL={grow:'会社を大きくする',free:'営業を任せる',keep:'今のメンバーで伸ばす'};     // 件名などで使う短い呼び方
   var POST={
@@ -754,7 +754,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     3:{n:'全員が一定の水準で売れる',img:'RU',tag:'進め方がそろっている',
       c:'進め方がそろい、全員の下限が上がっています。',
       st:'売上や判断が特定の人に偏りすぎず、商談の進め方や数字の確認も仕組みとして回っています。',
-      nb:'回っている組織ほど、内側からは見直す点が見えにくくなります。3年後の目標に合わせて、次に変えるところを1つに絞ると、今の良さを保ったまま先に進めます。'}
+      nb:'回っている組織ほど、内側からは見直す点が見えにくくなります。これからの目標に合わせて、次に変えるところを1つに絞ると、今の良さを保ったまま先に進めます。'}
   };
   function stageText(J){
     var S=STAGES[J.stage], o=J.solo, L=J.lowAll.map(function(k){ return '「'+BLK[k]+'」'; });
@@ -1254,7 +1254,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       :g==='free'?'誰に任せるか。どの数字を、どの場で確かめるか。'
       :'価格を見直してよい範囲と、時間を減らしてよい取引。';
     return [
-      {h:'今の状態',p:'15問の自己診断で、段階'+J.stage+'（'+stageText(J).n+'）。3年後の目標に必要なのは段階'+J.need+'です。点数は、属人化の少なさ'+J.z+'点、戦略の精度'+J.s+'点、実行の度合い'+J.j+'点（目安は'+LINE+'点）。'},
+      {h:'今の状態',p:'15問の自己診断で、段階'+J.stage+'（'+stageText(J).n+'）。これからの目標に必要なのは段階'+J.need+'です。点数は、属人化の少なさ'+J.z+'点、戦略の精度'+J.s+'点、実行の度合い'+J.j+'点（目安は'+LINE+'点）。'},
       {h:'費用をかけずに始められること',p:first(J,pre).one},
       {h:'社長に決めていただきたいこと',p:ask}];
   }
