@@ -65,6 +65,7 @@
 - [お問い合わせ](https://nobishiro-group.com/contact.html): 相談・見積もりの問い合わせフォーム
 - [プライバシーポリシー](https://nobishiro-group.com/privacy.html)
 - [サイトポリシー](https://nobishiro-group.com/site-policy.html)
+- [営業の属人化診断](https://nobishiro-group.com/diagnosis.html): 15問・約3分の無料の自己診断。営業の今の状態を3つの段階（社長・エースが売っている／全員が動いているがやり方がばらばら／全員が一定の水準で売れる）で示し、これからの目標に合わせて次に見るところを返す。結果はその場で表示され、お名前やメールアドレスは不要
 
 ## 外部の参照先
 
