@@ -156,6 +156,7 @@ footer{background:#07348B;color:#fff;padding:clamp(60px,6vw,100px) var(--pad-x) 
 .back a{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:var(--navy)}
 .back a::before{content:"←";font-family:var(--font-en)}
 .back a:hover{text-decoration:underline;text-underline-offset:4px}
+.cta .talk{margin-top:10px;font-size:14px}.cta .talk a{color:inherit;text-decoration:underline;text-underline-offset:4px}
 </style>
 <!-- Google tag (gtag.js) - GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0R27R7TYYP"></script>
@@ -206,7 +207,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <a class="lk" href="column.html">コラム</a>
       <a class="lk on" href="news.html">お知らせ</a>
       <a class="lk" href="company.html">会社概要</a>
-      <a class="pill or" href="https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/" target="_blank" rel="noopener">無料診断を予約 →</a>
+      <a class="pill or" href="diagnosis.html">3分で無料診断 →</a>
       <a class="pill nv" href="contact.html">お問い合わせ →</a>
     </nav>
   </div>
@@ -238,11 +239,12 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   <section class="cta" id="cta">
     <div class="in">
       <div>
-        <h2>営業組織の悩みは、<br><em>まずは60分の無料診断</em>で。</h2>
-        <p>貴社の組織のノビシロを一緒に整理します。オンライン対応・契約義務なし。</p>
+        <h2>営業組織の悩みは、<br><em>まずは3分の無料診断</em>で。</h2>
+        <p>15の質問に答えると、営業の今の段階と、先に越える壁が分かります。登録不要。</p>
+        <p class="talk">直接話したい方は、<a href="https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/" target="_blank" rel="noopener">60分の無料相談の日程を選ぶ</a></p>
       </div>
       <div class="btns">
-        <a class="pill or" href="https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/" target="_blank" rel="noopener">無料診断を予約する →</a>
+        <a class="pill or" href="diagnosis.html">3分で属人化を診断する →</a>
         <a class="pill nv" href="contact.html">お問い合わせ →</a>
       </div>
     </div>
@@ -264,6 +266,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   function kind(href){
     if(!href) return null;
     if(href.indexOf('timerex.net')>-1) return 'booking';
+    if(href.indexOf('diagnosis.html')===0) return 'diagnosis';
     if(href.indexOf('contact.html')>-1) return 'contact_form';
     if(href.indexOf('note.com/')>-1) return 'sns_note';
     if(href.indexOf('linkedin.com')>-1) return 'sns_linkedin';

@@ -100,7 +100,7 @@
     {
       "@type": "Question",
       "name": "費用はどのくらいかかりますか？",
-      "acceptedAnswer": {"@type": "Answer", "text": "貴社の課題と支援範囲によって異なります。無料診断（60分）でヒアリング後、最適な支援内容と費用をご提案します。"}
+      "acceptedAnswer": {"@type": "Answer", "text": "貴社の課題と支援範囲によって異なります。無料相談（60分）でヒアリング後、最適な支援内容と費用をご提案します。"}
     },
     {
       "@type": "Question",
@@ -3425,6 +3425,30 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
+<style>
+/* 属人化診断の入口（トップ） */
+.pb-diag{margin-top:clamp(40px,5vw,56px);background:#E9EFFA;border-top:4px solid var(--navy);padding:clamp(28px,3.2vw,40px) clamp(22px,3.4vw,44px);display:grid;grid-template-columns:1fr auto;gap:24px 40px;align-items:center}
+.pb-diag .nm{font-size:13px;font-weight:700;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
+.pb-diag h3{font-family:var(--font-ja);font-weight:900;font-size:clamp(22px,2.4vw,30px);line-height:1.5;color:var(--ink)}
+.pb-diag h3 b{color:var(--navy);font-weight:900}
+.pb-diag .ld{margin-top:8px;font-size:16px;line-height:1.8;color:var(--ink-mid)}
+.pb-diag .go{text-align:center}
+.pb-diag .btn{display:inline-flex;align-items:center;gap:12px;background:var(--orange-grad);color:#fff;font-weight:700;font-size:17px;padding:19px 38px;border-radius:999px;box-shadow:var(--orange-shadow);transition:background .35s var(--ease),transform .35s var(--ease)}
+.pb-diag .btn:hover{background:var(--orange-grad-hover);transform:translateY(2px)}
+.pb-diag .nt{margin-top:10px;font-size:14px;color:var(--ink-mid)}
+.pb-diag ol{grid-column:1/-1;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pb-diag li{background:#fff;padding:14px 18px;font-size:15px;font-weight:700;line-height:1.6;color:var(--ink)}
+.pb-diag li>span{display:block;font-size:13px;color:var(--navy)}.pb-diag .nb{white-space:nowrap}
+@media(max-width:960px){.pb-diag{grid-template-columns:1fr}.pb-diag ol{order:2}.pb-diag .go{order:3}}
+@media(max-width:768px){.pb-diag ol{grid-template-columns:1fr;gap:8px}.pb-diag li{padding:10px 14px;display:flex;gap:12px;align-items:baseline}.pb-diag li>span{flex:none}.pb-diag .btn{width:100%;justify-content:center;padding:18px 16px;font-size:16px}.hero-nb .hero-cta-row{flex-direction:column;align-items:flex-start;gap:16px}}
+.hero-nt{font-size:14px;font-weight:600;color:rgba(255,255,255,.88)}
+.cta-talk{max-width:720px;margin:28px auto 0;padding:24px 28px;border:1px solid rgba(255,255,255,.45);display:flex;align-items:center;justify-content:space-between;gap:16px 28px}
+.cta-talk b{display:block;font-size:17px;font-weight:700;line-height:1.6;color:#fff}
+.cta-talk p{margin-top:4px;font-size:14px;line-height:1.7;color:rgba(255,255,255,.88)}
+.cta-talk a{flex:none;font-size:15px;font-weight:700;color:#fff;padding:13px 24px;border:1px solid #fff;border-radius:999px;transition:background .25s,color .25s}
+.cta-talk a:hover{background:#fff;color:var(--navy)}
+@media(max-width:768px){.cta-section .cta-btn{padding:20px 12px;font-size:16px;white-space:nowrap}.cta-talk{flex-direction:column;align-items:stretch;padding:22px 20px;text-align:center}}
+</style>
 </head>
 <body>
 <div id="sp"></div>
@@ -3444,7 +3468,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     <a href="news.html" class="nav-a">お知らせ</a>
     <a href="company.html" class="nav-a">会社概要</a>
     <div class="nav-cta-group">
-      <a href="#cta" class="nav-cta">無料診断を予約 <span>→</span></a>
+      <a href="diagnosis.html" class="nav-cta">3分で無料診断 <span>→</span></a>
       <a href="contact.html" class="nav-cta-2">お問い合わせ <span>→</span></a>
     </div>
   </nav>
@@ -3468,7 +3492,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     <a href="news.html" class="nav-a">お知らせ</a>
     <a href="company.html" class="nav-a">会社概要</a>
     <div class="nav-cta-group">
-      <a href="#cta" class="nav-cta">無料診断を予約 <span>→</span></a>
+      <a href="diagnosis.html" class="nav-cta">3分で無料診断 <span>→</span></a>
       <a href="contact.html" class="nav-cta-2">お問い合わせ <span>→</span></a>
     </div>
   </nav>
@@ -3491,7 +3515,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     <a href="company.html" class="mobile-nav-a">会社概要</a>
     <a href="contact.html" class="mobile-nav-a">お問い合わせ</a>
     
-    <a href="#cta" class="mobile-nav-cta">無料診断 →</a>
+    <a href="diagnosis.html" class="mobile-nav-cta">3分で無料診断 →</a>
   </nav>
 </div>
 
@@ -3511,7 +3535,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <span class="accent">10人中10人が売れる</span>組織へ
     </p>
     <div class="hero-cta-row">
-      <a href="#cta" class="hero-btn">無料診断を予約する <span>→</span></a>
+      <a href="diagnosis.html" class="hero-btn">3分で属人化を診断する <span>→</span></a>
+      <p class="hero-nt">無料・15問・登録不要</p>
     </div>
   </div>
   <!-- 伸びしろの線（12/6 v2）：束になった線が広がりながら伸びる。全員が伸びる＝10人中10人。数字・注釈は付けない -->
@@ -3761,6 +3786,24 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <li><span class="no">03</span><b>SFA・営業管理ツールを導入して"仕組み化"した気になる</b><p>箱だけ整っても、入力する"型"がないため現場は疲弊し、3ヶ月で形骸化する。</p></li>
       </ol>
     </div>
+
+    <!-- 属人化診断の入口 -->
+    <div class="pb-diag rv" id="diag-entry">
+      <div>
+        <p class="nm">営業の属人化診断</p>
+        <h3>貴社の営業は、<b>今どの段階</b>か</h3>
+        <p class="ld">15の質問に答えると、今の段階と、先に越える壁がその場で分かります。</p>
+      </div>
+      <div class="go">
+        <a href="diagnosis.html" class="btn">3分で、今の段階を知る <span>→</span></a>
+        <p class="nt">15問・登録不要</p>
+      </div>
+      <ol>
+        <li><span>段階1</span>社長・エースが売っている</li>
+        <li><span>段階2</span><div>全員が動いているが、やり方が<span class="nb">ばらばら</span></div></li>
+        <li><span>段階3</span>全員が一定の水準で売れる</li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -3793,8 +3836,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       </ul>
 
       <p class="solution-cta-text">
-        その答えを、一緒に見つけませんか<br>
-        まずは、60分の無料対話から
+        その答えを、確かめてみませんか<br>
+        まずは、3分の無料診断から
       </p>
 
       <div class="solution-cta-arrow" aria-hidden="true">
@@ -3804,7 +3847,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         </svg>
       </div>
 
-      <a href="#cta" class="solution-cta-btn">まずは話してみる <span>→</span></a>
+      <a href="diagnosis.html" class="solution-cta-btn">3分で属人化を診断する <span>→</span></a>
     </div>
   </div>
 </section>
@@ -3957,13 +4000,12 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <article class="flow-card">
         <div class="flow-card-illust">
           <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="14" y="22" width="52" height="36" rx="2"/>
-            <polyline points="14,28 40,46 66,28"/>
-            <circle cx="60" cy="22" r="6" fill="currentColor" stroke="none" opacity=".15"/>
+            <polyline points="14,62 14,48 32,48 32,34 50,34 50,20 66,20 66,62 14,62"/>
+            <circle cx="23" cy="38" r="4" fill="currentColor" stroke="none" opacity=".25"/>
           </svg>
         </div>
-        <h3 class="flow-card-title">無料診断のお申込み</h3>
-        <p class="flow-card-desc">フォームから60秒で無料診断をお申込みください</p>
+        <h3 class="flow-card-title">3分の無料診断</h3>
+        <p class="flow-card-desc">15の質問に答えると、営業の今の段階がその場で分かります</p>
       </article>
 
       <div class="flow-arrow" aria-hidden="true">
@@ -3982,8 +4024,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
             <path d="M44 56 C44 48, 50 44, 56 44 C62 44, 68 48, 68 56"/>
           </svg>
         </div>
-        <h3 class="flow-card-title">営業組織の<br>ノビシロ特定会議</h3>
-        <p class="flow-card-desc">営業組織の現状を60分ヒアリングし、改善の方向性をご提案します</p>
+        <h3 class="flow-card-title">60分の無料相談</h3>
+        <p class="flow-card-desc">診断の結果をもとに現状を伺い、改善の方向性をご提案します</p>
       </article>
 
       <div class="flow-arrow" aria-hidden="true">
@@ -4085,7 +4127,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
           <span class="faq-toggle" aria-hidden="true"></span>
         </button>
         <div class="faq-a">
-          <div class="faq-a-text">貴社の課題と支援範囲によって異なります。<strong>無料診断（60分）</strong>でヒアリング後、最適な支援内容と費用をご提案します。</div>
+          <div class="faq-a-text">貴社の課題と支援範囲によって異なります。<strong>無料相談（60分）</strong>でヒアリング後、最適な支援内容と費用をご提案します。</div>
         </div>
       </div>
 
@@ -4170,8 +4212,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     <!-- セクションヘッダー（中央揃え・タイポ中心・カミナシ寄せ） -->
     <header class="cta-header rv">
       <div class="cta-eyebrow">無料診断</div>
-      <h2 class="cta-title"><span class="cta-product-pill">営業組織<span class="cta-particle">の</span><span class="accent">ノビシロ</span>特定会議</span></h2>
-      <p class="cta-sub-lead">〜たった60分で、勝ちパターンの<br class="sp-only">型化への道筋がわかる〜</p>
+      <h2 class="cta-title"><span class="cta-product-pill">営業<span class="cta-particle">の</span><span class="accent">属人化</span>診断</span></h2>
+      <p class="cta-sub-lead">〜たった3分で、今の段階と<br class="sp-only">先に越える壁がわかる〜</p>
     </header>
 
     <div class="cta-grid">
@@ -4184,7 +4226,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         </div>
       </div>
       <div class="cta-right rv-r">
-        <div class="cta-what-title">この60分で明確になる3つのこと</div>
+        <div class="cta-what-title">この3分で分かる3つのこと</div>
         <div class="cta-points">
           <div class="cta-point">
             <div class="cta-point-head">
@@ -4195,8 +4237,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
               </svg>
             </div>
             <div>
-              <div class="cta-point-title">"ボトルネック"を特定</div>
-              <p class="cta-point-desc">型化すべき最優先ポイントを特定。「なぜ伸び悩んでいるか」の構造を明らかにします。</p>
+              <div class="cta-point-title">営業の今の段階</div>
+              <p class="cta-point-desc">属人化の少なさ、戦略の精度、実行の度合いを、100点満点の自己診断の点数で表示します。</p>
             </div>
           </div>
           <div class="cta-point">
@@ -4211,8 +4253,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
               </svg>
             </div>
             <div>
-              <div class="cta-point-title">"ノビシロ（機会損失）"を算出</div>
-              <p class="cta-point-desc">今の営業力と、本来出せる力のギャップを数値で整理します。</p>
+              <div class="cta-point-title">先に越える壁</div>
+              <p class="cta-point-desc">これからの目標と営業の人数をもとに、先に取り組むことをお伝えします。</p>
             </div>
           </div>
           <div class="cta-point">
@@ -4226,8 +4268,8 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
               </svg>
             </div>
             <div>
-              <div class="cta-point-title">"10人中10人が売れる"ために足りないもの</div>
-              <p class="cta-point-desc">型 ／ 定着 ／ マネジメントのどこが欠けているかを明確化し、6ヶ月後の組織イメージをお伝えします。</p>
+              <div class="cta-point-title">明日からの最初の一歩</div>
+              <p class="cta-point-desc">自社だけで始められる最初の一歩を、1つに絞ってお伝えします。</p>
             </div>
           </div>
         </div>
@@ -4237,15 +4279,24 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     <!-- 価格・予約カード（全幅・2カラム） -->
     <div class="cta-card rv">
       <div class="cta-card-booking">
-        <div class="cta-card-title">無料診断セッション<br class="sp-only">（60分）</div>
-        <div class="cta-card-meta">オンライン対応・契約義務なし</div>
-        <a href="https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/" target="_blank" rel="noopener noreferrer" class="cta-btn">
-          無料の診断枠を<br class="sp-only">確保する <span>→</span>
+        <div class="cta-card-title">まずは、今の段階を知る</div>
+        <div class="cta-card-meta">無料・約3分・15問・登録不要</div>
+        <a href="diagnosis.html" class="cta-btn">
+          3分で属人化を診断する <span>→</span>
         </a>
         <div class="cta-notes">
-          <div class="cta-note">※売り込みは一切いたしません。営業組織の健康診断としてお使いください</div>
+          <div class="cta-note">※結果はその場で表示します。詳しいレポート（A4・6ページ）は、ご希望の方にメールでお送りします</div>
         </div>
       </div>
+    </div>
+
+    <!-- 60分の無料相談（控えめ） -->
+    <div class="cta-talk rv">
+      <div>
+        <b>直接話したい方は、<br class="sp-only">60分の無料相談へ</b>
+        <p>営業組織のノビシロ特定会議。オンライン対応・契約義務なし</p>
+      </div>
+      <a href="https://timerex.net/s/tomohiko.tsuchiya_eeed/83a9840f/" target="_blank" rel="noopener noreferrer">日程を選ぶ →</a>
     </div>
   </div>
 </section>
@@ -4354,7 +4405,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 </script>
 
 <!-- スマホ下の予約帯（12/6） -->
-<div id="sp_bar" aria-hidden="true"><a href="#cta" tabindex="-1">無料診断を予約する <span>→</span></a></div>
+<div id="sp_bar" aria-hidden="true"><a href="diagnosis.html" tabindex="-1">3分で属人化を診断する <span>→</span></a></div>
 <script>
 (function(){
   var bar=document.getElementById('sp_bar');
@@ -4520,6 +4571,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     if(!href) return null;
     if(href.indexOf('timerex.net')>-1) return 'booking';
     if(href==='#cta') return 'booking_scroll';
+    if(href.indexOf('diagnosis.html')===0) return 'diagnosis';
     if(href.indexOf('contact.html')>-1) return 'contact_form';
     if(href.indexOf('mailto:')===0) return 'mail';
     if(href.indexOf('linkedin.com')>-1) return 'sns_linkedin';
